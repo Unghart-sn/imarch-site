@@ -26,7 +26,7 @@
       throw new Error("IMARCH_AUTH config missing");
     }
     client = window.supabase.createClient(cfg.url, cfg.key, {
-      auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: true }
+      auth: { persistSession: true, flowType: 'implicit', autoRefreshToken: true, detectSessionInUrl: true }
     });
     return client;
   }
