@@ -46,7 +46,7 @@
   // Supabase decides link-vs-code by the Magic Link email template ({{ .Token }} = code).
   async function sendLoginCode(email) {
     var c = getClient();
-    var opts = { email: email, options: { shouldCreateUser: true } };
+    var opts = { email: email, options: { shouldCreateUser: true, emailRedirectTo: window.location.origin + '/app/' } };
     try {
       var ref = localStorage.getItem('imarch_ref');
       if (ref) {
@@ -60,7 +60,13 @@
   // Verify the 6-digit code and open a session.
   async function verifyLoginCode(email, token) {
     var c = getClient();
-    return c.auth.verifyOtp({ email: email, token: String(token || '').trim(), type: 'email' });
+    var _tk = String(token || '').trim();
+    var _r = await c.auth.verifyOtp({ email: email, token: _tk, type: 'email' });
+    if (_r && _r.error && _r.error.code === 'otp_expired') {
+      var _r2 = await c.auth.verifyOtp({ email: email, token: _tk, type: 'signup' });
+      if (_r2 && !_r2.error) { return _r2; }
+    }
+    return _r;
   }
 
   async function signOut() {
