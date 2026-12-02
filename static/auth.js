@@ -42,20 +42,25 @@
     return (s && s.user) ? s.user.email : null;
   }
 
-    async function sendLoginLink(email, redirectTo) {
+  // Request a one-time login CODE by email.
+  // Supabase decides link-vs-code by the Magic Link email template ({{ .Token }} = code).
+  async function sendLoginCode(email) {
     var c = getClient();
-    var opts = { email: email, options: {} };
-    if (redirectTo) opts.options.emailRedirectTo = redirectTo;
-
+    var opts = { email: email, options: { shouldCreateUser: true } };
     try {
-      var refId = localStorage.getItem('imarch_ref');
-      if (refId) {
-        opts.options.data = { referred_by: refId };
-        console.log('[auth] Sending magic link with referral:', refId);
+      var ref = localStorage.getItem('imarch_ref');
+      if (ref) {
+        opts.options.data = { referred_by: ref };
+        console.log('[auth] Sending code with referral:', ref);
       }
     } catch (e) { console.warn('[auth] Referral injection failed', e); }
-
     return c.auth.signInWithOtp(opts);
+  }
+
+  // Verify the 6-digit code and open a session.
+  async function verifyLoginCode(email, token) {
+    var c = getClient();
+    return c.auth.verifyOtp({ email: email, token: String(token || '').trim(), type: 'email' });
   }
 
   async function signOut() {
@@ -139,14 +144,13 @@
     return String(stored) === String(expected);
   }
 
-  // Ловим токен из URL (после магик-ссылки)
+  // Подхватываем сессию из URL (для обратной совместимости со старыми magic link).
   (async function() {
     try {
       var c = getClient();
       var session = await c.auth.getSession();
       if (!session.data.session && window.location.hash) {
-        // Если в URL есть токен, Supabase SDK сам его подхватит
-        await c.auth.getSession(); 
+        await c.auth.getSession();
       }
     } catch(e) { console.warn('Auth init error', e); }
   })();
@@ -155,7 +159,8 @@
     getClient: getClient,
     getSession: getSession,
     getCurrentEmail: getCurrentEmail,
-    sendLoginLink: sendLoginLink,
+    sendLoginCode: sendLoginCode,
+    verifyLoginCode: verifyLoginCode,
     signOut: signOut,
     loadAccounts: loadAccounts,
     findAccountByEmail: findAccountByEmail,

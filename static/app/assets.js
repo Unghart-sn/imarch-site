@@ -29,28 +29,7 @@
   };
 
   function renderLoginForm(container) {
-    container.innerHTML = '<div class="dash-card" style="max-width:400px;margin:0 auto;text-align:center;">'
-      + '<h3 style="margin-top:0;margin-bottom:16px;">Sign In</h3>'
-      + '<input type="email" id="loginEmail" placeholder="your@email.com" style="padding:12px;width:100%;margin-bottom:16px;border:1px solid #e5e7eb;border-radius:8px;font-family:inherit;">'
-      + '<button id="loginBtn" class="btn-primary" style="width:100%;">Send Magic Link</button>'
-      + '<div id="loginMsg" style="margin-top:16px;font-size:13px;"></div></div>';
-
-    var btn = document.getElementById('loginBtn');
-    var input = document.getElementById('loginEmail');
-    var msg = document.getElementById('loginMsg');
-
-    btn.onclick = async function () {
-      var email = input.value.trim();
-      if (!email) { msg.innerHTML = '<span style="color:#dc2626;">Please enter your email</span>'; return; }
-      msg.innerHTML = 'Sending...';
-      try {
-        var r = await window.imarchAuth.sendLoginLink(email, window.location.origin + '/app/');
-        if (r && r.error) throw r.error;
-        msg.innerHTML = '<span style="color:#059669;">Link sent to ' + esc(email) + '.</span>';
-      } catch (e) {
-        msg.innerHTML = '<span style="color:#dc2626;">Error: ' + esc(e.message) + '</span>';
-      }
-    };
+    window.imarchLogin.render(container, { onSuccess: function () { location.reload(); } });
   }
 
   function balancesBlock(profile, promo) {
