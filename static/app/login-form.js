@@ -14,8 +14,8 @@
   function friendlyError(err) {
     var code = String((err && (err.code || err.error_code)) || '').toLowerCase();
     var m = String((err && (err.message || err.error_description || err.msg)) || '').toLowerCase();
-    if (code === 'otp_expired' || m.indexOf('expired') !== -1) {
-      return 'That code has expired. Request a new one.';
+    if (code === 'otp_expired' || m.indexOf('expired') !== -1 || m.indexOf('is invalid') !== -1) {
+      return 'That code is not valid or has expired. Check the digits, or request a new code.';
     }
     if (code.indexOf('rate_limit') !== -1 || m.indexOf('rate limit') !== -1 ||
         m.indexOf('too many') !== -1 || m.indexOf('429') !== -1) {
