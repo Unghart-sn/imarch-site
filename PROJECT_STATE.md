@@ -1120,3 +1120,66 @@ if (-not $okMarker -or $mojibake) {
 
 `PROJECT_STATE.md`, мусорный файл с изломанным именем, `layouts/shortcuts/` (опечатка),
 `vt_hunt.txt`, `_preview/`, `_build.log`.
+
+---
+
+## 2026-12-02 — Top up: матрица 403/404 закрыта, кнопка исправлена, бэклог
+
+### 1. Прод-прогон `POST /.netlify/functions/topup-request`
+
+| Сценарий | Код | Тело |
+|---|---|---|
+| без `Authorization` | 401 | `{"error":"Unauthorized"}` |
+| `Bearer <мусор>` | 401 | `{"error":"Unauthorized"}` |
+| JWT + несуществующий UUID | 404 | `{"error":"Contribution request not found"}` |
+| JWT + `intent_id:"not-a-uuid"` | 404 | то же — осознанно: `UUID_RE` отсекает до Postgres |
+| JWT + чужой существующий intent | 403 | `{"error":"Forbidden"}` |
+| JWT + неизвестный `action` | 400 | `{"error":"Unknown action"}` |
+
+Утечек имён constraint'ов, таблиц, колонок и стектрейсов нет ни в одном ответе. Фиксов не потребовалось.
+Рабочий путь — только с точкой: `/.netlify/functions/...`; `/netlify/functions/...` отдаёт 404 от роутера Netlify.
+
+Важно для будущих заходов: `topup-request.js` работает с таблицей `donation_intents` и action'ами
+`create` / `mark_paid`. Таблицы `topup_intents` и action'а `admin_confirm_payment` в этой функции НЕТ —
+подтверждение идёт отдельным админским RPC `admin_confirm_payment` (см. `static/app/admin-api.js`).
+
+### 2. Кнопка Top up (коммит `cdcf770`)
+
+`static/app/app.css` — блок `.app-nav .app-nav-link[data-action="topup"]`:
+фон `#2a2f38`, текст `#e8e9eb`, hover `#1c2028`, `font: inherit`, `appearance: none`,
+`display: block; width: 100%; box-sizing: border-box;`. Причина бледной надписи — `<button>` не наследует
+`font`/`color` от родителя и тянет дефолтную рамку `outset`.
+
+`layouts/app/baseof.html` — `app.css?v=3` → `?v=4`.
+Проверено на проде: 375px → ширина 343.2 = ширина `.app-nav`, зазор 16px как у ссылок;
+320px → 288.0; горизонтального выезда нет.
+
+### 3. Бэклог (не сделано, требует решения)
+
+**B1. `admin_service_grant` не заполняет `token_transactions.balance_after`.**
+В `INSERT` колонка `balance_after` не передаётся, поэтому у grant/topup-строк там `null`
+(наблюдалось у seq 1, 4, 7, 16). У seq 6 значение есть — значит есть другой путь записи.
+Функция считает корректный баланс и возвращает его в ответе, но в леджер не пишет.
+Последствие: по журналу нельзя восстановить баланс после операции, поле бесполезно.
+Чинить отдельной задачей + бэкфилл существующих строк; `NOT NULL` — только после этого.
+
+**B2. Нет санкционированного способа уменьшить баланс.**
+`admin_service_grant` жёстко требует `p_amount > 0` (`amount must be positive`), обратной функции нет.
+Из-за этого откат ошибочного начисления возможен только обходом
+(`set_config('app.allow_balance_change','on')` + прямой `update`) или удалением строки леджера —
+а удаление рвёт хеш-цепочку `seq/prev_hash/row_hash`, на которой держится `audit_verify_chain()`
+и которую `daily-audit.js` проверяет ежедневно (при разрыве — 500 и снапшот в R2 не пишется).
+Нужна штатная `admin_service_revoke` с отрицательным amount и обязательным `reason_code`.
+
+**B3. Известный тестовый след — намеренно оставлен.**
+`token_transactions.seq = 16`: `amount = 1`, `type = topup`, `reason_code = whydonate_topup`,
+`payment_id = 027d898c-9bbb-4321-834c-2e85cd3ebbd0`, `description` содержит `TEST-E2E-2026-12-01-01`,
+`meta.provider_payment_id = TEST-E2E-2026-12-01-01`.
+Связанный intent: `donation_intents.id = 027d898c-9bbb-4321-834c-2e85cd3ebbd0`, `ref_code = VR-239C`,
+`status = confirmed`. `profiles.token_balance = 1` (до теста было `0`).
+Решение от 2026-12-02: оставить как есть. Леджер сходится с балансом
+(`+20 −20 +20 −20 +1 = 1`), цепочка цела: `audit_verify_chain() → {ok:true, checked:16, head:04dfd8a2…}`.
+
+**Замечание по меткам.** У тестовой заявки `purpose = 'topup'`, а не `'test'` — фильтры вида
+`purpose ilike '%test%'` её не находят. Надёжные метки: `id = 027d898c-…` и `ref_code = 'VR-239C'`.
+
