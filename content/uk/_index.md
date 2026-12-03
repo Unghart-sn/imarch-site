@@ -27,28 +27,22 @@ twitter_card: "summary_large_image"
 
 ---
 
-<div class="imarch-spec fade-in-up">
-  <div class="imarch-spec-row">
-    <div class="imarch-spec-label">Оператор</div>
-    <div class="imarch-spec-value">IMARCH LTD (Company No. 16791765, Англія та Уельс)</div>
-  </div>
-  <div class="imarch-spec-row">
-    <div class="imarch-spec-label">Інфраструктурний контур</div>
-    <div class="imarch-spec-value">Chronicle OS 8888 · Chronicle Communication System (CCS)</div>
-  </div>
-  <div class="imarch-spec-row">
-    <div class="imarch-spec-label">Експертиза та партнерство</div>
-    <div class="imarch-spec-value">Інститут RDIAR · Консорціум PLATAN+ · VERDICTUM</div>
-  </div>
-  <div class="imarch-spec-row">
-    <div class="imarch-spec-label">Правовий режим</div>
-    <div class="imarch-spec-value">Чинне право, режими захисту інформації та комерційної таємниці · Ліцензія CC BY-NC-ND 4.0</div>
-  </div>
-</div>
+**IMARCH Githronical | Chronicle OS 8888** — це система, що перетворює ідеї та дії на стійкі проєкти і працюючі спільноти. Функціональна оболонка системи — **Chronicle Communication System (CCS)**, що діє під корпоративним прапором **IMARCH LTD UK**.
+
+<section class="tags-list" style="margin-top:30px;">
+    <button onclick="location.href='#architecture'">🏛️ Архітектура</button>
+    <button onclick="location.href='#program'">📚 Програма</button>
+    <button onclick="location.href='#collegium-contact'">🤝 Коллегіум</button>
+    <button onclick="location.href='#verified-base'">📊 Доказова база</button>
+    <button onclick="location.href='#contacts'">✍️ Контакти</button>
+</section> 
+
+---
 
 <div class="imarch-devis fade-in-up">Девіз: «Ідеї та дії — у стійкі проєкти і працюючі спільноти»</div>
 
 ---
+
 
 &nbsp;
 
@@ -61,21 +55,11 @@ twitter_card: "summary_large_image"
 
 {{< navigator-widget
   api_url="https://imarch-navigator.chronosolexandr.workers.dev"
-  exp_url="/ru/verdictum/vr-0028/"
+  exp_url="/uk/verdictum/vr-0028/"
+  sci_url="/uk/profile/chronicle-os-journal/cos-0003-dsa-zerotrast-chronical-os-2026/"
 >}}
 
----
-
-**IMARCH Githronical | Chronicle OS 8888** — система, що перетворює ідеї та дії на стійкі проєкти і працюючі спільноти. Функціональна оболонка — **Chronicle Communication System (CCS)**, що діє під корпоративним прапором **IMARCH LTD UK**. CCS — середовище, у якому проєкти набувають завершеної форми і здатності послідовно втілювати своє призначення.
-
-<section class="tags-list" style="margin-top:30px;">
-    <button onclick="location.href='#presentation'">📰 Презентація</button>
-    <button onclick="location.href='#architecture'">🏛️ Архітектура</button>
-    <button onclick="location.href='#program'">📚 Програма</button>
-    <button onclick="location.href='#collegium-contact'">🤝 Коллегіум</button>
-    <button onclick="location.href='#verified-base'">📊 Перевірювана база</button>
-    <button onclick="location.href='#contacts'">✍️ Контакти</button>
-</section>
+CCS — це операційне середовище реалізації проєктів, що об'єднує цифровий інструментарій, управлінські практики та механізми супроводу рішень в єдиний контур виконання. Тут проєкти набувають завершеної форми і здатності послідовно втілювати своє призначення.
 
 <div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up">
   <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #8b7355, transparent);" />
@@ -96,12 +80,24 @@ twitter_card: "summary_large_image"
 
 {{% details "Каркас системи" %}}
 
-{{< square-image 
-     src="/images/verdictum/0003.webp" 
-     alt="Verdictum International Jornal"
-     class="fade-in-up" >}}
-
-Функціональна оболонка системи **Chronicle Communication System (CCS)**, що діє під корпоративним прапором **IMARCH LTD UK**. CCS — середовище, у якому проєкти набувають завершеної форми і здатності послідовно втілювати своє призначення.
+<div class="imarch-spec fade-in-up">
+  <div class="imarch-spec-row">
+    <div class="imarch-spec-label">Оператор</div>
+    <div class="imarch-spec-value">IMARCH LTD (Company No. 16791765, Англія та Уельс)</div>
+  </div>
+  <div class="imarch-spec-row">
+    <div class="imarch-spec-label">Інфраструктурний контур</div>
+    <div class="imarch-spec-value">Chronicle OS 8888 · Chronicle Communication System (CCS)</div>
+  </div>
+  <div class="imarch-spec-row">
+    <div class="imarch-spec-label">Експертиза та партнерство</div>
+    <div class="imarch-spec-value">Інститут RDIAR · Консорціум PLATAN+ · VERDICTUM</div>
+  </div>
+  <div class="imarch-spec-row">
+    <div class="imarch-spec-label">Правовий режим</div>
+    <div class="imarch-spec-value">Чинне право, режими захисту інформації та комерційної таємниці · Ліцензія CC BY-NC-ND 4.0</div>
+  </div>
+</div>
 
 <div class="imarch-grid imarch-grid--cols-2">
 
@@ -131,6 +127,10 @@ twitter_card: "summary_large_image"
 
 </div>
 
+<div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up">
+  <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #8b7355, transparent);" />
+</div>
+
 &nbsp;
 
 {{< square-image 
@@ -146,7 +146,7 @@ twitter_card: "summary_large_image"
 
 Програма **«Безумовне Право»** і консорціум **PLATAN+** забезпечують архітектурну експертизу, фіксацію станів і координацію учасників, формуючи контур інституційної стійкості в умовах зростаючої складності цифрового середовища.
 
-{{< steel_button link="/uk/verdictum/" text="Докладніше →" >}}
+{{< steel_button link="/uk/profile/chronicle-os-journal/scientometrics/" text="Докладніше →" >}}
 
 
 {{% /details %}}
@@ -178,15 +178,19 @@ twitter_card: "summary_large_image"
   <div class="imarch-card">
     <div class="imarch-card-title">Напрям 3 — Мультимедійне пакування та продакшен</div>
     <div class="imarch-card-text">Верстка і друк, візуал і презентації, медіаформати, звуковий і музичний супровід експертного контуру.</div>
-    <a class="imarch-card-link" href="/ru/profile/purpurov-studio/">Переглянути формати →</a>
+    <a class="imarch-card-link" href="/uk/profile/purpurov-studio/">Переглянути формати →</a>
   </div>
 
   <div class="imarch-card">
     <div class="imarch-card-title">Напрям 4 — Бонус-бутік</div>
     <div class="imarch-card-text">Лімітовані, колекційні та реєстрові формати, артефакти й паспорти в єдиному стандарті верифікації.</div>
-    <a class="imarch-card-link" href="/ru/boutique/">Перейти до бутіку →</a>
+    <a class="imarch-card-link" href="/uk/docs/consilium/">Перейти до бутіку →</a>
   </div>
 
+</div>
+
+<div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up">
+  <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #8b7355, transparent);" />
 </div>
 
 <div id="collegium-contact"></div>
@@ -218,13 +222,13 @@ twitter_card: "summary_large_image"
 
 </div>
 
-{{< steel_button link="#contacts" text="Перейти →" >}}
+{{< steel_button link="/uk/docs/collegium/" text="Перейти →" >}}
 
 {{% /details %}}
 
-<div id="verified-base"></div>
-
 {{% details "Доказова база" %}}
+
+<div id="verified-base"></div>
 
 {{< square-image 
      src="/images/verdictum/0006-evidence.jpeg" 
@@ -238,7 +242,7 @@ twitter_card: "summary_large_image"
   <div class="imarch-card">
     <div class="imarch-card-title">Презентація екосистеми</div>
     <div class="imarch-card-text">10 слайдів (7 хвилин), озвучка, публікація.</div>
-    <a class="imarch-card-link" href="https://youtu.be/j0_QksHtN3Q" target="_blank" rel="noopener">Дивитися презентацію →</a>
+    <a class="imarch-card-link" href="#presentation">Дивитися презентацію →</a>
   </div>
 
   <div class="imarch-card">
@@ -360,6 +364,8 @@ function smartToggle(container) {
     <img class="imarch-icon" src="/images/ikons/silver/email.png" alt="Email">
   </a>
 </div>
+
+<div id="registr"></div>
 
 {{% /details %}}
 

@@ -1,5 +1,5 @@
 ---
-title: "АНТИПАНДОРА"
+title: "МИССИЯ АНТИПАНДОРЫ"
 type: "section"
 translationKey: "vis-realitatis"
 layout: list
@@ -11,24 +11,46 @@ css: ["css/ungchart.css"]
      alt="Консилиум сцена институционального мышления и признания"
      class="fade-in-up" >}}
 
-#### Институциональная игра центра социальной реновации и адаптации VIS REALITATIS™{ .fade-in-up }
+#### Институциональная игра центра социальной реновации и адаптации VIS REALITATIS™ { .fade-in-up }
 
-{{< steel_button link="/ru/profile/vis-realitatis/donor/" text="Стать сооснователем" >}}
+##### IMARCH LTD · Company No. 16791765 · Англия и Уэльс
 
-{{< steel_button link="https://t.me/imarch_chronical_bot" text="Присоединиться" >}}
+---
+
+{{< steel_button link="#presentation" text="Презентация" >}}
+
+---
 
 VIS REALITATIS™ ("Энергия Реальности", лат.) это практическая геймифицированная программа восстановления и саморегуляции человека, основанная на принципе целостного конструктивного воздействия на психоэмоциональное и физическое состояние с помощью метода SUNLIFE-MASSAGE®.  
 
-<div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up"> <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #8b7355, transparent);" /> </div>
+<section class="tags-list" style="margin-top:30px;">
+    <button onclick="location.href='#pilot'">🏛️ Пилот</button>
+    <button onclick="location.href='#status'">📚 Статус</button>
+    <button onclick="location.href='#regystry'">🤝 Регистарция</button>
+    <button onclick="location.href='#chronical'">📊 Хроника</button>
+    <button onclick="location.href='#contacts'">✍️ Контакты</button>
+</section> 
 
-{{< copilot-navigator-card >}}
+---
 
-<section class="tags-list">
-  <button onclick="location.href='/ru/tags/veterans/'">🎖️ Ветераны</button>
-  <button onclick="location.href='/ru/tags/juniors/'">🔰 Юниоры</button>
-  <button onclick="location.href='/ru/tags/patrons/'">🛡️ Покровители</button>
-  <button onclick="location.href='/ru/profile/vis-realitatis/donor/'">❤️ Донат</button>
-</section>
+<div class="imarch-devis fade-in-up">Девиз: «Идеи и действия — в устойчивые проекты и работающие сообщества»</div>
+
+---
+
+&nbsp;
+
+<div id="presentation"></div>
+
+{{< r2video
+  src="https://pub-8199817aef874bd5bbc783fefd2f38c7.r2.dev/present-1.webm"
+  poster="/images/26-08-31-umss-pres-10.jpg"
+>}}
+
+{{< navigator-widget
+  api_url="https://imarch-navigator.chronosolexandr.workers.dev"
+  exp_url="/ru/verdictum/vr-0028/"
+  sci_url="/ru/profile/chronicle-os-journal/cos-0003-dsa-zerotrast-chronical-os-2026/"
+>}}
 
 <div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up"> <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #8b7355, transparent);" /> </div>
 
@@ -39,11 +61,13 @@ VIS REALITATIS™ ("Энергия Реальности", лат.) это пра
      alt="Консилиум сцена институционального мышления и признания"
      class="fade-in-up" >}}
 
-#### Актуальный этап реалищации Проекта { .fade-in-up }
+#### Актуальный этап реализации Проекта { .fade-in-up }
 
 Проект реализуется как один из практических модулей институциональной системы **IMARCH GITCHRONICAL | CHRONICAL OS 8888™**, где действия фиксируются, опыт становится знанием, а инициатива превращается в устойчивую структуру.
 
 {{% details "⚡ Пилотный модуль" %}}
+
+<div id="pilot"></div>
 
 Проект объединяет несколько прикладных направлений:
 
@@ -55,31 +79,17 @@ VIS REALITATIS™ ("Энергия Реальности", лат.) это пра
 
 &nbsp;
 
-<div class="pixel-perfect-square" onclick="toggleVideo1()" style="position: relative; width: 100%; aspect-ratio: 1 / 1; overflow: hidden; border-radius: 8px; cursor: pointer; background: #000; margin-bottom: 1.5rem;">
-  <video id="videoAsset1" autoplay muted loop playsinline poster="/images/banners/005.jpg" style="position: absolute; top: 50%; left: 50%; width: 100%; height: 100%; object-fit: cover; transform: translate(-50%, -50%);">
-    <source src="/video/PILOT_ORIGIN_ASSET.mp4" type="video/mp4">
-  </video>
-  <div id="soundStatus1" style="position: absolute; top: 15px; right: 15px; padding: 5px 10px; background: rgba(139, 115, 85, 0.8); color: white; font-size: 10px; text-transform: uppercase; letter-spacing: 1px; border-radius: 4px; opacity: 0; transition: opacity 0.3s ease;">Audio Active</div>
-</div>
-
 ### ПИЛОТНЫЙ МОДУЛЬ
 
 В рамках запуска мы формируем **первый пилотный модуль VIS REALITATIS: Protocol 8888 V.01™** и создаём базовое методическое ядро программы.
 
-{{< steel_button link="/ru/profile/pilot/" text="ПИЛОТНЫЙ МОДУЛЬ" >}}
+{{< steel_button link="/ru/profile/donor/" text="ПИЛОТНЫЙ МОДУЛЬ" >}}
 
 <div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up">
   <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #4b2e2e, transparent);" />
 </div>
 
 &nbsp;
-
-<div class="pixel-perfect-square" onclick="toggleVideo2()" style="position: relative; width: 100%; aspect-ratio: 1 / 1; overflow: hidden; border-radius: 8px; cursor: pointer; background: #000; margin-bottom: 1.5rem;">
-  <video id="videoAsset2" autoplay muted loop playsinline poster="/images/banners/0038.jpg" style="position: absolute; top: 50%; left: 50%; width: 100%; height: 100%; object-fit: cover; transform: translate(-50%, -50%);">
-    <source src="/video/Present-8888.mp4" type="video/mp4">
-  </video>
-  <div id="soundStatus2" style="position: absolute; top: 15px; right: 15px; padding: 5px 10px; background: rgba(139, 115, 85, 0.8); color: white; font-size: 10px; text-transform: uppercase; letter-spacing: 1px; border-radius: 4px; opacity: 0; transition: opacity 0.3s ease;">Audio Active</div>
-</div>
 
 #### Презентация CHRONICAL OS 8888
 
@@ -88,31 +98,6 @@ VIS REALITATIS™ ("Энергия Реальности", лат.) это пра
 </div>
 
 &nbsp;
-
-<div class="pixel-perfect-square" onclick="toggleVideo3()" style="position: relative; width: 100%; aspect-ratio: 1 / 1; overflow: hidden; border-radius: 8px; cursor: pointer; background: #000; margin-bottom: 1.5rem;">
-  <video id="videoAsset3" autoplay muted loop playsinline style="position: absolute; top: 50%; left: 50%; width: 100%; height: 100%; object-fit: cover; transform: translate(-50%, -50%);">
-    <source src="/video/Protocol_8888_official_trailer.mp4" type="video/mp4">
-  </video>
-  <div id="soundStatus3" style="position: absolute; top: 15px; right: 15px; padding: 5px 10px; background: rgba(0,0,0,0.6); color: #fff; border-radius: 4px; font-size: 10px; text-transform: uppercase; letter-spacing: 1px; opacity: 0; transition: opacity 0.3s;">Audio Active</div>
-</div>
-
-<script>
-function toggleVideo1() {
-  const v = document.getElementById('videoAsset1');
-  const s = document.getElementById('soundStatus1');
-  if (v.muted) { v.muted = false; s.style.opacity = '1'; v.play(); } else { v.muted = true; s.style.opacity = '0'; }
-}
-function toggleVideo2() {
-  const v = document.getElementById('videoAsset2');
-  const s = document.getElementById('soundStatus2');
-  if (v.muted) { v.muted = false; s.style.opacity = '1'; v.play(); } else { v.muted = true; s.style.opacity = '0'; }
-}
-function toggleVideo3() {
-  const v = document.getElementById('videoAsset3');
-  const s = document.getElementById('soundStatus3');
-  if (v.muted) { v.muted = false; s.style.opacity = '1'; v.play(); } else { v.muted = true; s.style.opacity = '0'; }
-}
-</script>
 
 ##### Официальный трейлер CatDogging Love: Protocol 8888
 
@@ -170,31 +155,33 @@ VIS REALITATIS™ это прикладная программа восстан�
 * 🎨 **Визуальные артефакты:** скролл‑таблицы, титульные blocks и ритмичные форматы для онбординга.
 * 🚀 **Стратегия роста:** накопление институциональной памяти и формирование доверия через хронику.
 
-{{% details "📂 Посмотреть все документы модуля" %}}
-* [📝 ГАЙД-МЕНЮ](/ru/profile/vis-realitatis/post_0001/)[cite: 3]
-* [📝 МИССИЯ ПРОЕКТА](/ru/profile/vis-realitatis/post_0002/)[cite: 3]
-* [📝 ПРОБЛЕМА ВЕТЕРАНОВ С ПТСР](/ru/profile/vis-realitatis/post_0003/)[cite: 3]
-* [📝 РЕШЕНИЕ: SUNLIFE-MASSAGE](/ru/profile/vis-realitatis/post_0004/)[cite: 3]
-* [📝 ЦЕЛИ И ЗАДАЧИ ПРОЕКТА](/ru/profile/vis-realitatis/post_0005/)[cite: 3]
-* [📝 ЭТАПЫ РАЗВИТИЯ](/ru/profile/vis-realitatis/post_0006/)[cite: 3]
-* [📝 ЭКСПЕРТНЫЙ СОВЕТ](/ru/profile/vis-realitatis/post_0007/)[cite: 3]
-* [📝 АВТОР МЕТОДА](/ru/profile/vis-realitatis/post_0007/#purpurov)[cite: 3]
-* [📝 ФИНАНСОВАЯ МОДЕЛЬ](/ru/profile/vis-realitatis/post_0009/)[cite: 3]
-* [📝 ФИНАНСОВЫЕ ЦЕЛИ](/ru/profile/vis-realitatis/post_0010/)[cite: 3]
-* [📝 ПИЛОТ: ПЕРВЫЙ ЭТАП](/ru/profile/vis-realitatis/post_0011/)[cite: 3]
-* [📝 ФОРМАТЫ УЧАСТИЯ](/ru/vis-realitatis/profile/post_0012/)[cite: 3]
-* [📝 FAQ ДЛЯ ДОНОРОВ](/ru/profile/vis-realitatis/post_0013/)[cite: 3]
-* [📝 ЧТО ДАЛЬШЕ](/ru/profile/vis-realitatis/post_0014/)[cite: 3]
-* [📝 БЛОК ДОВЕРИЯ](/ru/profile/vis-realitatis/post_0015/)[cite: 3]
-* [📝 СОЦИАЛЬНЫЙ ЭФФЕКТ](/ru/profile/vis-realitatis/post_0016/)[cite: 3]
-* [📝 АРХИТЕКТУРА И СОФТ](/ru/profile/vis-realitatis/post_0017/)[cite: 3]
-* [📝 УЧАСТИЕ](/ru/profile/vis-realitatis/post_0018/)[cite: 3]
-{{% /details %}}
+
+* [📝 ГАЙД-МЕНЮ](/ru/profile/vis-realitatis/post_0001/)
+* [📝 МИССИЯ ПРОЕКТА](/ru/profile/vis-realitatis/post_0002/)
+* [📝 ПРОБЛЕМА ВЕТЕРАНОВ С ПТСР](/ru/profile/vis-realitatis/post_0003/)
+* [📝 РЕШЕНИЕ: SUNLIFE-MASSAGE](/ru/profile/vis-realitatis/post_0004/)
+* [📝 ЦЕЛИ И ЗАДАЧИ ПРОЕКТА](/ru/profile/vis-realitatis/post_0005/)
+* [📝 ЭТАПЫ РАЗВИТИЯ](/ru/profile/vis-realitatis/post_0006/)
+* [📝 ЭКСПЕРТНЫЙ СОВЕТ](/ru/profile/vis-realitatis/post_0007/)
+* [📝 АВТОР МЕТОДА](/ru/profile/vis-realitatis/post_0007/#purpurov)
+* [📝 ФИНАНСОВАЯ МОДЕЛЬ](/ru/profile/vis-realitatis/post_0009/)
+* [📝 ФИНАНСОВЫЕ ЦЕЛИ](/ru/profile/vis-realitatis/post_0010/)
+* [📝 ПИЛОТ: ПЕРВЫЙ ЭТАП](/ru/profile/vis-realitatis/post_0011/)
+* [📝 ФОРМАТЫ УЧАСТИЯ](/ru/vis-realitatis/profile/post_0012/)
+* [📝 FAQ ДЛЯ ДОНОРОВ](/ru/profile/vis-realitatis/post_0013/)
+* [📝 ЧТО ДАЛЬШЕ](/ru/profile/vis-realitatis/post_0014/)
+* [📝 БЛОК ДОВЕРИЯ](/ru/profile/vis-realitatis/post_0015/)
+* [📝 СОЦИАЛЬНЫЙ ЭФФЕКТ](/ru/profile/vis-realitatis/post_0016/)
+* [📝 АРХИТЕКТУРА И СОФТ](/ru/profile/vis-realitatis/post_0017/)
+* [📝 УЧАСТИЕ](/ru/profile/vis-realitatis/post_0018/)
+
 
 {{% /details %}}
 
 <details>
   <summary>Статус проекта🔻</summary>
+
+<div id="status"></div>
 
 <div class="pixel-perfect-square" onclick="smartToggle(this)" style="
     position: relative; 
@@ -277,6 +264,8 @@ function smartToggle(container) {
 <details>
   <summary>Официальная почта🔻</summary>
 
+<div id="contacts"></div>
+
 **Политика конфиденциальности Imarch Ltd**  
 Мы не собираем персональные данные посетителей и не используем контактную информацию для рассылок.
 Никакие сведения не передаются третьим лицам.
@@ -287,6 +276,88 @@ function smartToggle(container) {
     <img class="imarch-icon" src="/images/ikons/silver/email.png" alt="Email">
   </a>
 </div>
+
+&nbsp;
+
+<div class="pixel-perfect-square" onclick="smartToggle(this)" style="
+    position: relative; 
+    width: 100%; 
+    aspect-ratio: 1 / 1; 
+    overflow: hidden; 
+    border-radius: 8px; 
+    cursor: pointer;
+    background: #000;
+    margin-bottom: 20px;">
+    
+  <video 
+    class="q-hub-video"
+    autoplay 
+    muted 
+    loop 
+    playsinline
+    preload="auto"
+    poster="/images/banners/001.jpg"
+    style="
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transform: translate(-50%, -50%);">
+    <source src="/video/Actor-8888.mp4" type="video/mp4">
+  </video>
+
+  <div class="sound-label" style="
+      position: absolute;
+      top: 15px;
+      right: 15px;
+      padding: 5px 10px;
+      background: rgba(139, 115, 85, 0.8);
+      color: white;
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      border-radius: 4px;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+      pointer-events: none;
+      z-index: 10;">
+      Audio Active
+  </div>
+</div>
+
+<script>
+function smartToggle(container) {
+  const v = container.querySelector('.q-hub-video');
+  const status = container.querySelector('.sound-label');
+  if (!v || !status) return;
+  if (v.muted) {
+    v.muted = false;
+    v.play();
+    status.style.opacity = '1';
+  } else {
+    v.muted = true;
+    status.style.opacity = '0';
+  }
+}
+</script>
+
+#### Статус проекта VIS REALITATIS™ { .fade-in-up }
+
+Проект центра реновации и социальной адаптации ветеранов VIS REALITATIS™ является базовым производственным проектом IMARCH LTD (Великобритания), реализуемым в рамках широкой институциональной инфраструктуры Chronicle OS Documentation System.
+
+На текущем этапе формируется базовое ядро системы и первый реестр сооснователей и участников.
+
+Доступ осуществляется через включение сооснователей в официальный реестр реципиентов институциональных знаков отличия.
+
+Включение и определение ранга сооснователя производится на основании экспертного и/или финансового вклада в развитие проекта, под гарантиями IMARCH LTD (UK).
+
+Регистрационный номер компании: 16791765
+Институциональная инфраструктура: Chronicle OS Documentation System
+Проектный статус: формирование базового ядра и реестра участников
+
+{{< steel_button link="/ru/profile/vis-realitatis/donor/" text="СТАТЬ СООСНОВАТЕЛЕМ" >}}
 
 </details>
 
@@ -564,10 +635,6 @@ function smartToggle(container) {
 }
 </style>
 
-<div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up">
-  <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #4b2e2e, transparent);" />
-</div>
-
 <style>
 /* Animation of emoji mask for teaser */
 .emoji-teaser {
@@ -642,90 +709,13 @@ function smartToggle(container) {
 }
 </style>
 
-&nbsp;
+<div id="regystry"></div>
 
-<div class="pixel-perfect-square" onclick="smartToggle(this)" style="
-    position: relative; 
-    width: 100%; 
-    aspect-ratio: 1 / 1; 
-    overflow: hidden; 
-    border-radius: 8px; 
-    cursor: pointer;
-    background: #000;
-    margin-bottom: 20px;">
-    
-  <video 
-    class="q-hub-video"
-    autoplay 
-    muted 
-    loop 
-    playsinline
-    preload="auto"
-    poster="/images/banners/001.jpg"
-    style="
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      transform: translate(-50%, -50%);">
-    <source src="/video/Actor-8888.mp4" type="video/mp4">
-  </video>
-
-  <div class="sound-label" style="
-      position: absolute;
-      top: 15px;
-      right: 15px;
-      padding: 5px 10px;
-      background: rgba(139, 115, 85, 0.8);
-      color: white;
-      font-size: 10px;
-      text-transform: uppercase;
-      letter-spacing: 1px;
-      border-radius: 4px;
-      opacity: 0;
-      transition: opacity 0.3s ease;
-      pointer-events: none;
-      z-index: 10;">
-      Audio Active
-  </div>
-</div>
-
-<script>
-function smartToggle(container) {
-  const v = container.querySelector('.q-hub-video');
-  const status = container.querySelector('.sound-label');
-  if (!v || !status) return;
-  if (v.muted) {
-    v.muted = false;
-    v.play();
-    status.style.opacity = '1';
-  } else {
-    v.muted = true;
-    status.style.opacity = '0';
-  }
-}
-</script>
-
-#### Статус проекта VIS REALITATIS™ { .fade-in-up }
-
-Проект центра реновации и социальной адаптации ветеранов VIS REALITATIS™ является базовым производственным проектом IMARCH LTD (Великобритания), реализуемым в рамках широкой институциональной инфраструктуры Chronicle OS Documentation System.
-
-На текущем этапе формируется базовое ядро системы и первый реестр сооснователей и участников.
-
-Доступ осуществляется через включение сооснователей в официальный реестр реципиентов институциональных знаков отличия.
-
-Включение и определение ранга сооснователя производится на основании экспертного и/или финансового вклада в развитие проекта, под гарантиями IMARCH LTD (UK).
-
-Регистрационный номер компании: 16791765
-Институциональная инфраструктура: Chronicle OS Documentation System
-Проектный статус: формирование базового ядра и реестра участников
-
-{{< steel_button link="/ru/profile/vis-realitatis/donor/" text="СТАТЬ СООСНОВАТЕЛЕМ" >}}
+{{< account-gate >}}
 
 &nbsp;
 
+<div id="chronical"></div>
 
 <div class="emoji-teaser">
     <div class="teaser-emoji">🏛️</div>

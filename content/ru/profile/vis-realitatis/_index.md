@@ -1,7 +1,7 @@
 ---
 title: "VIS REALITATIS™"
 type: "section"
-translationKey: "vis-realitatis"
+translationKey: "vis-realitatis-1"
 layout: list
 css: ["css/ungchart.css"]
 ---

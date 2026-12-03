@@ -7,13 +7,13 @@ css: ["css/ungchart.css"]
 images: ["/images/banners/006-1.png"]
 image: "/images/banners/006-1.png"
 og_image: "/images/banners/006-1.png"
-meta_title: "VERDICTUM — Institute of Risk Deconstruction"
+meta_title: "VERDICTUM — Institute for Risk Deconstruction"
 twitter_card: "summary_large_image"
 ---
 
 {{< square-image 
-     src="/images/verdictum/0000-1.webp" 
-     alt="Verdictum International Journal"
+     src="/images/verdictum/0002.webp" 
+     alt="Verdictum International Jornal"
      class="fade-in-up" >}}
 
 ### Journal of Cultural-Engineering Reconstruction and Renovation { .fade-in-up }
@@ -22,142 +22,160 @@ twitter_card: "summary_large_image"
 
 ---
 
+{{< steel_button link="#presentation" text="Presentation" >}}
+
+---
+
 **ISSN (Online):** Pending (Application Stage)  
 **Publisher:** IMARCH LTD (United Kingdom Company Reg: 16791765)  
 **Frequency:** Continuous Publication / Quarterly volume formation  
-**Languages of publication:** English
+**Publication languages:** English
 
----
+The journal is the scholarly-publicistic organ of the RDIAR Institute (Risk Deconstruction & Institutional Action Recording), established on the basis of Declaration RN‑0028 of IMARCH LTD (London, UK).
 
-{{< steel_button link="/en/verdictum/registry/" text="Registry Catalogue of Publications" >}}
-
----
-
-Motto: "Ex actu ad fidem, per ideam ad capital" (From publication to verification: Ideas build Capital)
-
----
-
-{{< verdictum/navigator-en >}}
-
----
-
-<!-- ===== BANNER CARD: BASE ISSUE VERDICTUM ===== -->
-<div class="custom-card-banner verdictum-banner">
-  <span class="banner-emoji">📚</span>
-  <div class="banner-title">INAUGURAL ISSUE OF THE VERDICTUM JOURNAL</div>
-  <div class="banner-sub">Complete corpus of institutional documents: manifestos, doctrines, protocols, volumes of the Documentation System, monographs and standards — 23 publications within a single verification circuit</div>
-  <a href="/en/verdictum/vr-0024/" class="banner-btn">OPEN TABLE OF CONTENTS →</a>
-</div>
-
----
 
 <section class="tags-list" style="margin-top:30px;">
-    <button onclick="location.href='/en/verdictum/vr-0000/'">📊 Editorial Board</button>
-    <button onclick="location.href='/en/verdictum/for-reviewers/'">🧑‍⚖️ For Reviewers</button>
-    <button onclick="location.href='/en/verdictum/for-authors/'">✍️ For Authors</button>
-    <button onclick="location.href='/en/verdictum/for-associations/'">🏛️ For Associations</button>
-    <button onclick="location.href='/en/verdictum/vr-0023/'">📰 For Press</button>
-<button onclick="location.href='/ru/profile/chronicle-os-journal/monograph-public/'">📰 Layout</button>
-<button onclick="location.href='/ru/profile/chronicle-os-journal/cos-umss-pres/'">📰 Node Presentation</button>
-</section>
+    <button onclick="location.href='#architecture'">🏛️ Architecture</button>
+    <button onclick="location.href='#publication'">📚 Publications</button>
+    <button onclick="location.href='#recension'">🤝 Peer Review</button>
+    <button onclick="location.href='#verified-base'">📊 Ethics</button>
+    <button onclick="location.href='#soderjanie'">✍️ Contents</button>
+</section> 
+
+---
+
+Motto: “From publication to verification: An Idea builds Capital.”
+
+---
+
+&nbsp;
+
+<div id="presentation"></div>
+
+{{< r2video
+  src="https://pub-8199817aef874bd5bbc783fefd2f38c7.r2.dev/present-1-en.webm"
+  poster="/images/26-08-31-umss-pres-10.jpg"
+>}}
+
+{{< navigator-widget
+  api_url="https://imarch-navigator.chronosolexandr.workers.dev"
+  exp_url="/en/verdictum/vr-0028/"
+  sci_url="/en/profile/chronicle-os-journal/cos-0003-dsa-zerotrast-chronical-os-2026/"
+>}}
+
+---
 
 <div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up"> <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #8b7355, transparent);" /> </div>
 
-The Journal is the scholarly-publicistic organ of the RDIAR Institute (Risk Deconstruction & Institutional Action Recording), established on the basis of Declaration RN-0028 of IMARCH LTD (London, UK).
-
-The publication platform translates the fixation of organisational, legal and administrative precedents from the level of subjective appeals into the plane of structured digital protocols, ensuring the preservation of institutional memory.
-
-The publication is currently undergoing the ISSN registration procedure and will be entered into the international catalogue of periodicals.
-
 &nbsp; 
+
+<div id="architecture"></div>
 
 {{< square-image 
      src="/images/verdictum/0000-2.webp" 
-     alt="Verdictum International Journal"
+     alt="Verdictum International Jornal"
      class="fade-in-up" >}}
 
-#### Current Stage of System Deployment { .fade-in-up }
+#### Architecture of the Ecosystem { .fade-in-up }
 
-Deployment of the ecosystem and verification of data are carried out by the international platform Chronicle OS on the basis of the concept of multidimensional institutional resilience (DSA) and open review.
+Deployment of the ecosystem and data verification are carried out by the international Chronicle OS platform on the basis of the concept of multidimensional institutional sustainability (DSA) and open peer review.
 
-{{% details "Publications and Onboarding" %}}
+{{% details "Publications and onboarding" %}}
 
-The information-analytical space of **VERDICTUM™** adapts complex systemic solutions and internal precedents into the format of accessible scholarly-popular publicism. This is the principal interface of interaction with the external environment, investors and future partners.
+<div id="publication"></div>
+
+The publication platform moves the recording of organizational, legal, and managerial precedents from the level of subjective appeals into the plane of structured digital protocols, ensuring the preservation of institutional memory.
+
+The platform shifts focus to:
+
+- Deconstruction of hidden institutional risks
+
+- Analysis of cross-border legal collisions
+
+- Code audit of governance systems
+
+- Recording of legal precedents that the subject encounters in the era of conflicting law enforcement
+
+  Each VERDICTUM™ publication is a doctrinal instrument for protecting the form and intellectual capital of the IMARCH LTD ecosystem under conditions of global uncertainty.
+
+Currently the journal is undergoing the ISSN registration procedure and will be entered into the international catalog of periodicals.
+
+The information-analytical space **VERDICTUM™** adapts complex system solutions and internal precedents into the format of accessible scholarly-popular publicism. It is the main interface of interaction with the external environment, investors, and future partners.
 
 The main functional directions and types of publications include:
 
-* **Doctrinal editorials:** Explanation of the principles of sovereign legal and methodological protection, the new discipline of risk analysis and the constitutional foundations of the system.
-* **Onboarding of contributors and authors:** Conducting the onboarding of external experts, analysts and projects that publish their materials on the basis of our platform, demonstrating their qualification.
-* **Document Verification Registry:** Publication of internal corporate documents, audit reports and case studies of private individuals, placed within the framework of investment and donation programmes.
+* **Doctrinal editorials:** Explanation of the principles of sovereign legal and methodological protection, the new discipline of risk analysis, and the constitutional foundations of the system.
+* **Onboarding of contributors and authors:** Conducting onboarding of third-party experts, analysts, and projects that publish their materials on the basis of our platform, demonstrating their qualifications.
+* **Document Verification Registry:** Publication of internal company documents, audit reports, and private individuals' cases placed within investment and donation programs.
 
-#### 🔹 The Essence of VERDICTUM
+#### 🔹 Essence of VERDICTUM
 
-The platform operates with atomic objects — **Verdictum Record (VR)**. Each recorded case becomes an element of a unified knowledge base, suitable for subsequent audit and improvement of administrative processes. It is not the user that is routed — it is the user's institutional action that is routed.
+The platform operates with atomic objects **Verdictum Record (VR)**. Each recorded case becomes an element of a unified knowledge base suitable for subsequent audit and improvement of managerial processes. It is not the user that is routed — it is their institutional action that is routed.
 
-#### 🔹 Key Distinction
+#### 🔹 Key distinction
 
-* **Analysis of causes instead of reaction to consequences:** VERDICTUM concentrates on identifying, formalising and documenting the root causes of risk emergence.  
-* **Institutional consistency:** each case becomes an element of a unified knowledge base, suitable for subsequent analysis, audit and improvement of administrative processes.  
+* **Analysis of causes instead of reaction to consequences:** VERDICTUM concentrates on identifying, formalizing, and documenting the root causes of risks.  
+* **Institutional consistency:** each case becomes an element of a unified knowledge base suitable for subsequent analysis, audit, and improvement of managerial processes.  
 * **Methodological continuity:** the platform ensures data comparability and uniformity of standards regardless of jurisdiction and industry.
 
-#### 🔹 Institutional Architecture
+#### 🔹 Institutional architecture
 
-Each case is registered within the sovereign infrastructure **CHRONICLE OS 8888™**, accompanied by digital identifiers, versioning and normative attribution. This approach ensures data integrity, transparency of change history and the possibility of their further use as elements of institutional memory.
+Each case passes registration in the sovereign infrastructure of **CHRONICLE OS 8888™**, accompanied by digital identifiers, versioning, and normative linkage. This approach ensures data integrity, transparency of the history of changes, and the possibility of their further use as elements of institutional memory.
 
-#### 🔹 Cross-Jurisdictional Applicability
+#### 🔹 Inter-jurisdictional applicability
 
-Unified methods of analysis and documentation are applicable regardless of territorial affiliation, administrative structure or industry specificity, preserving the comparability of results and the stability of standards under the legal guarantees of **IMARCH LTD (United Kingdom)**.
+Unified methodologies of analysis and documentation are applicable regardless of territorial affiliation, administrative structure, or industry specificity, preserving comparability of results and sustainability of standards under the legal guarantees of **IMARCH LTD (United Kingdom)**.
 
-VERDICTUM is not intended to fight institutions. It is intended to improve the quality of institutional decisions through the formalisation of risks, the accumulation of verifiable precedents and the development of reproducible organisational memory.
+VERDICTUM is not intended to fight institutions. It is intended to improve the quality of institutional decisions through the formalization of risks, the accumulation of verifiable precedents, and the development of reproducible organizational memory.
 
-## From Publication to Verification
+## From publication to verification
 
-**Knowledge acquires value when it can be verified, applied and developed.**
+**Knowledge acquires value when it can be verified, applied, and developed.**
 
 A scholarly publication records the result of research. But for many developments this is not enough.
 
-A research hypothesis, an engineering solution, software code, a methodology, an architecture or an author's know-how may remain for years within a publication, expert or departmental circuit, without passing to the next stage: **verification, application and capitalisation of the result**.
+A research hypothesis, an engineering solution, software code, a methodology, an architecture, or an author's know-how may remain for years inside the publication, expert, or departmental contour without moving to the next stage: **verification, application, and capitalization of the result**.
 
-**VERDICTUM creates a separate professional circuit for this.**
+**VERDICTUM creates a separate professional contour for this.**
 
-Here the author presents not only text, but also the very object of development: evidence, a prototype, calculations, code, test results, a methodology or another form of substantiation appropriate to the nature of the work.
+Here the author presents not only the text but also the object of development itself: evidence, a prototype, calculations, code, test results, a methodology, or another form of confirmation corresponding to the nature of the work.
 
-### Three Participants in a Single Process
+### Three participants in one process
 
-**The author** gains the opportunity to present a development in a structured form and to undergo the procedure of professional verification.
+**The author** gains the opportunity to present the development in a structured form and to undergo the procedure of professional verification.
 
-**The expert** gains a tool for the independent evaluation of a work and records the result of their expertise within the professional circuit.
+**The expert** gains a tool for independent evaluation of the work and records the result of their expertise in the professional contour.
 
-**The investor, grant operator or institutional partner** receives not merely a project description, but structured material with an identified evidentiary base, expert assessment and level of readiness.
+**The investor, grant operator, or institutional partner** receives not just a description of the project but structured material with a designated evidence base, expert evaluation, and readiness level.
 
-### The VERDICTUM Principle
+### The VERDICTUM principle
 
 **Proof-of-Work.**
 
-It is not the status of the author that determines the value of a development, but what the author is able to present for verification.
+It is not the author's status that determines the value of a development, but what the author is able to present for verification.
 
 A working prototype.
 A reproducible experiment.
 Compilable code.
 A computational model.
 A technical architecture.
-A confirmed methodology.
+A verified methodology.
 
-The form of substantiation depends on the nature of the development.
+The form of proof depends on the nature of the development.
 
-### What Is Recorded
+### What is recorded
 
-The results of procedures may be formalised as a **Verdictum Record (VR)** with cryptographic fixation of the version of the material.
+The results of the procedures may be formalized as a **Verdictum Record (VR)** with cryptographic fixation of the version of the material.
 
-Where necessary, the development passes through the sequence:
+If necessary, the development passes through the sequence:
 
-**technical review → expert assessment → institutional fixation.**
+**technical verification → expert evaluation → institutional fixation.**
 
 VERDICTUM does not replace the existing academic or professional system.
 
-It adds to it one more layer: **a circuit in which the path from an idea to a verifiable result becomes visible and documentable.**
+It adds another layer to it: **a contour in which the path from idea to verifiable result becomes visible and documentable.**
 
-### Who May Participate
+### Who can participate
 
 Authors of research and developments.
 Engineers and developers.
@@ -170,45 +188,31 @@ Partners interested in the application and development of verified solutions.
 
 VERDICTUM operates as a professional association and verification infrastructure within the **IMARCH** ecosystem.
 
-If you have a development that you are ready to present not only for publication, but also for professional verification, **submit an application to VERDICTUM**.
+If you have a development that you are ready to present not only for publication but also for professional verification, **submit an application to VERDICTUM**.
 
 **From imitation to verification.**
 
 
-{{< steel_button link="/en/docs/archivum/rn-0028_verdictum_founding_declaration_20260706/" text="REVIEW THE CONCEPT" >}}
+{{< steel_button link="/en/docs/archivum/rn-0028_verdictum_founding_declaration_20260706/" text="READ THE CONCEPT" >}}
 
 &nbsp;
-
-### PLATFORM STRUCTURE AND INTEGRATION DOMAINS
-
-The architecture of the system translates complex academic standards into the plane of understandable and protected applied services. The directions of publications are distributed across the key domains of the ecosystem:
-
-#### 🌐 Domain of Infrastructure & Vis Realitis
-Analysis of sovereign data fixation, Chronical OS and foundational technological circuits.  
-[Go to section](/en/profile/verdictum/vis-realitis/)
-
-#### 💼 Domain of Business & Corporate Audit (B2B)
-Deconstruction of hidden corporate risks, protection of intellectual capital and analysis of cross-border collisions.  
-[Go to section](/en/profile/verdictum/b2b/)
-
-#### 🏛️ Domain of Civil Society & Expert Services
-Partner publications, onboarding of products by third-party authors and dynamic subject protection services.  
-[Go to section](/en/profile/verdictum/boutique/)
 
 {{% /details %}}
 
 <details>
-  <summary>Review Rules🔻</summary>
+  <summary>Peer Review Rules🔻</summary>
+
+<div id="recension"></div>
 
 The journal *VERDICTUM* applies a transparent system of **double-blind peer review**.
 
-#### REGULATION AND STAGES OF EXPERT ASSESSMENT
+#### REGULATIONS AND STAGES OF EXPERTISE
 
 1. **Registration and fixation:** The manuscript is assigned an ID and a cryptographic **SHA-256 hash-lock**. A Pre-publication Card is published on the website.
-2. **Initial screening:** Review by the Editor-in-Chief for compliance with the profile and COPE ethics.
-3. **Expert assessment:** Transfer of the anonymised text to 2 independent reviewers. Term of up to 6 weeks.
-4. **Verdicts:** *Accepted* (Publication), *Revision* (Revisions required), *Rejected* (Rejected without refund of APC, transfer to a closed archive).
-5. **Finality:** The decision of the Editorial Council is final.
+2. **Initial screening:** The Chief Editor checks compliance with the profile and COPE ethics.
+3. **Expert evaluation:** The anonymized text is sent to 2 independent reviewers. Term up to 6 weeks.
+4. **Verdicts:** *Accepted* (Publication), *Revision* (Rework), *Rejected* (Rejected without APC refund, transferred to closed archive).
+5. **Finality:** The decision of the Editorial Board is final.
 
 <!-- ADDED: review process shortcode -->
 {{< widget-review-process >}}
@@ -216,9 +220,9 @@ The journal *VERDICTUM* applies a transparent system of **double-blind peer revi
 #### Editorial Board
 
 **Chief Editor:**  
-**O. Purpurov**  
+**O. Purpruv**  
 **Role:** Founder & Chairman of the Editorial Board, IMARCH LTD.  
-**Section:** Universal Formology, Cryptographic IP-Registry & Global Safety Systems.  
+**Section:** Universal Formology, Cryptographic IP‑Registry & Global Safety Systems.  
 **Assoc. Prof. A. Bezrodna, PhD (Biology) (Kharkiv, Ukraine)**  
 **Role:** Editorial Board Member / Head of the Section of Biological Chemistry, Medical Chemistry, Bioorganic Chemistry, and Genetics  
 
@@ -234,16 +238,18 @@ The journal *VERDICTUM* applies a transparent system of **double-blind peer revi
 
 * **Prof. Mykola G. Shcherban, MD, PhD (In Memoriam)**
   * *Founding Academician of Environmental Health & Water Safety Science.*
-  * The heritage of Prof. M.G. Shcherban constitutes the foundational basis of the Section of Biomedical and Environmental Safety.
+  * The legacy of Professor M.G. Shcherban forms the fundamental basis of the Section of Biomedical and Environmental Safety.
 
 {{< project-hub >}}
 
-{{< morebutton target="https://github.com/Imperium-Silentii/formological-consulting/tree/main" text="RESTRICTED ACCESS" >}}
+{{< morebutton target="https://github.com/Imperium-Silentii/formological-consulting/tree/main" text="OFFICIAL ACCESS" >}}
 
 </details>
 
 <details>
   <summary>Publication Ethics🔻</summary>
+
+<div id="etica"></div>
 
 The international journal **VERDICTUM** is guided by the principles of the Committee on Publication Ethics (COPE).
 
@@ -251,20 +257,18 @@ The international journal **VERDICTUM** is guided by the principles of the Commi
 
 #### Author Guarantees & APC Policy (£150)
 * Originality of materials and absence of plagiarism.
-* Payment of the APC covers the costs of independent expertise, SHA-256 sealing and archival deposition of IMARCH LTD.
+* Payment of APC covers the costs of independent expertise, SHA-256 sealing, and archival depositing of IMARCH LTD.
 
 {{< chronicle-os-intro >}}
-
-</details>
 
 <div class="custom-card-banner verdictum-banner verdictum-banner-actions">
   <span class="banner-emoji">📚</span>
   <div class="banner-title">PUBLICATION MATERIALS</div>
-  <div class="banner-sub">Download the print version, open the presentation or join the discussion of the material.</div>
+  <div class="banner-sub">Download the print version, open the presentation, or join the discussion of the material.</div>
   <div class="banner-actions">
     <a href="[PDF_URL]" class="banner-btn banner-btn--pdf" target="_blank" rel="noopener noreferrer">📄 Download PDF</a>
-    <a href="[RAG_URL]" class="banner-btn banner-btn--rag" target="_blank" rel="noopener noreferrer">🎬 RAG Presentation</a>
-    <a href="/go/copilot/join/cSvwcPsQB5LpoZhPoUK8d" class="banner-btn banner-btn--forum" target="_blank" rel="noopener noreferrer">💬 Discuss on the Forum</a>
+    <a href="[RAG_URL]" class="banner-btn banner-btn--rag" target="_blank" rel="noopener noreferrer">🎬 RAG presentation</a>
+    <a href="/go/copilot/join/nny2C3aDv1PBWQ7sYbAV1" class="banner-btn banner-btn--forum" target="_blank" rel="noopener noreferrer">💬 Discuss on the forum</a>
   </div>
 </div>
 
@@ -273,13 +277,13 @@ The international journal **VERDICTUM** is guided by the principles of the Commi
 <div class="custom-card-banner verdictum-banner verdictum-banner-vault">
   <span class="banner-emoji">🧿</span>
   <div class="banner-title">YOUR DOCUMENT — UNDER LOCK</div>
-  <div class="banner-sub">Every VERDICTUM publication is fixed with a SHA-256 hash. Verify its integrity — make sure the text has not been altered since registration.</div>
-  <a href="/en/verdictum/hash-tool/" class="banner-btn">VERIFY HASH →</a>
+  <div class="banner-sub">Every VERDICTUM publication is fixed with a SHA-256 hash. Verify integrity — ensure the text has not been changed since registration.</div>
+  <a href="/en/verdictum/hash-tool/" class="banner-btn">CHECK HASH →</a>
 </div>
 
 ### ✍️ Editorial Contacts
 
-Requests for publication, pre-registration of protocols or deployment of a Expert Node should be sent to the official secretariat:
+Requests for publication, pre-registration of protocols, or deployment of an Expert Node should be sent to the official secretariat:
 
 **Email:** [info@imarch.ltd](mailto:info@imarch.ltd)
 
@@ -426,7 +430,7 @@ Requests for publication, pre-registration of protocols or deployment of a Exper
   background: #c9a068;
 }
 
-/* C — KEEPER (green + copper) */
+/* C — VAULT (green + copper) */
 .verdictum-banner-vault {
   background: linear-gradient(145deg, #1a2e1f, #2a4432);
   border-color: #3a5a44;
@@ -527,21 +531,27 @@ function smartToggle(container) {
 }
 </script>
 
-#### VIS REALITATIS™ Project Status { .fade-in-up }
+#### Project Status VIS REALITATIS™ { .fade-in-up }
 
-The VIS REALITATIS™ project — a centre for the renovation and social adaptation of veterans — is the foundational production project of IMARCH LTD (United Kingdom), implemented within the broad institutional infrastructure of the Chronicle OS Documentation System.
+The VIS REALITATIS™ center for renovation and social adaptation of veterans is the flagship production project of IMARCH LTD (UK), implemented within the broad institutional infrastructure of the Chronicle OS Documentation System.
 
-At the current stage, the foundational core of the system and the first registry of co-founders and participants are being formed.
+At the current stage, the base core of the system and the first register of co-founders and participants are being formed.
 
-Inclusion and determination of the rank of co-founder is carried out on the basis of expert and/or financial contribution to the development of the project, under the guarantees of IMARCH LTD (UK).
+Inclusion and determination of the co-founder rank are based on expert and/or financial contribution to the development of the project, under the guarantees of IMARCH LTD (UK).
 
 Company registration number: 16791765
 Institutional infrastructure: Chronicle OS Documentation System
-Project status: formation of the foundational core and registry of participants
+Project status: formation of the base core and the register of participants
 
 {{< steel_button link="/en/profile/vis-realitatis/donor/" text="BECOME A CO-FOUNDER" >}}
 
+</details>
+
+{{< account-gate >}}
+
 &nbsp;
+
+<div id="soderjanie"></div>
 
 <div class="emoji-teaser">
     <div class="teaser-emoji">🏛️</div>
@@ -550,16 +560,7 @@ Project status: formation of the foundational core and registry of participants
 #### VERDICTUM™ { .fade-in-up }
 #### Doctrinal System of Institutional Audit { .fade-in-up }
 
-A space of sovereign legal and methodological expertise  
-On the platform, the focus is shifted to:
-
-- Deconstruction of hidden institutional risks
-
-- Analysis of cross-border legal collisions
-
-- Code audit of management systems
-
-- Fixation of legal precedents encountered by the subject in the era of conflicting law enforcement
+The space of sovereign legal and methodological expertise of institutional acts.
 
 <details class="imarch-module">
   <summary style="color: #333; background-color: #cccccc; border: 1px solid #b3b3b3; text-align: center;">
@@ -773,12 +774,31 @@ details[open] summary {
 }
 </style>
 
-{{< persona-socials >}} 
+{{< square-image 
+     src="/images/verdictum/0024.webp" 
+     alt="Verdictum International Jornal"
+     class="fade-in-up" >}}
+
+<!-- ===== BANNER CARD: BASE ISSUE VERDICTUM ===== -->
+<div class="custom-card-banner verdictum-banner">
+  <span class="banner-emoji">📚</span>
+  <div class="banner-title">BASE ISSUE OF THE VERDICTUM JOURNAL</div>
+  <div class="banner-sub">Full corpus of institutional documents: manifests, doctrines, protocols, volumes of the Documentation System, monographs, and standards — 23 publications in a single verification contour</div>
+  <a href="/en/verdictum/vr-0024/" class="banner-btn">OPEN CONTENTS →</a>
+</div>
+
+<section class="tags-list" style="margin-top:30px;">
+    <button onclick="location.href='/en/verdictum/vr-0000/'">📊 Editorial Board</button>
+    <button onclick="location.href='/en/verdictum/for-reviewers/'">🧑‍⚖️ For Reviewers</button>
+    <button onclick="location.href='/en/verdictum/for-authors/'">✍️ For Authors</button>
+    <button onclick="location.href='/en/verdictum/for-associations/'">🏛️ For Associations</button>
+    <button onclick="location.href='/en/verdictum/vr-0023/'">📰 For Press</button>
+<button onclick="location.href='/en/profile/chronicle-os-journal/monograph-public/'">📰 Layout</button>
+<button onclick="location.href='/en/profile/chronicle-os-journal/cos-umss-pres/'">📰 Node Presentation</button>
+</section>  
 
 <div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up">
   <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #4b2e2e, transparent);" />
 </div>
 
-<p style="margin-top: 2rem; font-style: italic; color: #666;">
-  Every publication of VERDICTUM™ is a doctrinal instrument for the protection of the form and intellectual capital of the IMARCH LTD ecosystem in conditions of global uncertainty.
-</p>
+{{< persona-socials >}}

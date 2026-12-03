@@ -1,325 +1,363 @@
 ---
-title: "IMARCH CHRONICLE OS Revista Internacional"
+title: "IMARCH GITHRONICAL · CHRONICLE OS 8888"
 type: "section"
+translationKey: "githronical-home"
 layout: list
-css: ["css/ungchart.css"]
+css: ["css/ungchart.css", "css/imarch-cards.css"]
+images: ["/images/verdictum/0027-1.jpg"]
+image: "/images/verdictum/0027-1.jpg"
+og_image: "/images/verdictum/0027-1.jpg"
+meta_title: "IMARCH GITHRONICAL — Infraestructura de origen y estado verificables"
+twitter_card: "summary_large_image"
 ---
 
 {{< square-image 
-     src="/images/banners/0030-1.jpg" 
-     alt="Consilium – escena de pensamiento institucional y reconocimiento"
+     src="/images/verdictum/0000-1.webp" 
+     alt="Verdictum International Jornal"
      class="fade-in-up" >}}
 
-#### Revista científica internacional interdisciplinaria con revisión por pares
 
-Editor: IMARCH LTD (Número de registro en el Reino Unido: 16791765)
+### Infraestructura para proyectos sostenibles { .fade-in-up }
 
-Lema: "Forma Universalis et Systemata Mutabilia" (Formología Universal y Sistemas Mutables)
+##### IMARCH LTD · Company No. 16791765 · Inglaterra y Gales
 
-{{< copilot-navigator-card-es >}}
+---
 
-Chronicle OS es un elemento estructural integral de la empresa de investigación y producción de ciclo cerrado IMARCH Githronical.
+{{< steel_button link="#presentation" text="Presentación" >}}
+
+---
+
+**IMARCH Githronical | Chronicle OS 8888** es un sistema que transforma las ideas y las acciones en proyectos sostenibles y comunidades activas. La envoltura funcional del sistema es **Chronicle Communication System (CCS)**, que opera bajo la bandera corporativa de **IMARCH LTD UK**.
 
 <section class="tags-list" style="margin-top:30px;">
-    <button onclick="location.href='/es/profile/chronicle-os-journal/scientometrics/'">📊 Estrategia</button>
-    <button onclick="location.href='/es/profile/chronicle-os-journal/expert-reviewer-network/'">🧑‍⚖️ Para Revisores</button>
-    <button onclick="location.href='/es/profile/chronicle-os-journal/public/'">✍️ Para Autores</button>
-    <button onclick="location.href='/es/profile/chronicle-os-journal/institutional/'">🏛️ Para Universidades</button>
-</section>
+    <button onclick="location.href='#architecture'">🏛️ Arquitectura</button>
+    <button onclick="location.href='#program'">📚 Programa</button>
+    <button onclick="location.href='#collegium-contact'">🤝 Collegium</button>
+    <button onclick="location.href='#verified-base'">📊 Base probatoria</button>
+    <button onclick="location.href='#contacts'">✍️ Contactos</button>
+</section> 
+
+---
+
+<div class="imarch-devis fade-in-up">Lema: «Ideas y acciones — hacia proyectos sostenibles y comunidades activas»</div>
+
+---
+
+
+&nbsp;
+
+<div id="presentation"></div>
+
+{{< r2video
+  src="https://pub-8199817aef874bd5bbc783fefd2f38c7.r2.dev/present_0001-en.webm"
+  poster="/images/26-08-31-umss-pres-10.jpg"
+>}}
+
+{{< navigator-widget
+  api_url="https://imarch-navigator.chronosolexandr.workers.dev"
+  exp_url="/es/verdictum/vr-0028/"
+  sci_url="/es/profile/chronicle-os-journal/cos-0003-dsa-zerotrast-chronical-os-2026/"
+>}}
+
+CCS es un entorno operativo de ejecución de proyectos que integra herramientas digitales, prácticas de gestión y mecanismos de acompañamiento de decisiones en un circuito único de ejecución. Aquí los proyectos adquieren una forma acabada y la capacidad de cumplir de manera sostenida su propósito.
 
 <div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up">
-  <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #4b2e2e, transparent);" />
+  <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #8b7355, transparent);" />
+</div>
+
+<div id="architecture"></div>
+
+&nbsp;
+
+{{< square-image 
+     src="/images/verdictum/0002-frame.jpeg" 
+     alt="Arquitectura del proyecto — cuatro circuitos del ecosistema"
+     class="fade-in-up" >}}
+
+#### Arquitectura del Proyecto { .fade-in-up }
+
+Esta arquitectura prevé la separación de los circuitos jurídico, experto, consorcial y aplicado de la actividad, lo que garantiza la transparencia en la interacción con socios, financiadores, inversores y clientes.
+
+{{% details "Armazón del sistema" %}}
+
+<div class="imarch-spec fade-in-up">
+  <div class="imarch-spec-row">
+    <div class="imarch-spec-label">Operador</div>
+    <div class="imarch-spec-value">IMARCH LTD (Company No. 16791765, Inglaterra y Gales)</div>
+  </div>
+  <div class="imarch-spec-row">
+    <div class="imarch-spec-label">Circuito de infraestructura</div>
+    <div class="imarch-spec-value">Chronicle OS 8888 · Chronicle Communication System (CCS)</div>
+  </div>
+  <div class="imarch-spec-row">
+    <div class="imarch-spec-label">Pericia y asociación</div>
+    <div class="imarch-spec-value">Instituto RDIAR · Consorcio PLATAN+ · VERDICTUM</div>
+  </div>
+  <div class="imarch-spec-row">
+    <div class="imarch-spec-label">Régimen jurídico</div>
+    <div class="imarch-spec-value">Derecho vigente, regímenes de protección de la información y secreto comercial · Licencia CC BY-NC-ND 4.0</div>
+  </div>
+</div>
+
+<div class="imarch-grid imarch-grid--cols-2">
+
+  <div class="imarch-card">
+    <div class="imarch-card-num">01</div>
+    <div class="imarch-card-title">Circuito jurídico — IMARCH LTD</div>
+    <div class="imarch-card-text">Empresa n.º 16791765, Inglaterra y Gales. Envoltura corporativa y jurídica.</div>
+  </div>
+
+  <div class="imarch-card">
+    <div class="imarch-card-num">02</div>
+    <div class="imarch-card-title">Pericia — Instituto RDIAR</div>
+    <div class="imarch-card-text"><em>Risk Deconstruction &amp; Institutional Action Recording</em>. Deconstrucción de riesgos y registro de acciones.</div>
+  </div>
+
+  <div class="imarch-card">
+    <div class="imarch-card-num">03</div>
+    <div class="imarch-card-title">Asociación — Consorcio PLATAN+</div>
+    <div class="imarch-card-text">Plataforma colaborativa para la ejecución del programa «Derecho Incondicional».</div>
+  </div>
+
+  <div class="imarch-card">
+    <div class="imarch-card-num">04</div>
+    <div class="imarch-card-title">Tecnología — Chronicle OS · VERDICTUM</div>
+    <div class="imarch-card-text">Marco operativo, registro en padrón y circuito editorial.</div>
+  </div>
+
+</div>
+
+<div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up">
+  <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #8b7355, transparent);" />
 </div>
 
 &nbsp;
 
 {{< square-image 
-     src="/images/banners/0030.png" 
-     alt="Consilium – escena de pensamiento institucional y reconocimiento"
+     src="/images/verdictum/0003-program.jpeg" 
+     alt="Programa del ecosistema — etapas de ascenso"
      class="fade-in-up" >}}
 
-#### SOBRE LA PLATAFORMA { .fade-in-up }
+<div id="program"></div>
 
-Chronicle OS es una plataforma internacional de investigación y edición que funciona como un entorno operativo para restaurar el pensamiento sistémico integral y los recursos cognitivos del ser humano.
+#### Programa del ecosistema { .fade-in-up }
 
-<details>
-  <summary>Modelo operativo🔻</summary>
+Desde publicaciones científicas y programas normativo-arquitectónicos hasta la renovación de activos, la producción multimedia y las alianzas profesionales.
 
-**Objetivo de la plataforma:** 
+El programa **«Derecho Incondicional»** y el consorcio **PLATAN+** aportan pericia arquitectónica, registro de estados y coordinación de participantes, conformando un circuito de resiliencia institucional ante la creciente complejidad del entorno digital.
 
-> Creación de un modelo reproducible, verificable y escalable de renovación preventiva del ser humano y los sistemas complejos. 
+{{< steel_button link="/es/profile/chronicle-os-journal/scientometrics/" text="Más información →" >}}
 
-La actividad de la plataforma **Chronicle OS** está coordinada por **IMARCH LTD (Reino Unido)** y se lleva a cabo de acuerdo con las normas corporativas y editoriales.
 
-{{< company-details-card >}}
+{{% /details %}}
 
-🏛️ CONTORNO INSTITUCIONAL INTERNACIONAL PLATAN+
 
-Una nueva arquitectura para la gestión del conocimiento, la colaboración científica y la capitalización de activos intelectuales
+{{% details "Ejes del ecosistema" %}}
 
-El entorno digital contemporáneo sigue fragmentado. Para publicar investigaciones, confirmar la autoría, almacenar datos, proteger los derechos intelectuales e interactuar con la comunidad científica, los investigadores y las organizaciones se ven obligados a utilizar numerosas plataformas independientes, cada una de las cuales resuelve sólo una parte del problema.
+{{< square-image 
+     src="/images/verdictum/0004-directions.jpeg" 
+     alt="Cuatro ejes del ecosistema"
+     class="fade-in-up" >}}
 
-PLATAN+ propone un enfoque diferente.
+Desde la creación y publicación del conocimiento hasta la implementación práctica, el empaquetado multimedia y el seguimiento de resultados. Cada eje resuelve su propia tarea manteniendo su integración en un circuito institucional único.
 
-El ecosistema no reemplaza los servicios existentes ni compite con ellos. Integra sus funciones en un contorno institucional unificado basado en Chronicle OS, garantizando la transparencia de los procesos, la soberanía digital y la sostenibilidad a largo plazo de los datos.
+<div class="imarch-grid imarch-grid--cols-2">
 
-Tres niveles fundamentales del ecosistema
+  <div class="imarch-card">
+    <div class="imarch-card-title">Eje 1 — Dos revistas con revisión por pares</div>
+    <div class="imarch-card-text">Publicación científica y experta periódica, revisión por pares, identificación y registro a largo plazo de resultados, incluyendo el circuito VERDICTUM.</div>
+    <a class="imarch-card-link" href="/es/verdictum/">Ir a las revistas →</a>
+  </div>
 
-I. Contorno cienciométrico integrado
+  <div class="imarch-card">
+    <div class="imarch-card-title">Eje 2 — Centro de renovación y adaptación social</div>
+    <div class="imarch-card-text">Circuito aplicado de recuperación, adaptación y práctica socio-experta, vinculado a una lógica unificada de registro y desarrollo.</div>
+    <a class="imarch-card-link" href="/es/docs/ludus/">Abrir el eje →</a>
+  </div>
 
-Nivel de verificación y gestión del capital científico
+  <div class="imarch-card">
+    <div class="imarch-card-title">Eje 3 — Empaquetado multimedia y producción</div>
+    <div class="imarch-card-text">Maquetación e impresión, visuales y presentaciones, formatos mediáticos, acompañamiento sonoro y musical del circuito experto.</div>
+    <a class="imarch-card-link" href="/es/profile/purpurov-studio/">Ver formatos →</a>
+  </div>
 
-En una arquitectura unificada, se combinan las funciones clave de la infraestructura académica moderna:
+  <div class="imarch-card">
+    <div class="imarch-card-title">Eje 4 — Boutique de dotaciones</div>
+    <div class="imarch-card-text">Formatos limitados, de colección y de registro, artefactos y pasaportes bajo un estándar único de verificación.</div>
+    <a class="imarch-card-link" href="/es/docs/consilium/">Ir a la boutique →</a>
+  </div>
 
-• identificación de autores y equipos de investigación;
-• depósito y verificación de materiales científicos;
-• registro, seguimiento y contabilidad de la actividad de publicación;
-• fijación de la prioridad del autor y del historial de revisiones.
-
-El sistema es compatible con los estándares académicos internacionales y puede utilizarse como complemento de las soluciones existentes, incluyendo ORCID, DOI, Crossref, OJS y Zenodo.
-
-Cada preimpresión, monografía o documento legal recibe una huella digital criptográfica SHA-256, que garantiza la prueba de autoría, la hora de registro y la inmutabilidad de los materiales.
-
-II. Polígono social y aplicado
-
-Nivel de formación profesional y socialización práctica
-
-PLATAN+ representa no sólo una plataforma digital, sino también un entorno de participación aplicada, aprendizaje y adaptación profesional.
-
-Se presta especial atención a los programas de integración social, la formación de especialistas para un nuevo paradigma tecnológico y la participación de los actores en procesos reales de gestión del conocimiento.
-
-Los participantes tienen la oportunidad de:
-
-• trabajar con registros digitales y sistemas de verificación;
-• dominar las herramientas modernas de cumplimiento y gestión de datos;
-• participar en proyectos institucionales y de investigación;
-• desarrollar competencias demandadas en la economía digital.
-
-III. Propiedad intelectual como servicio
-
-Nivel de capitalización y protección de activos intangibles
-
-Los resultados de las actividades científicas, expertas y aplicadas se consideran una clase distinta de activos intelectuales.
-
-A través de la infraestructura jurídica internacional de IMARCH LTD, el ecosistema proporciona:
-
-• la fijación y protección de los derechos intelectuales;
-• la documentación y auditoría del valor comercial de los desarrollos;
-• el acompañamiento de los conocimientos técnicos y los resultados de investigación;
-• la creación de mecanismos para su posterior comercialización a nivel internacional.
-
-⚖️ Estatuto jurídico
-
-La arquitectura PLATAN+, incluyendo la lógica de interacción de los registros, los mecanismos de verificación, los modelos de integración institucional y los elementos individuales de la orquestación tecnológica, está protegida por un sistema de actos de conocimiento técnico registrados y el registro interno de IMARCH LTD de conformidad con el UK Trade Secrets Regulations 2018.
-
-PLATAN+ está configurando una infraestructura de nueva generación en la que los conocimientos científicos, los programas sociales y los activos intelectuales se convierten en elementos de un ecosistema digital unificado, transparente y sostenible.
-
-#### Modelo operativo
-
-La revista se basa en los principios de:
-- independencia editorial;
-- transparencia de los procedimientos;
-- fijación digital de los documentos;
-- protección de los derechos de autor;
-- evaluación independiente por pares.
-
-La revista no es una empresa comercial; actúa como una plataforma de investigación que solo permite cargos razonables (APC) para cubrir los gastos operativos: redacción, DOI, alojamiento, verificación de plagio.
-
-El pago de la publicación **no garantiza** la aceptación del artículo: todos los materiales se someten a una evaluación independiente.
-
-Las publicaciones gratuitas solo son posibles en casos especiales (subvenciones, artículos invitados).
+</div>
 
 <div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up">
-  <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #4b2e2e, transparent);" />
+  <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #8b7355, transparent);" />
 </div>
+
+<div id="collegium-contact"></div>
 
 &nbsp;
 
-#### Fundamento metodológico
+{{< square-image 
+     src="/images/verdictum/0005-collegium.jpeg" 
+     alt="Collegium — círculo de socios institucionales"
+     class="fade-in-up" >}}
 
-El modelo de investigación de *Chronicle OS* está orientado al análisis interdisciplinario de sistemas y procesos complejos.
+#### Collegium — para organizaciones, instituciones y socios { .fade-in-up }
 
-La revista considera:
-- los riesgos biomédicos;
-- la infraestructura digital;
-- los modelos conductuales e institucionales;
-- las cuestiones de sostenibilidad y seguridad
+Un espacio de diálogo profesional, intercambio de pericia y articulación de iniciativas conjuntas en ciencia, educación, salud y desarrollo comunitario.
 
-como elementos interconectados de un mismo entorno operativo.
+<div class="imarch-grid">
 
-El marco metodológico utiliza enfoques de:
-- análisis de sistemas;
-- estudios de resiliencia;
-- gobernanza institucional;
-- modelado complejo.
+  <div class="imarch-card imarch-card--plain">
+    <div class="imarch-card-text">Conexión a la infraestructura de nodos y a los circuitos editoriales y de archivo sobre la base de Chronicle OS</div>
+  </div>
 
-El enfoque de la revista se alinea con los principios de coordinación interdisciplinaria aplicados en el marco del concepto **One Health**.
+  <div class="imarch-card imarch-card--plain">
+    <div class="imarch-card-text">Empaquetado multimedia y soluciones editoriales llave en mano</div>
+  </div>
 
-<div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up">
-  <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #4b2e2e, transparent);" />
+  <div class="imarch-card imarch-card--plain">
+    <div class="imarch-card-text">Participación en programas consorciales, pilotos y de colaboración</div>
+  </div>
+
 </div>
 
-&nbsp;
+{{< steel_button link="/es/docs/collegium/" text="Continuar →" >}}
 
-#### Estructura de gobernanza
+{{% /details %}}
 
-Los nodos directivos y editoriales clave de la plataforma determinan:
-- la política científica;
-- los procedimientos editoriales;
-- las normas éticas;
-- los reglamentos administrativos y financieros del editor.
+{{% details "Base probatoria" %}}
 
-<div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up">
-  <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #4b2e2e, transparent);" />
+<div id="verified-base"></div>
+
+{{< square-image 
+     src="/images/verdictum/0006-evidence.jpeg" 
+     alt="Base probatoria y registros"
+     class="fade-in-up" >}}
+
+Documentos, presentaciones, publicaciones y registros que conforman la base probatoria del ecosistema y garantizan la verificabilidad de sus proyectos, decisiones y resultados.
+
+<div class="imarch-grid imarch-grid--cols-2">
+
+  <div class="imarch-card">
+    <div class="imarch-card-title">Presentación del ecosistema</div>
+    <div class="imarch-card-text">10 diapositivas (7 minutos), locución, publicación.</div>
+    <a class="imarch-card-link" href="#presentation">Ver presentación →</a>
+  </div>
+
+  <div class="imarch-card">
+    <div class="imarch-card-title">VERDICTUM · Volumen 1, n.º 1</div>
+    <div class="imarch-card-text">Número base, septiembre de 2026. Revisión por pares, identificación, registro en archivo.</div>
+    <a class="imarch-card-link" href="/es/verdictum/">Abrir VERDICTUM →</a>
+  </div>
+
+  <div class="imarch-card">
+    <div class="imarch-card-title">Registro oficial</div>
+    <div class="imarch-card-text">Documentos, declaraciones y base normativa de la institución.</div>
+    <a class="imarch-card-link" href="/es/profile/office/">Abrir el registro →</a>
+  </div>
+
+  <div class="imarch-card">
+    <div class="imarch-card-title">Circuito jurídico</div>
+    <div class="imarch-card-text">IMARCH LTD, Company No. 16791765, Inglaterra y Gales. Licencia CC BY-NC-ND 4.0.</div>
+  </div>
+
 </div>
-
-&nbsp;
-
-#### Objetivo de la plataforma
-
-Inclusión en las bases de datos de indexación internacionales:
-- **Scopus**
-- **Web of Science**
-- **DOAJ**
-
-en los primeros tres años de funcionamiento.
-
-#### Consejo Editorial
-
-**Editor Jefe:**  
-**O. Purpruv**  
-**Rol:** Fundador y Presidente del Consejo Editorial, IMARCH LTD.  
-**Sección:** Formología Universal, Registro Criptográfico de PI y Sistemas Globales de Seguridad.  
-
-**Prof. O. Kalmykov, PhD (Kharkiv, Ucrania)**  
-**Rol:** Miembro del Consejo Editorial  
-**Sección:** Infraestructura Técnica Compleja y Mecánica Aplicada.  
-
-**Prof. I. Hrytsuk, DSc, PhD (Eslovaquia / Ucrania)**  
-**Rol:** Miembro Senior del Consejo Editorial / Jefe de la Sección de Sistemas de Transporte e Ingeniería Energética.  
-**Afiliación:** Académico de la Academia de Ciencias Técnicas de Ucrania.  
-**Experiencia:** Mecánica de vehículos de transporte, motores térmicos, sistemas de monitoreo y control de infraestructuras técnicas complejas, seguridad operativa en ingeniería del transporte.  
-
-**Assoc. Prof. E. Bezrodnaya, MSc (Kharkiv, Ucrania)**  
-**Rol:** Miembro del Consejo Editorial / Jefa de la Sección de Datos Espaciales y Simulación Técnica.  
-**Afiliación:** Profesora Asociada, Experta en Diseño Computacional y Modelado 3D.  
-**Experiencia:** Análisis de datos espaciales, arquitectura de flujo de trabajo basada en Blender, ingeniería de arte digital y simulación CAD.  
-
-**Dra. Yulia Klay, PhD (Varsovia, Polonia)**  
-**Rol:** Miembro del Consejo Editorial  
-**Sección:** Arquitectura Digital, Simulación Técnica y Sistemas de Vértices.  
-
-<div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up">
-  <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #4b2e2e, transparent);" />
-</div>
-
-#### Miembros Honorarios y Legado Fundamental
-
-* **Miembros Honorarios y Legado Fundamental:**
-  * **Prof. Mykola G. Shcherban, MD, PhD (In Memoriam)**
-    * *Académico Fundador de la Ciencia de la Salud Ambiental y Seguridad del Agua (Universidad Nacional Médica de Kharkiv).*
-    * El legado del profesor M.G. Shcherban en ecología, toxicología y seguridad de los sistemas hídricos constituye la base fundamental de la Sección de Seguridad Biomédica de la revista Chronicle OS. La implementación de sus trabajos de archivo e inéditos asegura la integración de la escuela higienista clásica de Kharkiv en la matriz global interdisciplinaria **One Health Systems Engineering**.
-
-{{< project-hub >}}
-
-</details>
-
-<details>
-  <summary>Normas de revisión por pares🔻</summary>
-
-La revista *Chronicle OS* aplica el sistema de **revisión por pares en doble ciego (double‑blind peer review)**.
-
-Las identidades de los autores están ocultas para los revisores, y los revisores permanecen desconocidos para los autores.  
-Esta norma elimina los factores subjetivos y garantiza la independencia de la evaluación experta.
-
-<div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up">
-  <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #4b2e2e, transparent);" />
-</div>
-
-&nbsp;
-
-#### REGLAMENTO Y ETAPAS DE LA EVALUACIÓN
-
-#### Registro del preprint y fijación de derechos
-
-- Al recibir el manuscrito, la redacción le asigna un identificador único del sistema.  
-- El archivo original se somete a un sellado criptográfico con generación de un **hash SHA‑256**.  
-- En el sitio web oficial solo se publica una **Ficha de prepublicación** (título, resumen, palabras clave y candado hash).  
-- El texto completo del artículo se conserva en el repositorio institucional de IMARCH LTD para proteger la propiedad intelectual del autor.  
-
-#### Selección inicial y designación de revisores
-
-- El Editor Jefe verifica la conformidad del material con los perfiles científicos de la revista:  
-  - Formología Universal  
-  - Gestión de Sistemas Complejos  
-  - Seguridad Humana  
-- Si el resultado es positivo, el texto anonimizado se envía a dos expertos independientes del consejo editorial o a revisores externos.  
-
-#### Plazos y veredictos de la evaluación
-
-- El plazo estándar de revisión es de **hasta 6 semanas**.  
-- Veredictos posibles:  
-  - **Accepted (Aceptado):** el artículo pasa al estado de publicación, se prepara el diseño final, se revelan el texto y el nombre del autor.  
-  - **Minor/Major Revision (Revisión menor/mayor):** el material se devuelve al autor para corregir inexactitudes técnicas o conceptuales.  
-  - **Rejected (Rechazado):** el artículo se rechaza. La ficha en el sitio recibe el estado *Rejected*, y el texto completo permanece para siempre cerrado en el archivo de rechazos sin acceso público.  
-
-#### Carácter definitivo de la decisión
-
-- La decisión del consejo editorial es definitiva.  
-- No puede ser apelada por los autores.  
-
-<div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up">
-  <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #4b2e2e, transparent);" />
-</div>
-
-{{< morebutton target="https://github.com/Imperium-Silentii/formological-consulting/tree/main" text="ENTRADA RESTRINGIDA" >}}
-
-&nbsp;
-
-</details>
-
-<details>
-  <summary>Ética de la publicación🔻</summary>
-
-La revista internacional **Chronicle OS** se guía por los principios del Comité de Ética de Publicaciones (COPE) y establece estándares estrictos de transparencia para todos los participantes en el proceso editorial.
 
 {{< vis-concept-paper-link >}}
 
-#### Ética de la publicación y obligaciones de los autores
+<div id="contacts"></div>
 
-Al enviar material a la revista Chronicle OS, los autores garantizan que:
+<div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up">
+  <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #4b2e2e, transparent);" />
+</div>
 
-* La investigación presentada es original, no ha sido publicada anteriormente y no está siendo considerada por otras publicaciones.
-* El material no contiene elementos de plagio, falsificación de datos o apropiación indebida.
-* Todos los coautores han realizado una contribución sustancial al trabajo y aceptan su envío para la preverificación.
+<div class="pixel-perfect-square" onclick="smartToggle(this)" style="
+    position: relative; 
+    width: 100%; 
+    aspect-ratio: 1 / 1; 
+    overflow: hidden; 
+    border-radius: 8px; 
+    cursor: pointer;
+    background: #000;
+    margin-bottom: 20px;">
+    
+  <video 
+    class="q-hub-video"
+    autoplay 
+    muted 
+    loop 
+    playsinline
+    preload="auto"
+    poster="/images/banners/001.jpg"
+    style="
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transform: translate(-50%, -50%);">
+    <source src="/video/Actor-8888.mp4" type="video/mp4">
+  </video>
 
-La redacción se reserva el derecho de utilizar scripts automatizados y evaluación experta para detectar cualquier forma de manipulación de contenido.
+  <div class="sound-label" style="
+      position: absolute;
+      top: 15px;
+      right: 15px;
+      padding: 5px 10px;
+      background: rgba(139, 115, 85, 0.8);
+      color: white;
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      border-radius: 4px;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+      pointer-events: none;
+      z-index: 10;">
+      Audio Active
+  </div>
+</div>
 
-#### Política de cargos por procesamiento de artículos (APC)
+<script>
+function smartToggle(container) {
+  const v = container.querySelector('.q-hub-video');
+  const status = container.querySelector('.sound-label');
+  if (!v || !status) return;
+  if (v.muted) {
+    v.muted = false;
+    v.play();
+    status.style.opacity = '1';
+  } else {
+    v.muted = true;
+    status.style.opacity = '0';
+  }
+}
+</script>
 
-La revista Chronicle OS opera bajo el modelo de acceso abierto (Open Access) después de la revisión, no tiene financiamiento externo y no aloja publicidad comercial.
+#### Estado del proyecto VIS REALITATIS™ { .fade-in-up }
 
-Para mantener la infraestructura digital de la plataforma, se ha establecido una tarifa fija de procesamiento (APC) de **£150 (ciento cincuenta libras esterlinas)** por manuscrito enviado.
+El proyecto del centro de renovación y adaptación social de veteranos VIS REALITATIS™ es el proyecto productivo base de IMARCH LTD (Reino Unido), implementado dentro de la amplia infraestructura institucional de Chronicle OS Documentation System.
 
-**Disposiciones reglamentarias esenciales de los APC:**
+En la etapa actual se conforma el núcleo base del sistema y el primer registro de cofundadores y participantes.
 
-1. La tarifa es cobrada por el operador de la plataforma — **IMARCH LTD (UK)** — exclusivamente para cubrir los costos de mantenimiento técnico: sellado criptográfico, generación de hashes SHA‑256, pago de revisores independientes y soporte de los servidores del depósito.
+La inclusión y determinación del rango de cofundador se realiza en función de una contribución experta y/o financiera al desarrollo del proyecto, bajo las garantías de IMARCH LTD (UK).
 
-2. **El pago de los APC no es una compra de la publicación.** La tarifa se paga en la etapa de preverificación para iniciar el mecanismo de evaluación.
+Número de registro de la empresa: 16791765
+Infraestructura institucional: Chronicle OS Documentation System
+Estado del proyecto: conformación del núcleo base y del registro de participantes
 
-3. Si, como resultado de la revisión por pares en doble ciego, el artículo es rechazado (veredicto *Rejected*), **el monto de los APC no se reembolsa** porque el trabajo de infraestructura de análisis y revisión del material se ha realizado por completo. En este caso, el material se empaqueta en un archivo cerrado sin derecho a demostración pública.
+{{< steel_button link="/es/profile/vis-realitatis/donor/" text="CONVERTIRSE EN COFUNDADOR" >}}
 
-Los intentos de presionar al consejo editorial, ofrecer beneficios indebidos o violar la ética académica conducen a la cancelación inmediata del manuscrito en cualquier etapa sin reembolso de las tarifas pagadas.
+&nbsp; 
 
-{{< chronicle-os-intro >}}
+### ✍️ Contactos y Collegium
 
-### ✍️ Convertirse en autor o revisor
+Para consultas sobre la conexión a la infraestructura Chronicle OS, publicación, participación en programas y alianzas, póngase en contacto directamente:
 
-La revista **Chronicle OS** invita a investigadores, profesionales y especialistas interdisciplinarios a publicar artículos, registrar previamente protocolos y participar en la revisión por pares en doble ciego.
-
-Si desea publicar un artículo, proponer un número especial u obtener asesoramiento sobre la adaptación de un método, envíe una consulta a la redacción.
-
-**Política de confidencialidad:** No recopilamos datos personales de los visitantes, no utilizamos la información de contacto para enviar correos no deseados ni compartimos información con terceros.
+**Email:** [info@imarch.ltd](mailto:info@imarch.ltd)  
+**Portal:** [imarch.ltd](https://imarch.ltd)
 
 <div align="center">
   <a href="mailto:info@imarch.ltd">
@@ -327,96 +365,37 @@ Si desea publicar un artículo, proponer un número especial u obtener asesorami
   </a>
 </div>
 
-</details>
+<div id="registr"></div>
 
-<div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up">
-  <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #4b2e2e, transparent);" />
-</div>
+{{% /details %}}
 
-&nbsp;
+{{< account-gate >}}
 
-<style>
-/* Animation of emoji mask for teaser */
-.emoji-teaser {
-    text-align: center;
-    margin-bottom: 1.5rem;
-}
+&nbsp; 
 
-.teaser-emoji {
-    font-size: 4.5rem;
-    display: inline-block;
-    animation: magicAppear 2s ease-out, floatMask 4s ease-in-out 2s infinite;
-    filter: drop-shadow(0 5px 15px rgba(156, 39, 176, 0.3));
-    transform-origin: center;
-}
+{{< persona-socials >}}
 
-@keyframes magicAppear {
-    0% {
-        opacity: 0;
-        transform: scale(0.5) rotate(-180deg);
-        filter: blur(10px);
+<script>
+(function () {
+  function openAncestors(el) {
+    var node = el;
+    while (node && node !== document.body) {
+      if (node.tagName === 'DETAILS' && !node.open) node.open = true;
+      if (node.classList &&
+          (node.classList.contains('accordion-closed') || node.classList.contains('is-collapsed'))) {
+        node.classList.remove('accordion-closed');
+        node.classList.remove('is-collapsed');
+      }
+      node = node.parentElement;
     }
-    50% {
-        opacity: 0.8;
-        transform: scale(1.1) rotate(-10deg);
-        filter: blur(2px) drop-shadow(0 0 20px rgba(156, 39, 176, 0.7));
-    }
-    100% {
-        opacity: 1;
-        transform: scale(1) rotate(0deg);
-        filter: drop-shadow(0 5px 15px rgba(156, 39, 176, 0.3));
-    }
-}
-
-@keyframes floatMask {
-    0%, 100% {
-        transform: translateY(0) rotate(0deg);
-        filter: drop-shadow(0 5px 15px rgba(156, 39, 176, 0.3));
-    }
-    25% {
-        transform: translateY(-8px) rotate(2deg);
-        filter: drop-shadow(0 10px 20px rgba(156, 39, 176, 0.5));
-    }
-    50% {
-        transform: translateY(-4px) rotate(-1deg);
-        filter: drop-shadow(0 8px 18px rgba(156, 39, 176, 0.4));
-    }
-    75% {
-        transform: translateY(-6px) rotate(1deg);
-        filter: drop-shadow(0 12px 22px rgba(156, 39, 176, 0.6));
-    }
-}
-
-/* Hover effect */
-.teaser-emoji:hover {
-    animation-play-state: paused;
-    transform: scale(1.1) rotate(5deg);
-    filter: drop-shadow(0 0 25px rgba(156, 39, 176, 0.8)) brightness(1.1);
-    transition: all 0.3s ease;
-}
-
-/* Responsiveness */
-@media (max-width: 768px) {
-    .teaser-emoji {
-        font-size: 3.5rem;
-    }
-}
-
-@media (max-width: 480px) {
-    .teaser-emoji {
-        font-size: 2.8rem;
-    }
-}
-</style>
-
-<div class="emoji-teaser">
-    <div class="teaser-emoji">🏛️</div>
-</div>
-
-#### VERIFICACIÓN INSTITUCIONAL
-
-#### Artículos de la revista y redes sociales
-
-Cada entrada en este rastreador está directamente vinculada a un archivo protegido e inmutable. El acceso a los textos completos de los documentos y a la verificación de autoría en la etapa de revisión está limitado y se concede exclusivamente a los reguladores oficiales y a los revisores especializados designados.
-
-{{< chronicle-posts-accordion-full >}}
+  }
+  window.addEventListener('hashchange', function () {
+    var hash = window.location.hash;
+    if (!hash || hash.length < 2) return;
+    var target = document.getElementById(hash.slice(1));
+    if (!target) return;
+    openAncestors(target);
+    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+})();
+</script>

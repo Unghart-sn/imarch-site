@@ -3,27 +3,106 @@ title: "КОНСИЛІУМ"
 type: "section"
 translationKey: "bonus-boutique"
 layout: list
-css: ["css/ungchart.css"]
+css: ["css/ungchart.css", "css/imarch-cards.css"]
 ---
 
 {{< square-image
-src="/images/banners/0045.png" 
-alt="IMARCH Bonus Boutique – Modular digital and physical artifacts"
+src="/images/banners/Bonus-1.webp" 
+alt="IMARCH Bonus Boutique – Модульні цифрові та фізичні артефакти"
 class="fade-in-up" >}}
 
-#### Бонус-Бутік { .fade-in-up }
+#### Бонус-бутик { .fade-in-up }
 
-Інженерний простір готових модулів, кастомізацій та екосистемних артефактів. Тут фундаментальна наука Chronicle OS матеріалізується у виконавчі інструменти для бізнесу та життя.
+##### IMARCH LTD · Company No. 16791765 · Англія та Уельс
 
-<div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up"> <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #8b7355, transparent);" /> </div>
+---
 
-{{< steel_button link="/ru/docs/consilium/public-offer/" text="Оферта" >}}
+{{< steel_button link="#presentation" text="Презентація" >}}
 
-{{< steel_button link="https://t.me/imarch_chronical_bot" text="Стежити за новими активами" >}}
+---
+
+Ласкаво просимо до Бонус-Бутику — інженерного простору готових рішень, модульних кастомізацій та екосистемних артефактів IMARCH. Тут фундаментальна наука Chronicle OS матеріалізується в конкретні інструменти для вашого бізнесу й життя.
+
+
+<section class="tags-list" style="margin-top:30px;">
+    <button onclick="location.href='#deconstruktion'">🏛️ Артефакти</button>
+    <button onclick="location.href='#upravlenie'">📚 Лінія</button>
+    <button onclick="location.href='#verified'">🤝 Каталог</button>
+    <button onclick="location.href='#scenarii'">📊 Замовлення</button>
+    <button onclick="location.href='#contacts'">✍️ Вітрина</button>
+</section>
+
+---
+
+<div class="imarch-devis fade-in-up">Девіз: «Ідеї та дії — у сталі проєкти й працюючі спільноти»</div>
+
+---
 
 &nbsp;
 
-{{< copilot-navigator-card >}}
+<div id="presentation"></div>
+
+{{< r2video
+  src="https://pub-8199817aef874bd5bbc783fefd2f38c7.r2.dev/present-1.webm"
+  poster="/images/26-08-31-umss-pres-10.jpg"
+>}}
+
+{{< navigator-widget
+  api_url="https://imarch-navigator.chronosolexandr.workers.dev"
+  exp_url="/uk/verdictum/vr-0028/"
+>}}
+
+---
+
+<div id="deconstruktion"></div>
+
+&nbsp;
+
+{{< square-image
+src="/images/banners/Bonus-2.webp" 
+alt="Цифрові модулі та фізична ідентичність"
+class="fade-in-up" >}}
+
+#### Екосистемні артефакти та Пакети { .fade-in-up }
+
+Кожен продукт супроводжується повною специфікацією, хеш-верифікацією та офіційним юридичним супроводом від IMARCH LTD.
+
+<details> <summary>Продуктова лінійка 🔻</summary>
+
+<div id="upravlenie"></div>
+
+Кожен елемент бутику — від суверенного коду віджета до фізичного одягу — спроєктований як частина єдиного контуру. Це маркери залученості, що підтверджують ваш статус та інтеграцію в інституційний консорціум.
+
+Бонус-Бутик оперує принципом фіксованих інфраструктурних пакетів, виключаючи приховані підписки й платежі.
+
+Ми розгорнули вітрину базових продуктів і надбудов. Оберіть необхідний модуль для розширення вашої цифрової або фізичної суверенності.
+
+Бутик поділено на три фундаментальні напрями: цифрові надбудови, системний консалтинг і фізична ідентичність.
+
+🔹 Цифрові модулі Навігатора
+
+Кастомізовані версії базового віджета під вузькі завдання (Навігатор для Видавництв, Навігатор для E-commerce, Електронні Меморіальні Офіси).
+
+🔹 Інституційний консалтинг
+
+Архітектура підготовки до складних переговорів і розробка індивідуальних КЕП-регламентів управління знаннями (AI Governance Engineering).
+
+🔹 Фізичний контур і перезавантаження
+
+- Корпоративний одяг: маніфест суверенітету в реальному світі.
+- Освітні треки: ментальний детокс і тури «Відпочинок зі Сенсом» для топ-менеджменту.
+
+⚖️ Висновок:
+
+Будь-яке рішення з Бонус-Бутику — це інвестиція в автономію вашої соціосистеми.
+
+{{< steel_button link="/uk/docs/consilium/public-offer/" text="Офер" >}}
+
+</details>
+
+<details> <summary>Каталог рішень 🔻</summary>
+
+<div id="verified"></div>
 
 <!-- ===== БАНЕРНА КАРТКА: BASE ISSUE VERDICTUM ===== -->
 <div class="custom-card-banner verdictum-banner">
@@ -32,51 +111,70 @@ class="fade-in-up" >}}
   <div class="banner-sub">Genesis Vault — суверенний архів візуального стандарту IMARCH.
 
 Повний корпус колекційного комплексу: 1 установчий маніфест,
-12 мультипаспортів стилів, 72 лімітовані лоти, єдиний контур
+12 мультипаспортів стилів, 72 лімітованих лоти, єдиний контур
 криптографічної верифікації SHA-256.
 
 Hic stilus est standardum visualis sui iuris IMARCH LTD UK.</div>
   <a href="/uk/docs/archivum/rn-0044-gd-0001/" class="banner-btn">ВІДКРИТИ ЗМІСТ →</a>
 </div>
 
-<section class="tags-list"> <button onclick="location.href='/en/boutique/'">🌐 Вітрина Бутіку</button> <button onclick="location.href='/en/tags/widgets/'">🧩 Віджети</button> <button onclick="location.href='/en/tags/tours/'">🌲 Досвід</button> <button onclick="location.href='/en/tags/artifacts/'">💎 Артефакти</button> </section>
-
 <div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up"> <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #8b7355, transparent);" /> </div>
 
-{{< square-image
-src="/images/banners/0046.png" 
-alt="Digital Modules and Physical Identity"
-class="fade-in-up" >}}
+<div class="imarch-grid imarch-grid--cols-2">
 
-#### Екосистемні артефакти та пакети { .fade-in-up }
+  <div class="imarch-card">
+    <div class="imarch-card-num">01</div>
+    <div class="imarch-card-title">Токени та інвестиційний контур</div>
+    <div class="imarch-card-text">Інвестиційний меморандум IMARCH LTD, структура участі та умови придбання токенів екосистеми.</div>
+    <a class="imarch-card-link" href="/uk/docs/collegium/investment-memorandum/">Відкрити меморандум →</a>
+  </div>
 
-Кожен продукт супроводжується повною специфікацією, хеш-верифікацією та офіційним юридичним супроводом від IMARCH LTD.
+  <div class="imarch-card">
+    <div class="imarch-card-num">02</div>
+    <div class="imarch-card-title">Сертифікат мітки часу</div>
+    <div class="imarch-card-text">Криптографічна фіксація авторського пріоритету та провенансу документів за стандартом RFC 3161.</div>
+    <a class="imarch-card-link" href="/uk/docs/consilium/cbb-0002/">Оформити сертифікат →</a>
+  </div>
 
-<details> <summary>Продуктова лінійка 🔻</summary>
+  <div class="imarch-card">
+    <div class="imarch-card-num">03</div>
+    <div class="imarch-card-title">Цифровий сейф · Digital Vault</div>
+    <div class="imarch-card-text">Захищене хмарне сховище еталонних файлів із прив'язкою до реєстру верифікації (база 100 МБ + розширення).</div>
+    <a class="imarch-card-link" href="/uk/docs/consilium/cbb-0006/">Відкрити сейф →</a>
+  </div>
 
-Від суверенного коду віджета до фізичного одягу — кожен елемент спроєктовано як частину єдиного контуру. Це маркери залученості, що підтверджують ваш статус та інтеграцію в інституційний консорціум.
+  <div class="imarch-card">
+    <div class="imarch-card-num">04</div>
+    <div class="imarch-card-title">Відео-аудіопрезентація · PASSPORT-PACK</div>
+    <div class="imarch-card-text">Складання інституційної презентації та озвучення на базі формального технічного паспорта об'єкта.</div>
+    <a class="imarch-card-link" href="/uk/docs/consilium/cbb-0003/">Замовити презентацію →</a>
+  </div>
 
-Бонус-Бутік працює за принципом фіксованих інфраструктурних пакетів — без прихованих підписок та періодичних платежів.
+<div class="imarch-card">
+    <div class="imarch-card-num">05</div>
+    <div class="imarch-card-title">CHRONICLE OS NAVIGATOR™ · Інфраструктурний шлюз</div>
+    <div class="imarch-card-text">Допомагає швидко знаходити потрібну інформацію про товари, послуги та розділи сайту, скорочуючи час пошуку й знижуючи рутину під час навігації базою знань.</div>
+    <a class="imarch-card-link" href="/uk/docs/consilium/cbb-0001/">Відкрити лот →</a>
+  </div>
 
-Три фундаментальні вертикалі:
-🔹 **Цифрові модулі** – кастомізовані віджети Навігатора для видавництв, електронної комерції та електронних меморіальних офісів.
-🔹 **Інституційний консалтинг** – архітектура підготовки до складних переговорів та розробка індивідуальних КЕП-регламентів управління знаннями (AI Governance Engineering).
-🔹 **Фізичний контур та перезавантаження** – корпоративний одяг (маніфест суверенності), ментальний детокс та тури «Відпочинок зі Смислом» для топ-менеджменту.
+  <div class="imarch-card">
+    <div class="imarch-card-num">06</div>
+    <div class="imarch-card-title">ПРЕМІАЛЬНА ВЕРСТКА ВАШОЇ МОНОГРАФІЇ</div>
+    <div class="imarch-card-text">Професійне видавниче складання та типографська підготовка монографії в єдиному інституційному стандарті.</div>
+    <a class="imarch-card-link" href="/uk/docs/consilium/cbb-0004/">Детальніше про лот →</a>
+  </div>
 
-⚖️ Кожне рішення — це інвестиція в автономію вашої соціосистеми.
-</details>
+</div> 
 
-<details> <summary>Каталог рішень 🔻</summary> <div class="accordion-content"> <a href="/en/boutique/navigator-widgets/" class="soft-button">🧩 Модулі Навігатора (Видавництва / Магазини)</a> <a href="/en/boutique/office-sites/" class="soft-button">💻 Офіс-Сайти під ключ (Hugo / Beautiful Hugo)</a> <a href="/en/boutique/consulting/" class="soft-button">👔 AI Governance & Переговори (Консалтинг)</a> <a href="/en/boutique/tokens-franchise/" class="soft-button">🪙 Токени & Вузли франшизи Chronicle OS</a> <a href="/en/boutique/corp-wear/" class="soft-button">🧥 Корпоративний одяг (Мерч Екосистеми)</a> <a href="/en/boutique/tours/" class="soft-button">🌲 Тури «Відпочинок зі Смислом» та Курси Самомасажу</a> </div> </details>
+</div> </details>
 
 <details> <summary>Оформити замовлення 🔻</summary>
-Для придбання ліцензій, токенів або бронювання турів перезавантаження — надішліть запит, підписаний КЕП, на офіційну адресу або зверніться до диспетчера.
+
+<div id="scenarii"></div>
+
+Для придбання ліцензій, токенів або бронювання турів перезавантаження зареєструйте особистий акаунт, усередині якого вам відкривається доступ до лотів бонус-бутику «Консиліум».
 
 <div align="center"> <a href="mailto:info@imarch.ltd"> <img class="imarch-icon" src="/images/ikons/silver/email.png" alt="Email"> </a> </div>
-</details>
-
-<div style="width: 100%; text-align: center; margin: 3rem 0;"> <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #4b2e2e, transparent);" /> </div>
-
-&nbsp;
 
 <div class="pixel-perfect-square" onclick="smartToggle(this)" style="
     position: relative; 
@@ -142,21 +240,29 @@ function smartToggle(container) {
 }
 </script>
 
-#### VIS REALITATIS™ — Статус проєкту { .fade-in-up }
+#### Статус проєкту VIS REALITATIS™ { .fade-in-up }
 
-Центр реновації та соціальної адаптації ветеранів VIS REALITATIS™ — базовий виробничий проєкт IMARCH LTD (Велика Британія), що реалізується в межах інституційної інфраструктури Chronicle OS Documentation System.
+Проєкт центру реновації та соціальної адаптації ветеранів VIS REALITATIS™ є базовим виробничим проєктом IMARCH LTD (Велика Британія), що реалізується в рамках широкої інституційної інфраструктури Chronicle OS Documentation System.
 
-На поточному етапі триває формування ядра системи та першого реєстру співзасновників і учасників.
+На поточному етапі формується базове ядро системи та перший реєстр співзасновників і учасників.
 
-Доступ надається через включення співзасновників до офіційного реєстру реципієнтів інституційних знаків відмінності.
+Доступ здійснюється через включення співзасновників до офіційного реєстру реципієнтів інституційних знаків розрізнення.
 
-Ранг співзасновника визначається на підставі експертного та/або фінансового внеску в розвиток проєкту під гарантіями IMARCH LTD (UK).
+Включення та визначення рангу співзасновника здійснюється на підставі експертного та/або фінансового внеску в розвиток проєкту, під гарантіями IMARCH LTD (UK).
 
 Реєстраційний номер компанії: 16791765
 Інституційна інфраструктура: Chronicle OS Documentation System
-Статус проєкту: формування ядра та реєстру учасників
+Статус проєкту: формування базового ядра та реєстру учасників
 
-{{< steel_button link="/ru/profile/vis-realitatis/donor/" text="СТАТИ СПІВЗАСНОВНИКОМ" >}}
+{{< steel_button link="/uk/profile/vis-realitatis/donor/" text="СТАТИ СПІВЗАСНОВНИКОМ" >}}
+
+</details>
+
+{{< account-gate >}}
+
+<div style="width: 100%; text-align: center; margin: 3rem 0;"> <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #4b2e2e, transparent);" /> </div>
+
+<div id="contacts"></div>
 
 &nbsp;
 
@@ -164,7 +270,7 @@ function smartToggle(container) {
     <div class="teaser-emoji">🏛️</div>
 </div>
 
-#### БОНУС-БУТІК
+#### БОНУС-БУТИК
 #### Простір капіталізації лояльності та цифрових активів
 
 Закрита вітрина екосистеми, де активність і верифіковані дії суб'єктів Chronicle OS конвертуються в ексклюзивні привілеї, цифрові артефакти та інституційні продукти IMARCH LTD.
@@ -250,7 +356,8 @@ details[open] summary {
   background: #ebebeb;
   transform: translateX(3px);
 }
-/* ===== БАННЕРНАЯ КАРТОЧКА: BASE ISSUE VERDICTUM ===== */
+
+/* ===== БАНЕРНА КАРТКА: BASE ISSUE VERDICTUM ===== */
 
 .custom-card-banner.verdictum-banner {
     background: linear-gradient(145deg, #fdfaf5, #f0ebe0);
@@ -387,5 +494,5 @@ details[open] summary {
 </div>
 
 <p style="margin-top: 2rem; font-style: italic; color: #666;">
-  Тут акумульовано унікальні ноу-хау, лімітовані доступи до закритих аналітичних модулів, кастомні рішення та партнерські преференції. Бонус-Бутік це не комерційний маркетплейс, а закритий контур розподілу цінності для учасників Консорціуму. Кожен актив є прямим еквівалентом вашого внеску в розвиток системи.
+  Тут акумульовано унікальні ноу-хау, лімітовані доступи до закритих аналітичних модулів, кастомні рішення й партнерські преференції. Бонус-бутик — це не комерційний маркетплейс, а закритий контур розподілу цінності для учасників Консорціуму, де кожен актив є прямим еквівалентом вашого внеску в розвиток системи.
 </p>

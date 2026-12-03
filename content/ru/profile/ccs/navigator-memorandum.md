@@ -8,8 +8,8 @@ description: "Инфраструктурный шлюз навигации и у
 ---
 
 {{< square-image 
-     src="/images/banners/0041.png" 
-     alt="Инфраструктурный шлюз навигации"
+     src="/images/butick/0001.png" 
+     alt="IMARCH Bonus Boutique"
      class="fade-in-up" >}}
 
 <!-- ============================================================ -->

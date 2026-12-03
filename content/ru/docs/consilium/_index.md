@@ -15,34 +15,24 @@ class="fade-in-up" >}}
 
 ##### IMARCH LTD · Company No. 16791765 · Англия и Уэльс
 
-Добро пожаловать в Бонус-Бутик, инженерное пространство готовых решений, модульных кастомизаций и экосистемных артефактов IMARCH. Здесь фундаментальная наука Chronicle OS материализуется в конкретные инструменты для вашего бизнеса и жизни.
-
-{{< steel_button link="/ru/docs/consilium/public-offer/" text="Оффер" >}}
-
 ---
 
 {{< steel_button link="#presentation" text="Презентация" >}}
 
 ---
 
-<div class="imarch-spec fade-in-up">
-  <div class="imarch-spec-row">
-    <div class="imarch-spec-label">Оператор</div>
-    <div class="imarch-spec-value">IMARCH LTD (Company No. 16791765, Англия и Уэльс)</div>
-  </div>
-  <div class="imarch-spec-row">
-    <div class="imarch-spec-label">Инфраструктурный контур</div>
-    <div class="imarch-spec-value">Chronicle OS 8888 · Chronicle Communication System (CCS)</div>
-  </div>
-  <div class="imarch-spec-row">
-    <div class="imarch-spec-label">Экспертиза и партнёрство</div>
-    <div class="imarch-spec-value">Институт RDIAR · Консорциум PLATAN+ · VERDICTUM</div>
-  </div>
-  <div class="imarch-spec-row">
-    <div class="imarch-spec-label">Правовой режим</div>
-    <div class="imarch-spec-value">Действующее право, режимы защиты информации и коммерческой тайны · Лицензия CC BY-NC-ND 4.0</div>
-  </div>
-</div>
+Добро пожаловать в Бонус-Бутик, инженерное пространство готовых решений, модульных кастомизаций и экосистемных артефактов IMARCH. Здесь фундаментальная наука Chronicle OS материализуется в конкретные инструменты для вашего бизнеса и жизни.
+
+
+<section class="tags-list" style="margin-top:30px;">
+    <button onclick="location.href='#deconstruktion'">🏛️ Артефакты</button>
+    <button onclick="location.href='#upravlenie'">📚 Линия</button>
+    <button onclick="location.href='#verified'">🤝 Каталог</button>
+    <button onclick="location.href='#scenarii'">📊 Заказ</button>
+    <button onclick="location.href='#contacts'">✍️ Витрина</button>
+</section>
+
+---
 
 <div class="imarch-devis fade-in-up">Девиз: «Идеи и действия — в устойчивые проекты и работающие сообщества»</div>
 
@@ -64,55 +54,7 @@ class="fade-in-up" >}}
 
 ---
 
-<!-- ===== БАННЕРНАЯ КАРТОЧКА: BASE ISSUE VERDICTUM ===== -->
-<div class="custom-card-banner verdictum-banner">
-  <span class="banner-emoji">📚</span>
-  <div class="banner-title">КОЛЛЕКЦИЯ ВИЗУАЛЬНЫХ СТАНДАРТОВ</div>
-  <div class="banner-sub">Genesis Vault — суверенный архив визуального стандарта IMARCH.
-
-Полный корпус коллекционного комплекса: 1 учредительный манифест,
-12 мультипаспортов стилей, 72 лимитированных лота, единый контур
-криптографической верификации SHA-256.
-
-Hic stilus est standardum visualis sui iuris IMARCH LTD UK.</div>
-  <a href="/ru/docs/archivum/rn-0044-gd-0001/" class="banner-btn">ОТКРЫТЬ СОДЕРЖАНИЕ →</a>
-</div>
-
-<section class="tags-list"> <button onclick="location.href='/en/boutique/'">🌐 Boutique Home</button> <button onclick="location.href='/en/tags/widgets/'">🧩 Widgets</button> <button onclick="location.href='/en/tags/tours/'">🌲 Experience</button> <button onclick="location.href='/en/tags/artifacts/'">💎 Artefacts</button> </section>
-
-<div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up"> <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #8b7355, transparent);" /> </div>
-
-<div class="imarch-grid imarch-grid--cols-2">
-
-  <div class="imarch-card">
-    <div class="imarch-card-num">01</div>
-    <div class="imarch-card-title">Токены и инвестиционный контур</div>
-    <div class="imarch-card-text">Инвестиционный меморандум IMARCH LTD, структура участия и условия приобретения токенов экосистемы.</div>
-    <a class="imarch-card-link" href="/ru/docs/collegium/investment-memorandum/">Открыть меморандум →</a>
-  </div>
-
-  <div class="imarch-card">
-    <div class="imarch-card-num">02</div>
-    <div class="imarch-card-title">Сертификат метки времени</div>
-    <div class="imarch-card-text">Криптографическая фиксация авторского приоритета и провенанса документов по стандарту RFC 3161.</div>
-    <a class="imarch-card-link" href="/ru/docs/consilium/cbb-0002/">Оформить сертификат →</a>
-  </div>
-
-  <div class="imarch-card">
-    <div class="imarch-card-num">03</div>
-    <div class="imarch-card-title">Цифровой сейф · Digital Vault</div>
-    <div class="imarch-card-text">Защищённое облачное хранилище эталонных файлов с привязкой к реестру верификации (база 100 МБ + расширение).</div>
-    <a class="imarch-card-link" href="/ru/docs/consilium/cbb-0006/">Открыть сейф →</a>
-  </div>
-
-  <div class="imarch-card">
-    <div class="imarch-card-num">04</div>
-    <div class="imarch-card-title">Видео-аудиопрезентация · PASSPORT-PACK</div>
-    <div class="imarch-card-text">Сборка институциональной презентации и озвучки на базе формального технического паспорта объекта.</div>
-    <a class="imarch-card-link" href="/ru/docs/consilium/cbb-0003/">Заказать презентацию →</a>
-  </div>
-
-</div>
+<div id="deconstruktion"></div>
 
 &nbsp;
 
@@ -127,6 +69,8 @@ class="fade-in-up" >}}
 
 <details> <summary>Продуктовая линейка 🔻</summary>
 
+<div id="upravlenie"></div>
+
 Каждый элемент бутика от суверенного кода виджета до физической одежды спроектирован как часть единого контура. Это маркеры вовлеченности, подтверждающие ваш статус и интеграцию в институциональный консорциум.
 
 Бонус-Бутик оперирует принципом фиксированных инфраструктурных пакетов, исключая скрытые подписки и платежи.
@@ -136,23 +80,99 @@ class="fade-in-up" >}}
 Бутик разделен на три фундаментальных направления: цифровые надстройки, системный консалтинг и физическая идентичность.
 
 🔹 Цифровые модули Навигатора
+
 Кастомизированные версии базового виджета под узкие задачи (Навигатор для Издательств, Навигатор для E-commerce, Электронные Мемориальные Офисы).
 
 🔹 Институциональный консалтинг
+
 Архитектура подготовки к сложным переговорам и разработка индивидуальных КЭП-регламентов управления знаниями (AI Governance Engineering).
 
 🔹 Физический контур и перезагрузка
+
 - Корпоративная одежда: манифест суверенитета в реальном мире.
 - Образовательные треки: ментальный детокс и туры «Отдых со Смыслом» для топ-менеджмента.
 
 ⚖️ Заключение:
+
 Любое решение из Бонус-Бутика это инвестиция в автономию вашей социосистемы.
+
+{{< steel_button link="/ru/docs/consilium/public-offer/" text="Оффер" >}}
+
 </details>
 
-<details> <summary>Каталог решений 🔻</summary> <div class="accordion-content"> <a href="/en/boutique/navigator-widgets/" class="soft-button">🧩 Модули Навигатора (Издательства / Магазины)</a> <a href="/en/boutique/office-sites/" class="soft-button">💻 Офис-Сайты под ключ (Hugo / Beautiful Hugo)</a> <a href="/en/boutique/consulting/" class="soft-button">👔 AI Governance & Переговоры (Консалтинг)</a> <a href="/en/boutique/tokens-franchise/" class="soft-button">🪙 Токены & Узлы франшизы Chronicle OS</a> <a href="/en/boutique/corp-wear/" class="soft-button">🧥 Корпоративная одежда (Мерч Экосистемы)</a> <a href="/en/boutique/tours/" class="soft-button">🌲 Туры «Отдых со Смыслом» & Курсы Самомассажа</a> </div> </details>
+<details> <summary>Каталог решений 🔻</summary>
+
+<div id="verified"></div>
+
+<!-- ===== БАННЕРНАЯ КАРТОЧКА: BASE ISSUE VERDICTUM ===== -->
+<div class="custom-card-banner verdictum-banner">
+  <span class="banner-emoji">📚</span>
+  <div class="banner-title">КОЛЛЕКЦИЯ ВИЗУАЛЬНЫХ СТАНДАРТОВ</div>
+  <div class="banner-sub">Genesis Vault — суверенный архив визуального стандарта IMARCH.
+
+Полный корпус коллекционного комплекса: 1 учредительный манифест,
+12 мультипаспортов стилей, 72 лимитированных лота, единый контур
+криптографической верификации SHA-256.
+
+Hic stilus est standardum visualis sui iuris IMARCH LTD UK.</div>
+  <a href="/ru/docs/archivum/rn-0044-gd-0001/" class="banner-btn">ОТКРЫТЬ СОДЕРЖАНИЕ →</a>
+</div>
+
+<div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up"> <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #8b7355, transparent);" /> </div>
+
+<div class="imarch-grid imarch-grid--cols-2">
+
+<div class="imarch-card">
+    <div class="imarch-card-num">01</div>
+    <div class="imarch-card-title">Токены и инвестиционный контур</div>
+    <div class="imarch-card-text">Инвестиционный меморандум IMARCH LTD, структура участия и условия приобретения токенов экосистемы.</div>
+    <a class="imarch-card-link" href="/ru/docs/consilium/cbb-0005/">Открыть меморандум →</a>
+  </div>
+
+<div class="imarch-card">
+    <div class="imarch-card-num">02</div>
+    <div class="imarch-card-title">Сертификат метки времени</div>
+    <div class="imarch-card-text">Криптографическая фиксация авторского приоритета и провенанса документов по стандарту RFC 3161.</div>
+    <a class="imarch-card-link" href="/ru/docs/consilium/cbb-0002/">Оформить сертификат →</a>
+  </div>
+
+<div class="imarch-card">
+    <div class="imarch-card-num">03</div>
+    <div class="imarch-card-title">Цифровой сейф · Digital Vault</div>
+    <div class="imarch-card-text">Защищённое облачное хранилище эталонных файлов с привязкой к реестру верификации (база 100 МБ + расширение).</div>
+    <a class="imarch-card-link" href="/ru/docs/consilium/cbb-0006/">Открыть сейф →</a>
+  </div>
+
+<div class="imarch-card">
+    <div class="imarch-card-num">04</div>
+    <div class="imarch-card-title">CHRONICLE OS NAVIGATOR™ · Инфраструктурный шлюз</div>
+    <div class="imarch-card-text">Помогает быстро находить нужную информацию о товарах, услугах и разделах сайта, сокращая время поиска и снижая рутину при навигации по базе знаний.</div>
+    <a class="imarch-card-link" href="/ru/docs/consilium/cbb-0001/">Открыть лот →</a>
+  </div>
+
+ <div class="imarch-card">
+    <div class="imarch-card-num">05</div>
+    <div class="imarch-card-title">PASSPORT-PACK</div>
+    <div class="imarch-card-text">Инженерно-институциональная сборка выступлений, грантовых питчей, video abstracts и B2B-презентаций</div>
+    <a class="imarch-card-link" href="/ru/docs/consilium/cbb-0003/">Оформить PASSPORT-PACK →</a>
+  </div>
+
+<div class="imarch-card">
+    <div class="imarch-card-num">06</div>
+    <div class="imarch-card-title">ПРЕМИАЛЬНАЯ ВЁРСТКА ВАШЕЙ МОНОГРАФИИ</div>
+    <div class="imarch-card-text">Профессиональная издательская сборка и типографская подготовка монографии в едином институциональном стандарте.</div>
+    <a class="imarch-card-link" href="/ru/docs/consilium/cbb-0004/">Подробнее о лоте →</a>
+  </div>
+
+</div> 
+
+</div> </details>
 
 <details> <summary>Оформить заказ 🔻</summary>
-Для приобретения лицензий, токенов или бронирования туров перезагрузки, отправьте запрос, подписанный КЭП, на наш официальный адрес или свяжитесь с диспетчером.
+
+<div id="scenarii"></div>
+
+Для приобретения лицензий, токенов или бронирования туров перезагрузки, зарегистриуйте личный аккаунт, внутри которого вам открывается доступ к лотам бонус-бутика "Консилиум".
 
 <div align="center"> <a href="mailto:info@imarch.ltd"> <img class="imarch-icon" src="/images/ikons/silver/email.png" alt="Email"> </a> </div>
 
@@ -238,10 +258,11 @@ function smartToggle(container) {
 
 </details>
 
-
-&nbsp;
+{{< account-gate >}}
 
 <div style="width: 100%; text-align: center; margin: 3rem 0;"> <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #4b2e2e, transparent);" /> </div>
+
+<div id="contacts"></div>
 
 &nbsp;
 

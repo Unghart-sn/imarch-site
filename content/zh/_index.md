@@ -1,337 +1,363 @@
 ---
-title: "IMARCH CHRONICLE OS International Journal"
-description: "基于通用形式学的全球主权办公站点联盟的官方预印本、主权专著和法律文书。"
+title: "IMARCH GITHRONICAL · CHRONICLE OS 8888"
 type: "section"
+translationKey: "githronical-home"
 layout: list
-css: ["css/ungchart.css"]
-
-# --- 社交网络防弹衣 (OPEN GRAPH & TWITTER CARDS) ---
-images: ["images/banners/0030-1.jpg"] # 我们的典礼横幅图片
-meta_title: "Chronicle OS | 国际科研资本管理平台"
-meta_description: "Chronicle OS — 国际科研资本管理平台。我们帮助研究人员、大学和专家社群在统一的下一代数字生态系统中，保持发现优先权、保护知识产权并推动知识进步。"
-
-# Beautiful Hugo 的特定参数
-share:
-  facebook: true
-  linkedin: true
-  twitter: true
+css: ["css/ungchart.css", "css/imarch-cards.css"]
+images: ["/images/verdictum/0027-1.jpg"]
+image: "/images/verdictum/0027-1.jpg"
+og_image: "/images/verdictum/0027-1.jpg"
+meta_title: "IMARCH GITHRONICAL — 可验证来源与状态的基础设施"
+twitter_card: "summary_large_image"
 ---
 
 {{< square-image 
-     src="/images/banners/0030-1.jpg" 
-     alt="Consilium – 制度思维与认可的舞台"
+     src="/images/verdictum/0000-1.webp" 
+     alt="Verdictum International Jornal"
      class="fade-in-up" >}}
 
-#### 国际同行评审跨学科学术期刊
 
-出版方：IMARCH LTD（英国公司注册号：16791765）
+### 面向可持续项目的基础设施 { .fade-in-up }
 
-格言："Forma Universalis et Systemata Mutabilia"（通用形式论与可变系统）
+##### IMARCH LTD · Company No. 16791765 · 英格兰与威尔士
 
-{{< copilot-navigator-card-zh >}}
+---
 
-Chronicle OS 是 IMARCH Githronical 闭环研究与生产企业的不可分割的结构要素。
+{{< steel_button link="#presentation" text="演示文稿" >}}
+
+---
+
+**IMARCH Githronical | Chronicle OS 8888** 是一个将构想与行动转化为可持续项目与高效社群的系统。系统的功能外壳为 **Chronicle Communication System (CCS)**，在 **IMARCH LTD UK** 的企业旗帜下运作。
 
 <section class="tags-list" style="margin-top:30px;">
-    <button onclick="location.href='/zh/profile/chronicle-os-journal/scientometrics/'">📊 战略</button>
-    <button onclick="location.href='/zh/profile/chronicle-os-journal/expert-reviewer-network/'">🧑‍⚖️ 评审专家</button>
-    <button onclick="location.href='/zh/profile/chronicle-os-journal/public/'">✍️ 作者</button>
-    <button onclick="location.href='/zh/profile/chronicle-os-journal/institutional/'">🏛️ 大学</button>
-</section>
+    <button onclick="location.href='#architecture'">🏛️ 架构</button>
+    <button onclick="location.href='#program'">📚 纲领</button>
+    <button onclick="location.href='#collegium-contact'">🤝 学院联合体</button>
+    <button onclick="location.href='#verified-base'">📊 实证基础</button>
+    <button onclick="location.href='#contacts'">✍️ 联系方式</button>
+</section> 
+
+---
+
+<div class="imarch-devis fade-in-up">格言：“将构想与行动转化为可持续项目与高效社群”</div>
+
+---
+
+
+&nbsp;
+
+<div id="presentation"></div>
+
+{{< r2video
+  src="https://pub-8199817aef874bd5bbc783fefd2f38c7.r2.dev/present_0001-en.webm"
+  poster="/images/26-08-31-umss-pres-10.jpg"
+>}}
+
+{{< navigator-widget
+  api_url="https://imarch-navigator.chronosolexandr.workers.dev"
+  exp_url="/zh/verdictum/vr-0028/"
+  sci_url="/zh/profile/chronicle-os-journal/cos-0003-dsa-zerotrast-chronical-os-2026/"
+>}}
+
+CCS 是项目实施的运营环境，将数字化工具、管理实践与决策支持机制整合为统一的执行闭环。在此，项目获得完整形态，并具备持续实现其使命的能力。
 
 <div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up">
-  <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #4b2e2e, transparent);" />
+  <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #8b7355, transparent);" />
+</div>
+
+<div id="architecture"></div>
+
+&nbsp;
+
+{{< square-image 
+     src="/images/verdictum/0002-frame.jpeg" 
+     alt="项目架构 — 生态系统的四大回路"
+     class="fade-in-up" >}}
+
+#### 项目架构 { .fade-in-up }
+
+本架构明确划分了法律、专家、联盟与应用四大业务回路，确保与合作伙伴、资助机构、投资人及客户之间交互的透明度。
+
+{{% details "系统框架" %}}
+
+<div class="imarch-spec fade-in-up">
+  <div class="imarch-spec-row">
+    <div class="imarch-spec-label">运营方</div>
+    <div class="imarch-spec-value">IMARCH LTD（Company No. 16791765，英格兰与威尔士）</div>
+  </div>
+  <div class="imarch-spec-row">
+    <div class="imarch-spec-label">基础设施回路</div>
+    <div class="imarch-spec-value">Chronicle OS 8888 · Chronicle Communication System (CCS)</div>
+  </div>
+  <div class="imarch-spec-row">
+    <div class="imarch-spec-label">专业评审与合作</div>
+    <div class="imarch-spec-value">RDIAR 研究院 · PLATAN+ 联盟 · VERDICTUM</div>
+  </div>
+  <div class="imarch-spec-row">
+    <div class="imarch-spec-label">法律制度</div>
+    <div class="imarch-spec-value">现行适用法律、信息保护与商业秘密制度 · CC BY-NC-ND 4.0 许可协议</div>
+  </div>
+</div>
+
+<div class="imarch-grid imarch-grid--cols-2">
+
+  <div class="imarch-card">
+    <div class="imarch-card-num">01</div>
+    <div class="imarch-card-title">法律回路 — IMARCH LTD</div>
+    <div class="imarch-card-text">公司注册号 16791765，英格兰与威尔士。企业与法律主体外壳。</div>
+  </div>
+
+  <div class="imarch-card">
+    <div class="imarch-card-num">02</div>
+    <div class="imarch-card-title">专业评审 — RDIAR 研究院</div>
+    <div class="imarch-card-text"><em>Risk Deconstruction &amp; Institutional Action Recording</em>。风险解构与机构行动记录。</div>
+  </div>
+
+  <div class="imarch-card">
+    <div class="imarch-card-num">03</div>
+    <div class="imarch-card-title">合作伙伴 — PLATAN+ 联盟</div>
+    <div class="imarch-card-text">实施“无条件权利”纲领的协作平台。</div>
+  </div>
+
+  <div class="imarch-card">
+    <div class="imarch-card-num">04</div>
+    <div class="imarch-card-title">技术底座 — Chronicle OS · VERDICTUM</div>
+    <div class="imarch-card-text">运营框架、名录登记存证与出版发行回路。</div>
+  </div>
+
+</div>
+
+<div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up">
+  <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #8b7355, transparent);" />
 </div>
 
 &nbsp;
 
 {{< square-image 
-     src="/images/banners/0030.png" 
-     alt="Consilium – 制度思维与认可的舞台"
+     src="/images/verdictum/0003-program.jpeg" 
+     alt="生态系统纲领 — 进阶阶段"
      class="fade-in-up" >}}
 
-#### 关于平台 { .fade-in-up }
+<div id="program"></div>
 
-Chronicle OS 是一个国际研究与出版平台，作为恢复整体系统思维和人类认知资源的运作环境。
+#### 生态系统纲领 { .fade-in-up }
 
-<details>
-  <summary>运作模式🔻</summary>
+涵盖学术出版物与规范架构纲领，乃至设施更新改造、多媒体制作及专业机构合作。
 
-**平台目标：** 
+**“无条件权利”**纲领与 **PLATAN+** 联盟提供架构级专业评审、状态存证记录及参与方协调机制，在日益复杂的数字环境中构建机构韧性回路。
 
-> 创建可复制、可验证、可扩展的人类及复杂系统预防性更新模型。 
+{{< steel_button link="/zh/profile/chronicle-os-journal/scientometrics/" text="了解更多 →" >}}
 
-平台活动由 **IMARCH LTD（英国）** 协调，并按照企业和出版标准执行。
 
-{{< company-details-card >}}
+{{% /details %}}
 
-🏛️ 国际机构轮廓 PLATAN+
 
-知识管理、科学合作与智力资产资本化的新架构
+{{% details "生态系统方向" %}}
 
-当代数字环境仍然碎片化。为了发表研究、确认作者身份、存储数据、保护智力权利以及与科学界互动，研究人员和组织被迫使用众多独立平台，每个平台仅解决整体挑战的一小部分。
+{{< square-image 
+     src="/images/verdictum/0004-directions.jpeg" 
+     alt="生态系统的四大方向"
+     class="fade-in-up" >}}
 
-PLATAN+ 提供不同的方法。
+从知识创造与发表，到实践落地、多媒体包装及成果跟踪。每个方向均承担独立职能，同时作为统一机构闭环的有机组成部分。
 
-生态系统不取代现有服务，也不与之竞争。它将它们的功能整合到基于 Chronicle OS 的统一机构轮廓中，确保过程透明度、数字主权和数据的长期可持续性。
+<div class="imarch-grid imarch-grid--cols-2">
 
-生态系统的三个基本层面
+  <div class="imarch-card">
+    <div class="imarch-card-title">方向 1 — 两份同行评审期刊</div>
+    <div class="imarch-card-text">定期学术与专家出版、同行评审、身份标识及成果长期存证记录，涵盖 VERDICTUM 回路。</div>
+    <a class="imarch-card-link" href="/zh/verdictum/">进入期刊 →</a>
+  </div>
 
-I. 综合科学计量轮廓
+  <div class="imarch-card">
+    <div class="imarch-card-title">方向 2 — 康复更新与社会适应中心</div>
+    <div class="imarch-card-text">面向恢复、适应与社会专业实践的应用回路，与统一的记录及发展逻辑深度衔接。</div>
+    <a class="imarch-card-link" href="/zh/docs/ludus/">打开方向 →</a>
+  </div>
 
-验证与科学资本管理层面
+  <div class="imarch-card">
+    <div class="imarch-card-title">方向 3 — 多媒体包装与制作</div>
+    <div class="imarch-card-text">排版与印刷、视觉设计与演示、媒体格式制作，以及专家体系的声音与音乐配乐支持。</div>
+    <a class="imarch-card-link" href="/zh/profile/purpurov-studio/">查看格式 →</a>
+  </div>
 
-在统一架构中，现代学术基础设施的关键功能被整合：
+  <div class="imarch-card">
+    <div class="imarch-card-title">方向 4 — 典藏精品廊</div>
+    <div class="imarch-card-text">遵循统一验证标准的限量版、收藏级及名录登记制品、典藏物与数字护照。</div>
+    <a class="imarch-card-link" href="/zh/docs/consilium/">进入精品廊 →</a>
+  </div>
 
-• 作者和研究团队的识别；
-• 科学材料的存储和验证；
-• 出版活动的注册、跟踪和统计；
-• 作者优先权和修订历史的固定。
-
-该系统与国际学术标准兼容，可作为现有解决方案的补充，包括 ORCID、DOI、Crossref、OJS 和 Zenodo。
-
-每份预印本、专著或法律文件都会获得加密数字指纹 SHA-256，确保作者身份证明、注册时间和材料的不可篡改性。
-
-II. 社会与应用试验场
-
-专业培训与实践社会化层面
-
-PLATAN+ 不仅代表数字平台，还代表应用参与、学习和专业适应的环境。
-
-特别关注社会融合计划、新技术范式专家的培训以及参与者参与实际知识管理过程。
-
-参与者获得以下机会：
-
-• 使用数字注册和验证系统；
-• 掌握现代合规和數據管理工具；
-• 参与机构和研究项目；
-• 培养数字经济中需求旺盛的能力。
-
-III. 知识产权即服务
-
-无形资产资本化与保护层面
-
-科学、专家和应用活动的成果被视为独立的智力资产类别。
-
-通过 IMARCH LTD 的国际法律基础设施，生态系统提供：
-
-• 智力权利的固定和保护；
-• 开发商业价值的记录和审计；
-• 专有技术和研究成果的支持；
-• 在国际层面进一步商业化的机制。
-
-⚖️ 法律地位
-
-PLATAN+ 架构，包括注册交互逻辑、验证机制、机构整合模型和技术编排的个别元素，根据 2018 年英国商业秘密条例，受 IMARCH LTD 注册专有技术法案和内部注册系统保护。
-
-PLATAN+ 正在塑造新一代基础设施，其中科学知识、社会计划和智力资产成为统一、透明和可持续数字生态系统的元素。
-
-#### 运作模式
-
-期刊基于以下原则：
-- 编辑独立性；
-- 程序透明性；
-- 数字文件固定；
-- 版权保护；
-- 独立同行评审。
-
-期刊不是商业企业；它作为一个研究平台运作，仅收取合理的费用（APC）以覆盖运营成本：编辑、DOI、托管、查重。
-
-支付出版费用 **不保证** 文章被接受：所有材料均需经过独立评审。
-
-免费出版仅在特殊情况下可能（资助、特邀文章）。
+</div>
 
 <div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up">
-  <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #4b2e2e, transparent);" />
+  <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #8b7355, transparent);" />
 </div>
+
+<div id="collegium-contact"></div>
 
 &nbsp;
 
-#### 方法论基础
+{{< square-image 
+     src="/images/verdictum/0005-collegium.jpeg" 
+     alt="学院联合体 — 机构合作伙伴圈层"
+     class="fade-in-up" >}}
 
-*Chronicle OS* 的研究模型专注于复杂系统和过程的跨学科分析。
+#### 学院联合体（Collegium）— 面向组织、机构与合作伙伴 { .fade-in-up }
 
-期刊关注：
-- 生物医学风险；
-- 数字基础设施；
-- 行为与制度模型；
-- 可持续性与安全问题
+面向科学、教育、医疗健康与社群发展领域的专业对话、专家交流及联合倡议孵化空间。
 
-视为统一运行环境中相互关联的要素。
+<div class="imarch-grid">
 
-方法论框架包括：
-- 系统分析，
-- 韧性研究，
-- 制度治理，
-- 复杂建模。
+  <div class="imarch-card imarch-card--plain">
+    <div class="imarch-card-text">接入基于 Chronicle OS 的节点基础设施、出版与档案存证回路</div>
+  </div>
 
-期刊的方法与 **One Health** 框架中应用的跨学科协调原则保持一致。
+  <div class="imarch-card imarch-card--plain">
+    <div class="imarch-card-text">一站式多媒体包装与出版发行解决方案</div>
+  </div>
 
-<div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up">
-  <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #4b2e2e, transparent);" />
+  <div class="imarch-card imarch-card--plain">
+    <div class="imarch-card-text">参与联盟计划、试点项目及机构合作纲领</div>
+  </div>
+
 </div>
 
-&nbsp;
+{{< steel_button link="/zh/docs/collegium/" text="进入 →" >}}
 
-#### 治理结构
+{{% /details %}}
 
-平台的关键治理和编辑节点决定：
-- 科学政策；
-- 编辑程序；
-- 道德标准；
-- 出版方的行政与财务规章。
+{{% details "实证基础" %}}
 
-<div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up">
-  <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #4b2e2e, transparent);" />
+<div id="verified-base"></div>
+
+{{< square-image 
+     src="/images/verdictum/0006-evidence.jpeg" 
+     alt="实证基础与官方名录"
+     class="fade-in-up" >}}
+
+构成生态系统实证基础的文献、演示文稿、出版物与名录，确保其项目、决策与成果的可核验性。
+
+<div class="imarch-grid imarch-grid--cols-2">
+
+  <div class="imarch-card">
+    <div class="imarch-card-title">生态系统演示</div>
+    <div class="imarch-card-text">10 页幻灯片（7 分钟），配音解说，公开发布。</div>
+    <a class="imarch-card-link" href="#presentation">观看演示 →</a>
+  </div>
+
+  <div class="imarch-card">
+    <div class="imarch-card-title">VERDICTUM · 第 1 卷，第 1 期</div>
+    <div class="imarch-card-text">创刊基础卷，2026 年 9 月。同行评审、身份标识、档案存证。</div>
+    <a class="imarch-card-link" href="/zh/verdictum/">打开 VERDICTUM →</a>
+  </div>
+
+  <div class="imarch-card">
+    <div class="imarch-card-title">官方名录</div>
+    <div class="imarch-card-text">机构文件、声明及规范性制度基础。</div>
+    <a class="imarch-card-link" href="/zh/profile/office/">打开名录 →</a>
+  </div>
+
+  <div class="imarch-card">
+    <div class="imarch-card-title">法律回路</div>
+    <div class="imarch-card-text">IMARCH LTD, Company No. 16791765，英格兰与威尔士。CC BY-NC-ND 4.0 许可协议。</div>
+  </div>
+
 </div>
-
-&nbsp;
-
-#### 平台目标
-
-纳入国际索引数据库：
-- **Scopus**
-- **Web of Science**
-- **DOAJ**
-
-在运营的前三年内完成。
-
-#### 编辑委员会
-
-**主编：**  
-**O. Purpruv**  
-**角色：** 创始人兼编辑委员会主席，IMARCH LTD。  
-**板块：** 通用形式论、加密知识产权注册与全球安全系统。  
-
-**Prof. O. Kalmykov, PhD (乌克兰，哈尔科夫)**  
-**角色：** 编辑委员会成员  
-**板块：** 复杂技术基础设施与应用力学。  
-
-**Prof. I. Hrytsuk, DSc, PhD (斯洛伐克 / 乌克兰)**  
-**角色：** 高级编辑委员会成员 / 运输系统与能源工程板块负责人。  
-**所属机构：** 乌克兰技术科学院院士。  
-**专长：** 运输车辆力学、热力发动机、复杂技术基础设施的监测与控制系统、运输工程中的操作安全。  
-
-**Assoc. Prof. E. Bezrodnaya, MSc (乌克兰，哈尔科夫)**  
-**角色：** 编辑委员会成员 / 空间数据与技术仿真板块负责人。  
-**所属机构：** 副教授，计算设计与3D建模专家。  
-**专长：** 空间数据解析、基于Blender的工作流程架构、数字艺术工程及CAD仿真。  
-
-**Dr. Yulia Klay, PhD (波兰，华沙)**  
-**角色：** 编辑委员会成员  
-**板块：** 数字架构、技术仿真与顶点系统。  
-
-<div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up">
-  <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #4b2e2e, transparent);" />
-</div>
-
-#### 荣誉成员与基础遗产
-
-* **荣誉成员与基础遗产：**
-  * **Prof. Mykola G. Shcherban, MD, PhD (追忆)**
-    * *环境健康与水资源安全科学创始院士（哈尔科夫国立医科大学）。*
-    * Shcherban教授在生态学、毒理学和水系统安全方面的遗产构成了Chronicle OS期刊生物医学安全板块的基础。其档案和未发表作品的实施确保了哈尔科夫经典卫生学派融入全球跨学科 **One Health Systems Engineering** 矩阵。
-
-{{< project-hub >}}
-
-</details>
-
-<details>
-  <summary>同行评审规则🔻</summary>
-
-*Chronicle OS* 期刊采用 **双盲同行评审** 系统。
-
-作者身份对评审人隐藏，评审人也对作者保持匿名。  
-这一标准消除了主观因素，确保了专家评估的独立性。
-
-<div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up">
-  <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #4b2e2e, transparent);" />
-</div>
-
-&nbsp;
-
-#### 评估规程与阶段
-
-#### 预印本注册与权利固定
-
-- 稿件提交后，编辑部门为其分配一个唯一的系统标识符。  
-- 源文件经过加密密封，生成 **SHA‑256 哈希值**。  
-- 官方网站仅发布 **预印本卡片**（标题、摘要、关键词和哈希锁）。  
-- 文章全文保存在 IMARCH LTD 机构库中，以保护作者的知识产权。  
-
-#### 初步筛选与评审人指派
-
-- 主编检查材料是否符合期刊的学术方向：  
-  - 通用形式论  
-  - 复杂系统管理  
-  - 生命安全  
-- 如果结果为正，匿名化文本将发送给编辑委员会的两名独立专家或外部评审人。  
-
-#### 评审期限与裁定
-
-- 标准评审期为 **最多6周**。  
-- 可能的裁定：  
-  - **Accepted（接受）：** 文章转为出版状态，准备最终排版，公开文本和作者姓名。  
-  - **Minor/Major Revision（小/大修）：** 材料退回给作者以纠正技术或概念上的不准确之处。  
-  - **Rejected（拒绝）：** 文章被拒绝。网站上的卡片状态变为 *Rejected*，全文永久封闭在拒绝档案中，无公开访问权限。  
-
-#### 决定的最终性
-
-- 编辑委员会的决定是最终的。  
-- 作者不得上诉。  
-
-<div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up">
-  <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #4b2e2e, transparent);" />
-</div>
-
-{{< morebutton target="https://github.com/Imperium-Silentii/formological-consulting/tree/main" text="受限访问" >}}
-
-&nbsp;
-
-</details>
-
-<details>
-  <summary>出版伦理🔻</summary>
-
-国际期刊 **Chronicle OS** 遵循出版伦理委员会（COPE）的原则，并为出版过程的所有参与者制定严格的透明度标准。
 
 {{< vis-concept-paper-link >}}
 
-#### 出版伦理与作者义务
+<div id="contacts"></div>
 
-向 Chronicle OS 期刊提交材料时，作者保证：
+<div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up">
+  <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #4b2e2e, transparent);" />
+</div>
 
-* 所提交的研究是原创的，未曾在其他出版物上发表过，也未正在被其他出版物考虑。
-* 材料中不存在抄袭、数据伪造或非法挪用。
-* 所有合著者对工作做出了实质性贡献，并同意将其提交预审。
+<div class="pixel-perfect-square" onclick="smartToggle(this)" style="
+    position: relative; 
+    width: 100%; 
+    aspect-ratio: 1 / 1; 
+    overflow: hidden; 
+    border-radius: 8px; 
+    cursor: pointer;
+    background: #000;
+    margin-bottom: 20px;">
+    
+  <video 
+    class="q-hub-video"
+    autoplay 
+    muted 
+    loop 
+    playsinline
+    preload="auto"
+    poster="/images/banners/001.jpg"
+    style="
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transform: translate(-50%, -50%);">
+    <source src="/video/Actor-8888.mp4" type="video/mp4">
+  </video>
 
-编辑部门保留使用自动化脚本和专家评估来检测任何形式内容操纵的权利。
+  <div class="sound-label" style="
+      position: absolute;
+      top: 15px;
+      right: 15px;
+      padding: 5px 10px;
+      background: rgba(139, 115, 85, 0.8);
+      color: white;
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      border-radius: 4px;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+      pointer-events: none;
+      z-index: 10;">
+      Audio Active
+  </div>
+</div>
 
-#### 文章处理费（APC）政策
+<script>
+function smartToggle(container) {
+  const v = container.querySelector('.q-hub-video');
+  const status = container.querySelector('.sound-label');
+  if (!v || !status) return;
+  if (v.muted) {
+    v.muted = false;
+    v.play();
+    status.style.opacity = '1';
+  } else {
+    v.muted = true;
+    status.style.opacity = '0';
+  }
+}
+</script>
 
-Chronicle OS 期刊在同行评审后采用开放获取模式运作，无外部资金，也不投放商业广告。
+#### VIS REALITATIS™ 项目状态 { .fade-in-up }
 
-为维持平台的数字基础设施，每篇提交的稿件设定了固定的编辑费（APC），金额为 **150英镑（一百五十英镑）**。
+退伍军人康复更新与社会适应中心项目 VIS REALITATIS™ 是 IMARCH LTD（英国）的核心生产性项目，在 Chronicle OS Documentation System 广泛的机构基础设施框架内实施。
 
-**APC 的关键监管条款：**
+现阶段正在组建系统的基础核心以及首批联合创始人与参与方名录。
 
-1. 该费用由平台运营商 — **IMARCH LTD (UK)** — 收取，仅用于支付技术维护成本：加密密封、生成 SHA-256 哈希值、支付独立评审人的报酬以及支持存储库服务器。
+联合创始人的纳入及职级评定基于对项目发展的专业及/或资金贡献，并由 IMARCH LTD (UK) 提供担保。
 
-2. **支付 APC 并非购买发表机会。** 该费用在预审阶段支付，以启动评估机制。
+公司注册号：16791765
+机构基础设施：Chronicle OS Documentation System
+项目状态：基础核心及参与方名录组建阶段
 
-3. 如果经过双盲同行评审后，稿件被拒（裁定 *Rejected*），**APC 金额不予退还**，因为分析和评审材料的基础设施工作已全部完成。在这种情况下，材料将被打包成一个封闭的档案，无权公开展示。
+{{< steel_button link="/zh/profile/vis-realitatis/donor/" text="成为联合创始人" >}}
 
-任何试图向编辑委员会施压、提供不正当利益或违反学术道德的行为，将导致稿件在任何阶段被立即取消，已付费用不予退还。
+&nbsp; 
 
-{{< chronicle-os-intro >}}
+### ✍️ 联系方式与学院联合体
 
-### ✍️ 成为作者或审稿人
+如需接入 Chronicle OS 基础设施、发表成果、参与纲领项目或开展机构合作，请直接联系我们：
 
-**Chronicle OS** 期刊邀请研究人员、从业者和跨学科专家发表文章、预注册协议并参与双盲同行评审。
-
-如果您希望发表文章、提议特刊主题或获取方法调整的咨询，请向编辑部发送询问。
-
-**隐私政策：** 我们不收集访客的个人数据，不使用联系信息进行邮件群发，也不与第三方共享信息。
+**Email:** [info@imarch.ltd](mailto:info@imarch.ltd)  
+**门户网站:** [imarch.ltd](https://imarch.ltd)
 
 <div align="center">
   <a href="mailto:info@imarch.ltd">
@@ -339,96 +365,37 @@ Chronicle OS 期刊在同行评审后采用开放获取模式运作，无外部�
   </a>
 </div>
 
-</details>
+<div id="registr"></div>
 
-<div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up">
-  <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #4b2e2e, transparent);" />
-</div>
+{{% /details %}}
 
-&nbsp;
+{{< account-gate >}}
 
-<style>
-/* Animation of emoji mask for teaser */
-.emoji-teaser {
-    text-align: center;
-    margin-bottom: 1.5rem;
-}
+&nbsp; 
 
-.teaser-emoji {
-    font-size: 4.5rem;
-    display: inline-block;
-    animation: magicAppear 2s ease-out, floatMask 4s ease-in-out 2s infinite;
-    filter: drop-shadow(0 5px 15px rgba(156, 39, 176, 0.3));
-    transform-origin: center;
-}
+{{< persona-socials >}}
 
-@keyframes magicAppear {
-    0% {
-        opacity: 0;
-        transform: scale(0.5) rotate(-180deg);
-        filter: blur(10px);
+<script>
+(function () {
+  function openAncestors(el) {
+    var node = el;
+    while (node && node !== document.body) {
+      if (node.tagName === 'DETAILS' && !node.open) node.open = true;
+      if (node.classList &&
+          (node.classList.contains('accordion-closed') || node.classList.contains('is-collapsed'))) {
+        node.classList.remove('accordion-closed');
+        node.classList.remove('is-collapsed');
+      }
+      node = node.parentElement;
     }
-    50% {
-        opacity: 0.8;
-        transform: scale(1.1) rotate(-10deg);
-        filter: blur(2px) drop-shadow(0 0 20px rgba(156, 39, 176, 0.7));
-    }
-    100% {
-        opacity: 1;
-        transform: scale(1) rotate(0deg);
-        filter: drop-shadow(0 5px 15px rgba(156, 39, 176, 0.3));
-    }
-}
-
-@keyframes floatMask {
-    0%, 100% {
-        transform: translateY(0) rotate(0deg);
-        filter: drop-shadow(0 5px 15px rgba(156, 39, 176, 0.3));
-    }
-    25% {
-        transform: translateY(-8px) rotate(2deg);
-        filter: drop-shadow(0 10px 20px rgba(156, 39, 176, 0.5));
-    }
-    50% {
-        transform: translateY(-4px) rotate(-1deg);
-        filter: drop-shadow(0 8px 18px rgba(156, 39, 176, 0.4));
-    }
-    75% {
-        transform: translateY(-6px) rotate(1deg);
-        filter: drop-shadow(0 12px 22px rgba(156, 39, 176, 0.6));
-    }
-}
-
-/* Hover effect */
-.teaser-emoji:hover {
-    animation-play-state: paused;
-    transform: scale(1.1) rotate(5deg);
-    filter: drop-shadow(0 0 25px rgba(156, 39, 176, 0.8)) brightness(1.1);
-    transition: all 0.3s ease;
-}
-
-/* Responsiveness */
-@media (max-width: 768px) {
-    .teaser-emoji {
-        font-size: 3.5rem;
-    }
-}
-
-@media (max-width: 480px) {
-    .teaser-emoji {
-        font-size: 2.8rem;
-    }
-}
-</style>
-
-<div class="emoji-teaser">
-    <div class="teaser-emoji">🏛️</div>
-</div>
-
-#### 机构验证
-
-#### 期刊文章与社交网络
-
-此追踪器中的每条记录都直接与受保护的不可变档案相关联。在评审阶段，对文档全文和作者身份验证的访问受到限制，仅提供给官方监管机构和指定的专业评审人。
-
-{{< chronicle-posts-accordion-full >}}
+  }
+  window.addEventListener('hashchange', function () {
+    var hash = window.location.hash;
+    if (!hash || hash.length < 2) return;
+    var target = document.getElementById(hash.slice(1));
+    if (!target) return;
+    openAncestors(target);
+    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+})();
+</script>

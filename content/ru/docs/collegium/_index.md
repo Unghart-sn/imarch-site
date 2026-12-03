@@ -15,24 +15,47 @@ css: ["css/ungchart.css"]
 
 ##### IMARCH LTD · Company No. 16791765 · Англия и Уэльс
 
-{{< steel_button link="/ru/" text=Презентация" >}}
+{{< steel_button link="#presentation" text=Презентация" >}}
 
 В эпоху тотальной зависимости от централизованных ИИ-платформ крупный бизнес, финтех и госсектор сталкиваются с критической уязвимостью: потерей суверенитета данных, галлюцинациями публичных моделей и размытием корпоративного ноу-хау. 
 
-IMARCH Enterprise предоставляет СЕО-директорам и топ-менеджменту готовую институциональную архитектуру управления рисками. 
+IMARCH Enterprise предоставляет СЕО-директорам и топ-менеджменту готовую институциональную архитектуру управления рисками.
+
+<section class="tags-list" style="margin-top:30px;">
+    <button onclick="location.href='#deconstruktion'">🏛️ Деконструкция</button>
+    <button onclick="location.href='#upravlenie'">📚 Управление</button>
+    <button onclick="location.href='#verified'">🤝 Верификация</button>
+    <button onclick="location.href='#scenarii'">📊 Сценарии</button>
+    <button onclick="location.href='#contacts'">✍️ Контакты</button>
+</section> 
+
+---
+
+<div class="imarch-devis fade-in-up">Девиз: «Идеи и действия — в устойчивые проекты и работающие сообщества»</div>
+
+---
 
 <div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up"> <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #8b7355, transparent);" /> </div>
+
+&nbsp;
+
+<div id="presentation"></div>
+
+{{< r2video
+  src="https://pub-8199817aef874bd5bbc783fefd2f38c7.r2.dev/present-1.webm"
+  poster="/images/26-08-31-umss-pres-10.jpg"
+>}}
 
 {{< navigator-widget
   api_url="https://imarch-navigator.chronosolexandr.workers.dev"
   exp_url="/ru/verdictum/vr-0028/"
 >}}
 
-<section class="tags-list"> <button onclick="location.href='/en/b2b/'">🌐 Enterprise Home</button> <button onclick="location.href='/en/tags/ceo/'">👔 CEO Options</button> <button onclick="location.href='/en/tags/governance/'">⚖️ Governance</button> <button onclick="location.href='/en/tags/tokens/'">🪙 Tokens</button> </section>
-
 <div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up"> <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #8b7355, transparent);" /> </div>
 
 &nbsp;
+
+<div id="deconstruktion"></div>
 
 {{< square-image 
      src= "/images/banners/0044.png" 
@@ -43,7 +66,10 @@ IMARCH Enterprise предоставляет СЕО-директорам и то
 
 Институциональный Навигатор IMARCH ведет корпоративного пользователя по строго выверенным сценариям, исключая генеративный флуд.
 
-<details> <summary>Управление рисками и Комплаенс 🔻</summary>
+<div id="upravlenie"></div>
+
+<details> <summary>Управление и Комплаенс 🔻</summary>
+
 Система разворачивается на базе жестких онтологических барьеров и полностью соответствует стандартам UK Trade Secrets Regulations.
 
 Мы не продаем абстрактные технологии; мы интегрируем суверенные цифровые протоколы, которые жестко удерживают контекст вашей компании, блокируют несанкционированные утечки данных и фиксируют интеллектуальную собственность на уровне институциональной памяти.
@@ -69,7 +95,11 @@ IMARCH Enterprise предоставляет СЕО-директорам и то
 IMARCH Enterprise — это инструмент удержания суверенной рамки контекста и юридической фиксации авторских прав вашего бизнеса.
 </details>
 
+<div id="scenarii"></div>
+
 <details> <summary>Сценарии интеграции 🔻</summary> <div class="accordion-content"> <a href="/en/b2b/fin-transit/" class="soft-button">📊 Сценарий FIN-TRANSIT (Финтех и Инвестиции)</a> <a href="/en/b2b/gov-compliance/" class="soft-button">🏛️ Сценарий GOV-COMPLIANCE (Госсектор и Аудит)</a> <a href="/en/b2b/ent-governance/" class="soft-button">🏢 Сценарий ENT-GOVERNANCE (ИТ-Директорат)</a> <a href="/en/b2b/governance-engineering/" class="soft-button">🧠 AI Governance Engineering (Заказной Консалтинг)</a> </div> </details>
+
+<div id="verified"></div>
 
 <details> <summary>Верификация доступа 🔻</summary>
 
@@ -163,7 +193,7 @@ function smartToggle(container) {
 
 </details>
 
-<div style="width: 100%; text-align: center; margin: 3rem 0;"> <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #4b2e2e, transparent);" /> </div>
+{{< account-gate >}}
 
 &nbsp;
 

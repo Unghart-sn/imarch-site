@@ -1,335 +1,363 @@
 ---
-title: "IMARCH CHRONICLE OS International Journal"
-description: "Praepublicationes officiales, monographiae sovereignae et acta iuridica Consortii Globalis Officiorum-Situum Sovereignium in Formologia Universali fundati."
+title: "IMARCH GITHRONICAL · CHRONICLE OS 8888"
 type: "section"
+translationKey: "githronical-home"
 layout: list
-css: ["css/ungchart.css"]
-
-# --- LORICA FORIS SOCIALIBUS (OPEN GRAPH & TWITTER CARDS) ---
-images: ["images/banners/0030-1.jpg"] # Vexillum nostrum sollemne
-meta_title: "Chronicle OS | Platforma Internationalis Administrationis Capitalis Scientifici"
-meta_description: "Chronicle OS — platforma internationalis administrationis capitalis scientifici. Adiuvamus investigatores, universitates et communitates peritorum ad prioritatem inventionum conservandam, proprietatem intellectualem tuendam et scientiam in uno ecosystemate digitali novae generationis promovendam."
-
-# Parametri specifici pro Beautiful Hugo
-share:
-  facebook: true
-  linkedin: true
-  twitter: true
+css: ["css/ungchart.css", "css/imarch-cards.css"]
+images: ["/images/verdictum/0027-1.jpg"]
+image: "/images/verdictum/0027-1.jpg"
+og_image: "/images/verdictum/0027-1.jpg"
+meta_title: "IMARCH GITHRONICAL — Infrastructura originis et status probabilis"
+twitter_card: "summary_large_image"
 ---
 
 {{< square-image 
-     src="/images/banners/0030-1.jpg" 
-     alt="Consilium – scena cogitationis institutionalis et agnitionis"
+     src="/images/verdictum/0000-1.webp" 
+     alt="Verdictum International Jornal"
      class="fade-in-up" >}}
 
-#### Acta Diurna Interdisciplinaris Recensita Internationalis
 
-Editor: IMARCH LTD (Numerus Societatis Britanniae: 16791765)
+### Infrastructura ad opera stabilia { .fade-in-up }
 
-Sententia: "Forma Universalis et Systemata Mutabilia"
+##### IMARCH LTD · Company No. 16791765 · Anglia et Cambria
 
-{{< copilot-navigator-card-la >}}
+---
 
-Chronicle OS est elementum structurale integrale incepti investigationis et productionis cycli clausi IMARCH Githronical.
+{{< steel_button link="#presentation" text="Praesentatio" >}}
+
+---
+
+**IMARCH Githronical | Chronicle OS 8888** est systema quod consilia et actiones in opera stabilia ac communitates actuosas convertit. Involucrum functionale systematis est **Chronicle Communication System (CCS)**, sub vexillo corporativo **IMARCH LTD UK** operans.
 
 <section class="tags-list" style="margin-top:30px;">
-    <button onclick="location.href='/la/profile/chronicle-os-journal/scientometrics/'">📊 Consilium</button>
-    <button onclick="location.href='/la/profile/chronicle-os-journal/expert-reviewer-network/'">🧑‍⚖️ Recensoribus</button>
-    <button onclick="location.href='/la/profile/chronicle-os-journal/public/'">✍️ Auctoribus</button>
-    <button onclick="location.href='/la/profile/chronicle-os-journal/institutional/'">🏛️ Universitatibus</button>
-</section>
+    <button onclick="location.href='#architecture'">🏛️ Architectura</button>
+    <button onclick="location.href='#program'">📚 Programma</button>
+    <button onclick="location.href='#collegium-contact'">🤝 Collegium</button>
+    <button onclick="location.href='#verified-base'">📊 Basis probatoria</button>
+    <button onclick="location.href='#contacts'">✍️ Contactus</button>
+</section> 
+
+---
+
+<div class="imarch-devis fade-in-up">Sententia: «Consilia et actiones — in opera stabilia ac communitates actuosas»</div>
+
+---
+
+
+&nbsp;
+
+<div id="presentation"></div>
+
+{{< r2video
+  src="https://pub-8199817aef874bd5bbc783fefd2f38c7.r2.dev/present_0001-en.webm"
+  poster="/images/26-08-31-umss-pres-10.jpg"
+>}}
+
+{{< navigator-widget
+  api_url="https://imarch-navigator.chronosolexandr.workers.dev"
+  exp_url="/la/verdictum/vr-0028/"
+  sci_url="/la/profile/chronicle-os-journal/cos-0003-dsa-zerotrast-chronical-os-2026/"
+>}}
+
+CCS est ambitus operativus ad opera exsequenda, qui instrumenta digitalia, consuetudines administrandi et rationes auxilii in decretis capiendis in unum circuitum exsecutionis coniungit. Hic opera formam perfectam et facultatem propositum suum constanter implendi accipiunt.
 
 <div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up">
-  <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #4b2e2e, transparent);" />
+  <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #8b7355, transparent);" />
+</div>
+
+<div id="architecture"></div>
+
+&nbsp;
+
+{{< square-image 
+     src="/images/verdictum/0002-frame.jpeg" 
+     alt="Architectura operis — quattuor circuitus oecosystematis"
+     class="fade-in-up" >}}
+
+#### Architectura Operis { .fade-in-up }
+
+Haec architectura distinctionem circuituum iuridici, periti, consorcialis et applicati praebet, unde perspicuitas in commercio cum sociis, fautoribus, investoribus et clientibus praestatur.
+
+{{% details "Compages systematis" %}}
+
+<div class="imarch-spec fade-in-up">
+  <div class="imarch-spec-row">
+    <div class="imarch-spec-label">Operator</div>
+    <div class="imarch-spec-value">IMARCH LTD (Company No. 16791765, Anglia et Cambria)</div>
+  </div>
+  <div class="imarch-spec-row">
+    <div class="imarch-spec-label">Circuitus infrastructurae</div>
+    <div class="imarch-spec-value">Chronicle OS 8888 · Chronicle Communication System (CCS)</div>
+  </div>
+  <div class="imarch-spec-row">
+    <div class="imarch-spec-label">Peritia et societas</div>
+    <div class="imarch-spec-value">Institutum RDIAR · Consortium PLATAN+ · VERDICTUM</div>
+  </div>
+  <div class="imarch-spec-row">
+    <div class="imarch-spec-label">Regimen iuridicum</div>
+    <div class="imarch-spec-value">Ius vigens, rationes tutelae informationis et secreti commercialis · Licentia CC BY-NC-ND 4.0</div>
+  </div>
+</div>
+
+<div class="imarch-grid imarch-grid--cols-2">
+
+  <div class="imarch-card">
+    <div class="imarch-card-num">01</div>
+    <div class="imarch-card-title">Circuitus iuridicus — IMARCH LTD</div>
+    <div class="imarch-card-text">Societas № 16791765, Anglia et Cambria. Involucrum corporativum et iuridicum.</div>
+  </div>
+
+  <div class="imarch-card">
+    <div class="imarch-card-num">02</div>
+    <div class="imarch-card-title">Peritia — Institutum RDIAR</div>
+    <div class="imarch-card-text"><em>Risk Deconstruction &amp; Institutional Action Recording</em>. Deconstructio periculorum et notatio actionum.</div>
+  </div>
+
+  <div class="imarch-card">
+    <div class="imarch-card-num">03</div>
+    <div class="imarch-card-title">Societas — Consortium PLATAN+</div>
+    <div class="imarch-card-text">Suggestus socialis ad programma «Ius Incondicionatum» exsequendum.</div>
+  </div>
+
+  <div class="imarch-card">
+    <div class="imarch-card-num">04</div>
+    <div class="imarch-card-title">Technologia — Chronicle OS · VERDICTUM</div>
+    <div class="imarch-card-text">Compages operativa, notatio in tabulario et circuitus editionis.</div>
+  </div>
+
+</div>
+
+<div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up">
+  <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #8b7355, transparent);" />
 </div>
 
 &nbsp;
 
 {{< square-image 
-     src="/images/banners/0030.png" 
-     alt="Consilium – scena cogitationis institutionalis et agnitionis"
+     src="/images/verdictum/0003-program.jpeg" 
+     alt="Programma oecosystematis — gradus ascensus"
      class="fade-in-up" >}}
 
-#### DE PLATFORMA { .fade-in-up }
+<div id="program"></div>
 
-Chronicle OS est platforma investigationis et editorialis internationalis, utens ut operans ambitus ad restitutionem cogitationis systematicae integrae et subsidii cognoscitivi humani.
+#### Programma oecosystematis { .fade-in-up }
 
-<details>
-  <summary>Schema Operandi🔻</summary>
+Ab editionibus scientificis et programmatibus normativo-architecturalibus usque ad renovationem rerum, productionem multimedialem et societates professionales.
 
-**Finis platformae:** 
+Programma **«Ius Incondicionatum»** et consortium **PLATAN+** peritiam architecturalem, notationem statuum et coordinationem participum praebent, circuitum stabilitatis institutionalis in crescente multiplicitate spatii digitalis formantes.
 
-> Creatio exemplaris reproducibilis, verificabilis et scalabilis renovationis preventivae hominum et systematum complexorum. 
+{{< steel_button link="/la/profile/chronicle-os-journal/scientometrics/" text="Plura →" >}}
 
-Actio platformae **Chronicle OS** coordinatur a **IMARCH LTD (United Kingdom)** et exercetur secundum signa corporata et editorialia.
 
-{{< company-details-card >}}
+{{% /details %}}
 
-🏛️ CONTURUS INSTITUTIONALIS INTERNATIONALIS PLATAN+
 
-Nova architectura administrationis cognitionis, cooperationis scientificae et capitalizationis bonorum intellectualium
+{{% details "Partes oecosystematis" %}}
 
-Ambitus digitalis hodiernus fragmentatus manet. Ad investigationes publicandas, auctoritatem confirmandam, data conservanda, iura intellectualia protegenda et cum communitate scientifica communicanda, investigatores et organizationes multis suggestibus independentibus uti coguntur, quorum unumquodque tantum partem problematis solvit.
+{{< square-image 
+     src="/images/verdictum/0004-directions.jpeg" 
+     alt="Quattuor partes oecosystematis"
+     class="fade-in-up" >}}
 
-PLATAN+ aliam rationem offert.
+A creatione et editione scientiae ad exsecutionem practicam, involucrum multimediale et custodiam fructuum. Quaeque pars suum munus explet, pars unius circuitus institutionalis manens.
 
-Oecosystema non substituit servitia exsistentia nec cum eis contendit. Functiones eorum in unum conturum institutionalem secundum Chronicle OS integrat, processuum perspicuitatem, digitalem supremam potestatem et diuturnam stabilitatem datorum praebens.
+<div class="imarch-grid imarch-grid--cols-2">
 
-Tres gradus fundamentales oecosystematis
+  <div class="imarch-card">
+    <div class="imarch-card-title">Pars 1 — Duae ephemerides recensitae</div>
+    <div class="imarch-card-text">Editio scientifica et perita regularis, recensio, identificatio et notatio diuturna fructuum. Circuita VERDICTUM incluso.</div>
+    <a class="imarch-card-link" href="/la/verdictum/">Ad ephemerides →</a>
+  </div>
 
-I. Conturus scientometricus integratus
+  <div class="imarch-card">
+    <div class="imarch-card-title">Pars 2 — Centrum renovationis et adaptationis socialis</div>
+    <div class="imarch-card-text">Circuitus applicatus restitutionis, adaptationis et usus socio-periti, cum unica logica notationis et progressionis coniunctus.</div>
+    <a class="imarch-card-link" href="/la/docs/ludus/">Aperire partem →</a>
+  </div>
 
-Gradus verificationis et administrationis capitalis scientifici
+  <div class="imarch-card">
+    <div class="imarch-card-title">Pars 3 — Involucrum multimediale et productio</div>
+    <div class="imarch-card-text">Compositio et impressio, imagines et praesentationes, formae mediorum, adiumentum sonorum et musices in circuitu perito.</div>
+    <a class="imarch-card-link" href="/la/profile/purpurov-studio/">Videre formas →</a>
+  </div>
 
-In architectura unita, functiones clavis infrastructurae academicae modernae coniunguntur:
+  <div class="imarch-card">
+    <div class="imarch-card-title">Pars 4 — Taberna praemiorum</div>
+    <div class="imarch-card-text">Formae limitatae, collecticiae et tabulariae, artefacta et diplomata sub uno probandi gradu.</div>
+    <a class="imarch-card-link" href="/la/docs/consilium/">Ad tabernam →</a>
+  </div>
 
-• identificatio auctorum et coetuum investigationis;
-• depositio et verificatio materiarum scientificarum;
-• registratio, sequela et ratio activitatis publicationis;
-• fixatio prioritatis auctoris et historiae revisionum.
-
-Systema compatibile est cum normis academicis internationalibus et adhiberi potest ut complementum solutionum exsistentium, inter ORCID, DOI, Crossref, OJS et Zenodo.
-
-Omnis preimpressio, monographia vel documentum legale vestigium cryptographicum SHA-256 accipit, probans auctoritatem, tempus registrationis et immutabilitatem materiarum.
-
-II. Polygonum sociale et applicatum
-
-Gradus institutionis professionalis et socialisationis practicae
-
-PLATAN+ non solum suggestum digitale, sed etiam ambitum participationis applicatae, discendi et adaptationis professionalis repraesentat.
-
-Particularis attentio datur programmatibus integrationis socialis, institutionis specialium pro novo paradigmatis technologici et participationis actorum in processibus realibus administrationis cognitionis.
-
-Participantes facultatem habent:
-
-• cum registris digitalibus et systematibus verificationis laborare;
-• instrumenta moderna conformitatis et administrationis datorum addiscere;
-• in inceptis institutionalibus et investigationis participare;
-• competentias in oeconomia digitali postulatas evolvere.
-
-III. Proprietas intellectualis ut servitium
-
-Gradus capitalizationis et protectionis bonorum incorporalium
-
-Eventus actionum scientificarum, peritorum et applicatorum considerantur ut classis distincta bonorum intellectualium.
-
-Per infrastructuram iuridicam internationalem IMARCH LTD, oecosystema praebet:
-
-• fixationem et protectionem iurium intellectualium;
-• documentum et auditum valoris commercialis progressionum;
-• sustentationem artis secretae et eventuum investigationis;
-• creationem mechanismorum pro ulteriori commercialisatione eorum in gradu internationali.
-
-⚖️ Status legalis
-
-Architectura PLATAN+, inter logicam commercii registrorum, mechanismos verificationis, exempla integrationis institutionalis et elementa singula orchestrationis technologicae, protegitur systemate actorum artis secretae registratorum et registro interno IMARCH LTD secundum UK Trade Secrets Regulations 2018.
-
-PLATAN+ infrastructuram novae generationis format, in qua scientia scientifica, programmata socialia et bona intellectualia elementa fiunt oecosystematis digitalis unici, perspicui et stabilis.
-
-#### Schema Operandi
-
-Acta Diurna fundatur principiis:
-- independentiae editorialis;
-- transparentiae procedendi;
-- fixationis digitalis documentorum;
-- protectionis iurium auctorum;
-- recensionis independentis.
-
-Acta Diurna non est inceptum commerciale, sed agit ut platforma investigationis, permittens tantum collectas rationabiles (APC) ad operiendos sumptus operationales: redactio, DOI, copia digitalis, verificatio plagii.
-
-Solutio publicationis **non garantit** acceptationem articuli: omnia materia subeunt recensionem independentem.
-
-Publicationes gratuitae possibilis sunt tantum in casibus specialibus (subsidia, articuli invitati).
+</div>
 
 <div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up">
-  <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #4b2e2e, transparent);" />
+  <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #8b7355, transparent);" />
 </div>
+
+<div id="collegium-contact"></div>
 
 &nbsp;
 
-#### Fundamentum Methodologicum
+{{< square-image 
+     src="/images/verdictum/0005-collegium.jpeg" 
+     alt="Collegium — circulus sociorum institutionalium"
+     class="fade-in-up" >}}
 
-Exemplar investigationis *Chronicle OS* ad analysin interdisciplinarem systematum et processuum complexorum ordinatur.
+#### Collegium — pro organizationibus, institutionibus et sociis { .fade-in-up }
 
-Acta Diurna considerat:
-- pericula biomedica;
-- infrastructuram digitalem;
-- exemplaria behavioralia et institutionalia;
-- quaestiones sustentationis et securitatis
+Spatium colloquii professionalis, commutationis peritiae et constituendorum inceptorum communium in scientia, educatione, cura valetudinis et progressione communitatum.
 
-ut elementa inter se conexa unius ambitus operantem.
+<div class="imarch-grid">
 
-Ad structuram methodologicam adhibentur accessus:
-- analyseos systematicae,
-- studiorum sustentationis,
-- regiminis institutionalis,
-- exemplationis complexae.
+  <div class="imarch-card imarch-card--plain">
+    <div class="imarch-card-text">Coniunctio ad infrastructuram nodorum, circuituum editionis et archivorum in basi Chronicle OS</div>
+  </div>
 
-Accessus Actorum Diurnorum concordat cum principiis coordinationis interdisciplinaris quae adhibentur intra conceptum **One Health**.
+  <div class="imarch-card imarch-card--plain">
+    <div class="imarch-card-text">Involucrum multimediale et solutiones editoriae completae</div>
+  </div>
 
-<div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up">
-  <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #4b2e2e, transparent);" />
+  <div class="imarch-card imarch-card--plain">
+    <div class="imarch-card-text">Participatio in programmatibus consorcialibus, initialibus et socialibus</div>
+  </div>
+
 </div>
 
-&nbsp;
+{{< steel_button link="/la/docs/collegium/" text="Pergere →" >}}
 
-#### Structura Administrativa
+{{% /details %}}
 
-Nodi administrativi et editoriales platformae determinant:
-- consilium scientificum;
-- procedendi redactoria;
-- signa ethica;
-- regulas administrativas et financiales editoris.
+{{% details "Basis probatoria" %}}
 
-<div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up">
-  <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #4b2e2e, transparent);" />
+<div id="verified-base"></div>
+
+{{< square-image 
+     src="/images/verdictum/0006-evidence.jpeg" 
+     alt="Basis probatoria et tabularia"
+     class="fade-in-up" >}}
+
+Documenta, praesentationes, editiones et tabularia, quae basim probatoriam oecosystematis constituunt et fidem operum, decretorum ac fructuum eius praestant.
+
+<div class="imarch-grid imarch-grid--cols-2">
+
+  <div class="imarch-card">
+    <div class="imarch-card-title">Praesentatio oecosystematis</div>
+    <div class="imarch-card-text">Decem tabulae (septem minuta), vox, editio.</div>
+    <a class="imarch-card-link" href="#presentation">Videre praesentationem →</a>
+  </div>
+
+  <div class="imarch-card">
+    <div class="imarch-card-title">VERDICTUM · Volumen 1, № 1</div>
+    <div class="imarch-card-text">Fasciculus primus, September 2026. Recensio, identificatio, notatio in archivo.</div>
+    <a class="imarch-card-link" href="/la/verdictum/">Aperire VERDICTUM →</a>
+  </div>
+
+  <div class="imarch-card">
+    <div class="imarch-card-title">Tabularium publicum</div>
+    <div class="imarch-card-text">Documenta, declarationes et fundamentum normativum institutionis.</div>
+    <a class="imarch-card-link" href="/la/profile/office/">Aperire tabularium →</a>
+  </div>
+
+  <div class="imarch-card">
+    <div class="imarch-card-title">Circuitus iuridicus</div>
+    <div class="imarch-card-text">IMARCH LTD, Company No. 16791765, Anglia et Cambria. Licentia CC BY-NC-ND 4.0.</div>
+  </div>
+
 </div>
-
-&nbsp;
-
-#### Finis Platformae
-
-Inclusio in basium indicum internationalium:
-- **Scopus**
-- **Web of Science**
-- **DOAJ**
-
-intra primos tres annos operationis.
-
-#### Consilium Redactorium
-
-**Editor Principalis:**  
-**O. Purpruv**  
-**Role:** Fundator et Praeses Consilii Redactorii, IMARCH LTD.  
-**Sectio:** Formologia Universalis, Registrum Cryptographicum IP‑Archivum & Systemata Securitatis Globalis.  
-
-**Prof. O. Kalmykov, PhD (Charkovia, Ucraina)**  
-**Role:** Sodalis Consilii Redactorii  
-**Sectio:** Infrastructura Technica Complexa et Mechanica Applicata.  
-
-**Prof. I. Hrytsuk, DSc, PhD (Slovakia / Ucraina)**  
-**Role:** Sodalis Senior Consilii Redactorii / Caput Sectionis Systematum Transportis et Machinationis Energeticae.  
-**Affiliatio:** Academicus Academiae Scientiarum Technicarum Ucrainae.  
-**Peritia:** Mechanica vehiculorum transportis, machinae calorificae, systemata observationis et regiminis infrastructurae technicae complexae, securitas operativa in machinatione transportis.  
-
-**Assoc. Prof. E. Bezrodnaya, MSc (Charkovia, Ucraina)**  
-**Role:** Sodalis Consilii Redactorii / Caput Sectionis Datorum Spatialium et Simulationis Technicae.  
-**Affiliatio:** Professor Associatus, Perita in Design Computationis et 3D‑Formationis.  
-**Peritia:** Parsing datorum spatialium, architectura laboris in Blender, machinatio artis digitalis, et simulatio CAD.  
-
-**Dr. Yulia Klay, PhD (Varsovia, Polonia)**  
-**Role:** Sodalis Consilii Redactorii  
-**Sectio:** Architectura Digitalis, Simulatio Technica & Systemata Verticum.  
-
-<div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up">
-  <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #4b2e2e, transparent);" />
-</div>
-
-#### Sodales Honorarii et Hereditas Fundamentalis
-
-* **Sodales Honorarii et Hereditas Fundamentalis:**
-  * **Prof. Mykola G. Shcherban, MD, PhD (In Memoriam)**
-    * *Academicus Fundator Scientiae Salubritatis Environmentalis et Securitatis Aquae (Universitas Nationalis Medica Charkoviensis).*
-    * Hereditas Professoris M.G. Shcherban in ecologia, toxicologia et securitate systematum aquarum constituit fundamentum Sectionis Salubritatis Biomedicae Actorum Diurnorum Chronicle OS. Implementatio eius laborum archivalium et non divulgatorum integrationem scholae hygienicae classicae Charkoviensis in matricem globalem interdisciplinarem **One Health Systems Engineering** praebet.
-
-{{< project-hub >}}
-
-</details>
-
-<details>
-  <summary>Regulae Recensionis🔻</summary>
-
-Acta Diurna *Chronicle OS* applicat systema **recensionis caecae duplicis (double‑blind peer review)**.
-
-Identitates auctorum absconditae sunt recensoribus, et recensores manent ignoti auctoribus.  
-Hoc signum eliminat factores subiectivos et independentiam aestimationis expertalis garantit.
-
-<div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up">
-  <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #4b2e2e, transparent);" />
-</div>
-
-&nbsp;
-
-#### REGULAE ET STADIA EXPERTISAE
-
-#### Registratio Preprinti et Fixatio Iurium
-
-- Manuscripto in redactione admisso, assignatur ei identificator systematis unicus.  
-- Fasciculus originalis signo cryptographico obsignatur cum generatione **SHA‑256 hash**.  
-- In situ officiali publicatur tantum **Carta Praepublicationis** (titulus, abstractum, verba clavis et clavis hash).  
-- Plenus textus articuli conservatur in repositorio institutionalis IMARCH LTD ad protegendam proprietatem intellectualem auctoris.  
-
-#### Eliminatio Prima et Assignatio Recensorum
-
-- Editor Principalis facit recognitionem congruentiae materialis cum profilibus scientificis Actorum Diurnorum:  
-  - Formologia Universalis  
-  - Administratio Systematum Complexorum  
-  - Salus Vitae  
-- Si eventus positivus est, textus anonymus mittitur duobus expertis independentibus consilii redactorii vel recensoribus externis.  
-
-#### Tempus et Iudicia
-
-- Tempus recensionis standard — **ad 6 septimanas**.  
-- Iudicia possibilia:  
-  - **Accepted:** articulus transfertur ad statum publicationis, paratur forma finalis, revelantur textus et nomen auctoris.  
-  - **Minor/Major Revision:** materia redit auctori ad corrigendas inaccuantias technicales vel conceptas.  
-  - **Rejected:** articulus reicitur. Carta in situ accipit statum *Rejected*, et plenus textus remanet semper clausus in archivo reiectorum sine accessu publico.  
-
-#### Finalitas Iudicii
-
-- Iudicium Consilii Redactorii est finale.  
-- Non potest provocari ab auctoribus.  
-
-<div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up">
-  <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #4b2e2e, transparent);" />
-</div>
-
-&nbsp;
-
-</details>
-
-<details>
-  <summary>Ethica Publicationis🔻</summary>
-
-Acta Diurna internationalis **Chronicle OS** dirigitur principiis Comitii de Ethica Publicatione (COPE) et constituit signa rigida transpareniae pro omnibus participantibus processus editorialis.
 
 {{< vis-concept-paper-link >}}
 
-#### Ethica Publicationis et Obligationes Auctorum
+<div id="contacts"></div>
 
-Mittentes materiam ad Acta Diurna Chronicle OS, auctores garantiunt quod:
+<div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up">
+  <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #4b2e2e, transparent);" />
+</div>
 
-* Investigatio proposita est originalis, non antea divulgata et non sub examine in aliis editionibus.
-* In materia non sunt elementa plagii, falsificationis datorum vel appropriationis non legitima.
-* Omnes co‑auctores fecerunt contributionem substantialem ad opus et consentiunt eius submissioni ad ante‑verificationem.
+<div class="pixel-perfect-square" onclick="smartToggle(this)" style="
+    position: relative; 
+    width: 100%; 
+    aspect-ratio: 1 / 1; 
+    overflow: hidden; 
+    border-radius: 8px; 
+    cursor: pointer;
+    background: #000;
+    margin-bottom: 20px;">
+    
+  <video 
+    class="q-hub-video"
+    autoplay 
+    muted 
+    loop 
+    playsinline
+    preload="auto"
+    poster="/images/banners/001.jpg"
+    style="
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transform: translate(-50%, -50%);">
+    <source src="/video/Actor-8888.mp4" type="video/mp4">
+  </video>
 
-Redactio reservat sibi ius utendi scriptis automatedis et aestimatione expertali ad detegendas quaslibet formas manipulationis contenti.
+  <div class="sound-label" style="
+      position: absolute;
+      top: 15px;
+      right: 15px;
+      padding: 5px 10px;
+      background: rgba(139, 115, 85, 0.8);
+      color: white;
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      border-radius: 4px;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+      pointer-events: none;
+      z-index: 10;">
+      Audio Active
+  </div>
+</div>
 
-#### Politica Collectionis Editorialis (APC — Article Processing Charge)
+<script>
+function smartToggle(container) {
+  const v = container.querySelector('.q-hub-video');
+  const status = container.querySelector('.sound-label');
+  if (!v || !status) return;
+  if (v.muted) {
+    v.muted = false;
+    v.play();
+    status.style.opacity = '1';
+  } else {
+    v.muted = true;
+    status.style.opacity = '0';
+  }
+}
+</script>
 
-Acta Diurna Chronicle OS functionat secundum exemplar aditus aperti (Open Access) post recensionem factam, non habet pecuniam externam et non ponit commercialem.
+#### Status operis VIS REALITATIS™ { .fade-in-up }
 
-Ad sustinendam infrastructuram digitalem platformae statutum est fixum collectum editoriale (APC) in magnitudine **£150 (centum et quinquaginta librarum sterlingorum)** per unum manuscriptum propositum.
+Opus centri renovationis et adaptationis socialis veteranorum VIS REALITATIS™ est praecipuum opus effectivum IMARCH LTD (Britanniarum Regnum), intra amplam infrastructuram institutionalem Chronicle OS Documentation System peractum.
 
-**Regulae maxime momenti APC:**
+In praesenti gradu nucleus primarius systematis et primum tabularium conditorum sociorumque constituuntur.
 
-1. Collectum accipit operator platformae — societas **IMARCH LTD (UK)** — exclusive ad tegendas expensas technicae: signatio cryptographica, generatio SHA-256 hash, compensatio laboris independentium recensorum et sustentatio servorum depositorii.
+Inclusio et determinatio gradus conditoris socii secundum contributionem peritam et/vel pecuniariam ad progressionem operis fiunt, sub fideiussione IMARCH LTD (UK).
 
-2. **Pensio APC non est emptio publicationis.** Collectum infertur in stadio ante‑verificationis ad mechanismum expertisae incipiendum.
+Numerus registrationis societatis: 16791765
+Infrastructura institutionalis: Chronicle OS Documentation System
+Status operis: constitutio nuclei primarii et tabularii participum
 
-3. Si per recensionem caecam duplicem articulus reicitur (iudicium *Rejected*), **summa APC non refunditur**, quia labor infrastructuralis analyseos et recensionis materialis factus est in pleno volumine. Materia in hoc casu reponitur in archivo clauso sine iure demonstrationis publicae.
+{{< steel_button link="/la/profile/vis-realitatis/donor/" text="FIERI CONDITOR SOCIUS" >}}
 
-Conatus pressionis in Consilium Redactorium, oblatio beneficiorum non legitime, vel violatio ethicae academicae ducunt ad immediatum annullationem manuscripti in quovis stadio sine restitutione ullorum collectorum.
+&nbsp; 
 
-{{< chronicle-os-intro >}}
+### ✍️ Contactus et Collegium
 
-### ✍️ Fieri Auctor vel Recensor
+De coniunctione ad infrastructuram Chronicle OS, editione, participatione in programmatibus et societate directe scribe:
 
-Acta Diurna **Chronicle OS** invitat investigatores, practicos et specialistas interdisciplinares ad publicationes articulorum, praeregistrationes protocollorum et participationem in recensione caeca duplici.
-
-Si vis publicare articulum, proponere thema editionis specialis, vel obtinere consultationem de adaptatione methodi, mitte inquisitionem ad officium redactorium.
-
-**Politica Confidentialitatis:** Non colligimus notitias personales visitantium, non utimur notitia contactus pro missibus, et non communicamus notitias tertiis personis.
+**Email:** [info@imarch.ltd](mailto:info@imarch.ltd)  
+**Portal:** [imarch.ltd](https://imarch.ltd)
 
 <div align="center">
   <a href="mailto:info@imarch.ltd">
@@ -337,96 +365,37 @@ Si vis publicare articulum, proponere thema editionis specialis, vel obtinere co
   </a>
 </div>
 
-</details>
+<div id="registr"></div>
 
-<div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up">
-  <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #4b2e2e, transparent);" />
-</div>
+{{% /details %}}
 
-&nbsp;
+{{< account-gate >}}
 
-<style>
-/* Animation of emoji mask for teaser */
-.emoji-teaser {
-    text-align: center;
-    margin-bottom: 1.5rem;
-}
+&nbsp; 
 
-.teaser-emoji {
-    font-size: 4.5rem;
-    display: inline-block;
-    animation: magicAppear 2s ease-out, floatMask 4s ease-in-out 2s infinite;
-    filter: drop-shadow(0 5px 15px rgba(156, 39, 176, 0.3));
-    transform-origin: center;
-}
+{{< persona-socials >}}
 
-@keyframes magicAppear {
-    0% {
-        opacity: 0;
-        transform: scale(0.5) rotate(-180deg);
-        filter: blur(10px);
+<script>
+(function () {
+  function openAncestors(el) {
+    var node = el;
+    while (node && node !== document.body) {
+      if (node.tagName === 'DETAILS' && !node.open) node.open = true;
+      if (node.classList &&
+          (node.classList.contains('accordion-closed') || node.classList.contains('is-collapsed'))) {
+        node.classList.remove('accordion-closed');
+        node.classList.remove('is-collapsed');
+      }
+      node = node.parentElement;
     }
-    50% {
-        opacity: 0.8;
-        transform: scale(1.1) rotate(-10deg);
-        filter: blur(2px) drop-shadow(0 0 20px rgba(156, 39, 176, 0.7));
-    }
-    100% {
-        opacity: 1;
-        transform: scale(1) rotate(0deg);
-        filter: drop-shadow(0 5px 15px rgba(156, 39, 176, 0.3));
-    }
-}
-
-@keyframes floatMask {
-    0%, 100% {
-        transform: translateY(0) rotate(0deg);
-        filter: drop-shadow(0 5px 15px rgba(156, 39, 176, 0.3));
-    }
-    25% {
-        transform: translateY(-8px) rotate(2deg);
-        filter: drop-shadow(0 10px 20px rgba(156, 39, 176, 0.5));
-    }
-    50% {
-        transform: translateY(-4px) rotate(-1deg);
-        filter: drop-shadow(0 8px 18px rgba(156, 39, 176, 0.4));
-    }
-    75% {
-        transform: translateY(-6px) rotate(1deg);
-        filter: drop-shadow(0 12px 22px rgba(156, 39, 176, 0.6));
-    }
-}
-
-/* Hover effect */
-.teaser-emoji:hover {
-    animation-play-state: paused;
-    transform: scale(1.1) rotate(5deg);
-    filter: drop-shadow(0 0 25px rgba(156, 39, 176, 0.8)) brightness(1.1);
-    transition: all 0.3s ease;
-}
-
-/* Responsiveness */
-@media (max-width: 768px) {
-    .teaser-emoji {
-        font-size: 3.5rem;
-    }
-}
-
-@media (max-width: 480px) {
-    .teaser-emoji {
-        font-size: 2.8rem;
-    }
-}
-</style>
-
-<div class="emoji-teaser">
-    <div class="teaser-emoji">🏛️</div>
-</div>
-
-#### VERIFICATIO INSTITUTIONALIS
-
-#### Articuli Actorum Diurnorum et Retiacula Socialia
-
-Quaeque entria in hoc traceo directe coniuncta est cum archivo protegato immutabili. Accessus ad plenos textus documentorum et verificationem auctoritatis in stadio recensionis limitatus est et conceditur tantum regulatoribus officialibus et recensoribus assignatis.
-
-{{< chronicle-posts-accordion-full >}}
+  }
+  window.addEventListener('hashchange', function () {
+    var hash = window.location.hash;
+    if (!hash || hash.length < 2) return;
+    var target = document.getElementById(hash.slice(1));
+    if (!target) return;
+    openAncestors(target);
+    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+})();
+</script>

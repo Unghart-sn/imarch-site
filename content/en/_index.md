@@ -27,6 +27,59 @@ twitter_card: "summary_large_image"
 
 ---
 
+**IMARCH Githronical | Chronicle OS 8888** is a system that turns ideas and actions into resilient projects and working communities. The functional shell of the system is the **Chronicle Communication System (CCS)**, operating under the corporate flag of **IMARCH LTD UK**.
+
+<section class="tags-list" style="margin-top:30px;">
+    <button onclick="location.href='#architecture'">🏛️ Architecture</button>
+    <button onclick="location.href='#program'">📚 Programme</button>
+    <button onclick="location.href='#collegium-contact'">🤝 Collegium</button>
+    <button onclick="location.href='#verified-base'">📊 Evidence base</button>
+    <button onclick="location.href='#contacts'">✍️ Contacts</button>
+</section> 
+
+---
+
+<div class="imarch-devis fade-in-up">Motto: “Ideas and actions — into resilient projects and working communities”</div>
+
+---
+
+
+&nbsp;
+
+<div id="presentation"></div>
+
+{{< r2video
+  src="https://pub-8199817aef874bd5bbc783fefd2f38c7.r2.dev/present_0001-en.webm"
+  poster="/images/26-08-31-umss-pres-10.jpg"
+>}}
+
+{{< navigator-widget
+  api_url="https://imarch-navigator.chronosolexandr.workers.dev"
+  exp_url="/en/verdictum/vr-0028/"
+  sci_url="/en/profile/chronicle-os-journal/cos-0003-dsa-zerotrast-chronical-os-2026/"
+>}}
+
+CCS is an operational environment for project execution that brings together digital tooling, management practices and decision-support mechanisms into a single execution circuit. Here projects acquire a finished form and the capacity to consistently fulfil their purpose.
+
+<div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up">
+  <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #8b7355, transparent);" />
+</div>
+
+<div id="architecture"></div>
+
+&nbsp;
+
+{{< square-image 
+     src="/images/verdictum/0002-frame.jpeg" 
+     alt="Project architecture — four circuits of the ecosystem"
+     class="fade-in-up" >}}
+
+#### Project Architecture { .fade-in-up }
+
+This architecture provides for the separation of the legal, expert, consortium and applied circuits of activity, ensuring transparency of interaction with partners, grantors, investors and clients.
+
+{{% details "System framework" %}}
+
 <div class="imarch-spec fade-in-up">
   <div class="imarch-spec-row">
     <div class="imarch-spec-label">Operator</div>
@@ -45,63 +98,6 @@ twitter_card: "summary_large_image"
     <div class="imarch-spec-value">Applicable law, information protection and trade secret regimes · CC BY-NC-ND 4.0 licence</div>
   </div>
 </div>
-
-<div class="imarch-devis fade-in-up">Motto: “Ideas and actions — into resilient projects and working communities”</div>
-
----
-
-&nbsp;
-
-<div id="presentation"></div>
-
-{{< r2video
-  src="https://pub-8199817aef874bd5bbc783fefd2f38c7.r2.dev/present_0001-en.webm"
-  poster="/images/26-08-31-umss-pres-10.jpg"
->}}
-
-{{< navigator-widget
-  api_url="https://imarch-navigator.chronosolexandr.workers.dev"
-  exp_url="/ru/verdictum/vr-0028/"
->}}
-
----
-
-**IMARCH Githronical | Chronicle OS 8888** — a system that turns ideas and actions into resilient projects and working communities. The functional shell is the **Chronicle Communication System (CCS)**, operating under the corporate flag of **IMARCH LTD UK**. CCS is the environment in which projects acquire a finished form and the capacity to consistently fulfil their purpose.
-
-<section class="tags-list" style="margin-top:30px;">
-    <button onclick="location.href='#presentation'">📰 Presentation</button>
-    <button onclick="location.href='#architecture'">🏛️ Architecture</button>
-    <button onclick="location.href='#program'">📚 Programme</button>
-    <button onclick="location.href='#collegium-contact'">🤝 Collegium</button>
-    <button onclick="location.href='#verified-base'">📊 Verifiable base</button>
-    <button onclick="location.href='#contacts'">✍️ Contacts</button>
-</section>
-
-<div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up">
-  <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #8b7355, transparent);" />
-</div>
-
-<div id="architecture"></div>
-
-&nbsp;
-
-{{< square-image 
-     src="/images/verdictum/0002-frame.jpeg" 
-     alt="Project architecture — four circuits of the ecosystem"
-     class="fade-in-up" >}}
-
-#### Project Architecture { .fade-in-up }
-
-This architecture provides for the separation of the legal, expert, consortium and applied circuits of activity, which ensures transparency of interaction with partners, grantors, investors and clients.
-
-{{% details "System framework" %}}
-
-{{< square-image 
-     src="/images/verdictum/0003.webp" 
-     alt="Verdictum International Jornal"
-     class="fade-in-up" >}}
-
-The functional shell of the system is the **Chronicle Communication System (CCS)**, operating under the corporate flag of **IMARCH LTD UK**. CCS is the environment in which projects acquire a finished form and the capacity to consistently fulfil their purpose.
 
 <div class="imarch-grid imarch-grid--cols-2">
 
@@ -131,6 +127,10 @@ The functional shell of the system is the **Chronicle Communication System (CCS)
 
 </div>
 
+<div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up">
+  <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #8b7355, transparent);" />
+</div>
+
 &nbsp;
 
 {{< square-image 
@@ -146,7 +146,7 @@ From academic publications and normative-architectural programmes to the renovat
 
 The **Unconditional Law** programme and the **PLATAN+** consortium provide architectural expertise, recording of states and coordination of participants, forming a circuit of institutional resilience amid the growing complexity of the digital environment.
 
-{{< steel_button link="/en/verdictum/" text="Learn more →" >}}
+{{< steel_button link="/en/profile/chronicle-os-journal/scientometrics/" text="Learn more →" >}}
 
 
 {{% /details %}}
@@ -178,15 +178,19 @@ From the creation and publication of knowledge to practical implementation, mult
   <div class="imarch-card">
     <div class="imarch-card-title">Track 3 — Multimedia packaging and production</div>
     <div class="imarch-card-text">Typesetting and print, visuals and presentations, media formats, sound and music support of the expert circuit.</div>
-    <a class="imarch-card-link" href="/ru/profile/purpurov-studio/">View the formats →</a>
+    <a class="imarch-card-link" href="/en/profile/purpurov-studio/">View the formats →</a>
   </div>
 
   <div class="imarch-card">
     <div class="imarch-card-title">Track 4 — Bonus boutique</div>
     <div class="imarch-card-text">Limited, collector and registry formats, artefacts and passports within a single verification standard.</div>
-    <a class="imarch-card-link" href="/ru/boutique/">Go to the boutique →</a>
+    <a class="imarch-card-link" href="/en/docs/consilium/">Go to the boutique →</a>
   </div>
 
+</div>
+
+<div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up">
+  <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #8b7355, transparent);" />
 </div>
 
 <div id="collegium-contact"></div>
@@ -218,13 +222,13 @@ A space for professional dialogue, expert exchange and the formation of joint in
 
 </div>
 
-{{< steel_button link="#contacts" text="Proceed →" >}}
+{{< steel_button link="/en/docs/collegium/" text="Proceed →" >}}
 
 {{% /details %}}
 
-<div id="verified-base"></div>
-
 {{% details "Evidence base" %}}
+
+<div id="verified-base"></div>
 
 {{< square-image 
      src="/images/verdictum/0006-evidence.jpeg" 
@@ -238,7 +242,7 @@ Documents, presentations, publications and registers that form the evidence base
   <div class="imarch-card">
     <div class="imarch-card-title">Ecosystem presentation</div>
     <div class="imarch-card-text">10 slides (7 minutes), narration, publication.</div>
-    <a class="imarch-card-link" href="https://youtu.be/j0_QksHtN3Q" target="_blank" rel="noopener">Watch the presentation →</a>
+    <a class="imarch-card-link" href="#presentation">Watch the presentation →</a>
   </div>
 
   <div class="imarch-card">
@@ -360,6 +364,8 @@ For matters of connecting to the Chronicle OS infrastructure, publication, parti
     <img class="imarch-icon" src="/images/ikons/silver/email.png" alt="Email">
   </a>
 </div>
+
+<div id="registr"></div>
 
 {{% /details %}}
 

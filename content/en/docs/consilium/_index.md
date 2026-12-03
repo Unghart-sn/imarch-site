@@ -3,27 +3,106 @@ title: "CONSILIUM"
 type: "section"
 translationKey: "bonus-boutique"
 layout: list
-css: ["css/ungchart.css"]
+css: ["css/ungchart.css", "css/imarch-cards.css"]
 ---
 
 {{< square-image
-src="/images/banners/0045.png" 
+src="/images/banners/Bonus-1.webp" 
 alt="IMARCH Bonus Boutique – Modular digital and physical artifacts"
 class="fade-in-up" >}}
 
 #### Bonus Boutique { .fade-in-up }
 
-An engineering space of ready-made modules, custom integrations, and ecosystem artifacts. Where Chronicle OS fundamentals translate into executable tools for business and life.
+##### IMARCH LTD · Company No. 16791765 · England and Wales
 
-<div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up"> <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #8b7355, transparent);" /> </div>
+---
 
-{{< steel_button link="/ru/docs/consilium/public-offer/" text="Offer" >}}
+{{< steel_button link="#presentation" text="Presentation" >}}
 
-{{< steel_button link="https://t.me/imarch_chronical_bot" text="Follow new assets" >}}
+---
+
+Welcome to the Bonus Boutique — the engineering space of ready-made solutions, modular customizations, and IMARCH ecosystem artifacts. Here the fundamental science of Chronicle OS materializes into concrete tools for your business and life.
+
+
+<section class="tags-list" style="margin-top:30px;">
+    <button onclick="location.href='#deconstruktion'">🏛️ Artifacts</button>
+    <button onclick="location.href='#upravlenie'">📚 Line</button>
+    <button onclick="location.href='#verified'">🤝 Catalog</button>
+    <button onclick="location.href='#scenarii'">📊 Order</button>
+    <button onclick="location.href='#contacts'">✍️ Showcase</button>
+</section>
+
+---
+
+<div class="imarch-devis fade-in-up">Motto: “Ideas and actions — into sustainable projects and working communities”</div>
+
+---
 
 &nbsp;
 
-{{< copilot-navigator-card >}}
+<div id="presentation"></div>
+
+{{< r2video
+  src="https://pub-8199817aef874bd5bbc783fefd2f38c7.r2.dev/present-1-en.webm"
+  poster="/images/26-08-31-umss-pres-10.jpg"
+>}}
+
+{{< navigator-widget
+  api_url="https://imarch-navigator.chronosolexandr.workers.dev"
+  exp_url="/en/verdictum/vr-0028/"
+>}}
+
+---
+
+<div id="deconstruktion"></div>
+
+&nbsp;
+
+{{< square-image
+src="/images/banners/Bonus-2.webp" 
+alt="Digital Modules and Physical Identity"
+class="fade-in-up" >}}
+
+#### Ecosystem Artifacts and Packages { .fade-in-up }
+
+Every product is accompanied by a full specification, hash verification, and official legal support from IMARCH LTD.
+
+<details> <summary>Product Line 🔻</summary>
+
+<div id="upravlenie"></div>
+
+Every element of the boutique — from sovereign widget code to physical clothing — is designed as part of a single contour. These are markers of engagement confirming your status and integration into the institutional consortium.
+
+The Bonus Boutique operates on the principle of fixed infrastructure packages, excluding hidden subscriptions and payments.
+
+We have deployed a showcase of base products and add-ons. Choose the required module to expand your digital or physical sovereignty.
+
+The boutique is divided into three fundamental directions: digital add-ons, system consulting, and physical identity.
+
+🔹 Navigator Digital Modules
+
+Customized versions of the base widget for narrow tasks (Navigator for Publishers, Navigator for E-commerce, Electronic Memorial Offices).
+
+🔹 Institutional Consulting
+
+Architecture for preparing for complex negotiations and developing individual KEP knowledge management regulations (AI Governance Engineering).
+
+🔹 Physical Contour and Reboot
+
+- Corporate clothing: a manifesto of sovereignty in the real world.
+- Educational tracks: mental detox and "Rest with Meaning" tours for top management.
+
+⚖️ Conclusion:
+
+Any solution from the Bonus Boutique is an investment in the autonomy of your social system.
+
+{{< steel_button link="/en/docs/consilium/public-offer/" text="Offer" >}}
+
+</details>
+
+<details> <summary>Solution Catalog 🔻</summary>
+
+<div id="verified"></div>
 
 <!-- ===== BANNER CARD: BASE ISSUE VERDICTUM ===== -->
 <div class="custom-card-banner verdictum-banner">
@@ -31,52 +110,71 @@ An engineering space of ready-made modules, custom integrations, and ecosystem a
   <div class="banner-title">COLLECTION OF VISUAL STANDARDS</div>
   <div class="banner-sub">Genesis Vault — the sovereign archive of the IMARCH visual standard.
 
-The complete corpus of the collection complex: 1 founding manifesto,
-12 multi-passports of styles, 72 limited lots, a unified circuit
-of cryptographic SHA-256 verification.
+Full corpus of the collection complex: 1 founding manifesto,
+12 multi-passports of styles, 72 limited lots, and a single contour of
+cryptographic verification SHA-256.
 
 Hic stilus est standardum visualis sui iuris IMARCH LTD UK.</div>
-  <a href="/en/docs/archivum/rn-0044-gd-0001/" class="banner-btn">OPEN THE CONTENTS →</a>
+  <a href="/en/docs/archivum/rn-0044-gd-0001/" class="banner-btn">OPEN CONTENTS →</a>
 </div>
-
-<section class="tags-list"> <button onclick="location.href='/en/boutique/'">🌐 Boutique Home</button> <button onclick="location.href='/en/tags/widgets/'">🧩 Widgets</button> <button onclick="location.href='/en/tags/tours/'">🌲 Experience</button> <button onclick="location.href='/en/tags/artifacts/'">💎 Artefacts</button> </section>
 
 <div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up"> <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #8b7355, transparent);" /> </div>
 
-{{< square-image
-src="/images/banners/0046.png" 
-alt="Digital Modules and Physical Identity"
-class="fade-in-up" >}}
+<div class="imarch-grid imarch-grid--cols-2">
 
-#### Ecosystem Artifacts & Packages { .fade-in-up }
+  <div class="imarch-card">
+    <div class="imarch-card-num">01</div>
+    <div class="imarch-card-title">Tokens and investment contour</div>
+    <div class="imarch-card-text">IMARCH LTD investment memorandum, participation structure, and conditions for acquiring ecosystem tokens.</div>
+    <a class="imarch-card-link" href="/en/docs/collegium/investment-memorandum/">Open memorandum →</a>
+  </div>
 
-Every product ships with full specifications, hash verification, and legal coverage by IMARCH LTD.
+  <div class="imarch-card">
+    <div class="imarch-card-num">02</div>
+    <div class="imarch-card-title">Timestamp certificate</div>
+    <div class="imarch-card-text">Cryptographic fixation of copyright priority and document provenance according to the RFC 3161 standard.</div>
+    <a class="imarch-card-link" href="/en/docs/consilium/cbb-0002/">Issue certificate →</a>
+  </div>
 
-<details> <summary>Product Line 🔻</summary>
+  <div class="imarch-card">
+    <div class="imarch-card-num">03</div>
+    <div class="imarch-card-title">Digital Vault</div>
+    <div class="imarch-card-text">Secure cloud storage of reference files linked to the verification registry (base 100 MB + extension).</div>
+    <a class="imarch-card-link" href="/en/docs/consilium/cbb-0006/">Open vault →</a>
+  </div>
 
-From sovereign widget code to physical apparel — each element forms a unified circuit. These are engagement markers, confirming your status and integration into the institutional consortium.
+  <div class="imarch-card">
+    <div class="imarch-card-num">04</div>
+    <div class="imarch-card-title">Video-audio presentation · PASSPORT-PACK</div>
+    <div class="imarch-card-text">Assembly of an institutional presentation and voiceover based on the formal technical passport of the object.</div>
+    <a class="imarch-card-link" href="/en/docs/consilium/cbb-0003/">Order presentation →</a>
+  </div>
 
-The Boutique operates on fixed infrastructure packages — no hidden subscriptions or recurring payments.
+<div class="imarch-card">
+    <div class="imarch-card-num">05</div>
+    <div class="imarch-card-title">CHRONICLE OS NAVIGATOR™ · Infrastructure gateway</div>
+    <div class="imarch-card-text">Helps quickly find the necessary information about products, services, and site sections, reducing search time and lowering routine when navigating the knowledge base.</div>
+    <a class="imarch-card-link" href="/en/docs/consilium/cbb-0001/">Open lot →</a>
+  </div>
 
-Three fundamental verticals:
-🔹 **Digital Modules** – Customized Navigator widgets for Publishing, E-commerce, and Electronic Memorial Offices.
-🔹 **Institutional Consulting** – Negotiation architecture and custom CEP‑based knowledge governance (AI Governance Engineering).
-🔹 **Physical Circuit & Reset** – Corporate apparel (sovereignty manifest), executive detox, and “Meaningful Rest” tours.
+  <div class="imarch-card">
+    <div class="imarch-card-num">06</div>
+    <div class="imarch-card-title">PREMIUM LAYOUT OF YOUR MONOGRAPH</div>
+    <div class="imarch-card-text">Professional publishing assembly and typographic preparation of the monograph in a unified institutional standard.</div>
+    <a class="imarch-card-link" href="/en/docs/consilium/cbb-0004/">More about the lot →</a>
+  </div>
 
-⚖️ Each solution is an investment in your sociosystem’s autonomy.
-</details>
+</div> 
 
-<details> <summary>Solution Catalog 🔻</summary> <div class="accordion-content"> <a href="/en/boutique/navigator-widgets/" class="soft-button">🧩 Navigator Modules (Publishers / Stores)</a> <a href="/en/boutique/office-sites/" class="soft-button">💻 Turnkey Office Sites (Hugo / Beautiful Hugo)</a> <a href="/en/boutique/consulting/" class="soft-button">👔 AI Governance & Negotiations</a> <a href="/en/boutique/tokens-franchise/" class="soft-button">🪙 Tokens & Chronicle OS Franchise Nodes</a> <a href="/en/boutique/corp-wear/" class="soft-button">🧥 Ecosystem Merch (Corporate Wear)</a> <a href="/en/boutique/tours/" class="soft-button">🌲 “Meaningful Rest” Tours & Self-Massage Courses</a> </div> </details>
+</div> </details>
 
 <details> <summary>Place an Order 🔻</summary>
-For licenses, tokens, or reset tours — submit a CEP‑signed request to our official address or contact the dispatcher.
+
+<div id="scenarii"></div>
+
+To purchase licenses, tokens, or book reboot tours, register a personal account, inside which access to the lots of the "Consilium" Bonus Boutique is opened.
 
 <div align="center"> <a href="mailto:info@imarch.ltd"> <img class="imarch-icon" src="/images/ikons/silver/email.png" alt="Email"> </a> </div>
-</details>
-
-<div style="width: 100%; text-align: center; margin: 3rem 0;"> <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #4b2e2e, transparent);" /> </div>
-
-&nbsp;
 
 <div class="pixel-perfect-square" onclick="smartToggle(this)" style="
     position: relative; 
@@ -142,17 +240,29 @@ function smartToggle(container) {
 }
 </script>
 
-#### VIS REALITATIS™ — Project Status { .fade-in-up }
+#### Project Status VIS REALITATIS™ { .fade-in-up }
 
-A renovation and social adaptation hub for veterans. Core production project of IMARCH LTD (UK), operating under the Chronicle OS Documentation System.
+The VIS REALITATIS™ center for renovation and social adaptation of veterans is the flagship production project of IMARCH LTD (UK), implemented within the broad institutional infrastructure of the Chronicle OS Documentation System.
 
-Current stage: system kernel formation and first co‑founder registry.
+At the current stage, the base core of the system and the first register of co-founders and participants are being formed.
 
-Access is granted through inclusion in the official registry of institutional insignia recipients. Rank is determined by expert and/or financial contribution, under IMARCH LTD (UK) guarantees.
+Access is granted through the inclusion of co-founders in the official register of recipients of institutional insignia.
 
-Registration: 16791765 | Infrastructure: Chronicle OS | Status: core & registry in progress
+Inclusion and determination of the co-founder rank are based on expert and/or financial contribution to the development of the project, under the guarantees of IMARCH LTD (UK).
 
-{{< steel_button link="/ru/profile/vis-realitatis/donor/" text="BECOME A CO-FOUNDER" >}}
+Company registration number: 16791765
+Institutional infrastructure: Chronicle OS Documentation System
+Project status: formation of the base core and the register of participants
+
+{{< steel_button link="/en/profile/vis-realitatis/donor/" text="BECOME A CO-FOUNDER" >}}
+
+</details>
+
+{{< account-gate >}}
+
+<div style="width: 100%; text-align: center; margin: 3rem 0;"> <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #4b2e2e, transparent);" /> </div>
+
+<div id="contacts"></div>
 
 &nbsp;
 
@@ -161,9 +271,9 @@ Registration: 16791765 | Infrastructure: Chronicle OS | Status: core & registry 
 </div>
 
 #### BONUS BOUTIQUE
-#### Loyalty Capitalization & Digital Asset Space
+#### The Space of Capitalizing Loyalty and Digital Assets
 
-A closed ecosystem window where Chronicle OS activity and verified actions convert into exclusive privileges, digital artifacts, and IMARCH LTD institutional products.
+A closed showcase of the ecosystem where the activity and verified actions of Chronicle OS subjects are converted into exclusive privileges, digital artifacts, and institutional products of IMARCH LTD.
 
 <details class="imarch-module">
   <summary style="color: #333; background-color: #cccccc; border: 1px solid #b3b3b3; text-align: center;">
@@ -246,7 +356,8 @@ details[open] summary {
   background: #ebebeb;
   transform: translateX(3px);
 }
-/* ===== БАННЕРНАЯ КАРТОЧКА: BASE ISSUE VERDICTUM ===== */
+
+/* ===== BANNER CARD: BASE ISSUE VERDICTUM ===== */
 
 .custom-card-banner.verdictum-banner {
     background: linear-gradient(145deg, #fdfaf5, #f0ebe0);
@@ -383,5 +494,5 @@ details[open] summary {
 </div>
 
 <p style="margin-top: 2rem; font-style: italic; color: #666;">
-  This is where unique know‑how, restricted analytics modules, custom builds, and partnership preferences accumulate. Not a commercial marketplace — a closed value circuit for Consortium participants. Each asset is a direct equivalent of your contribution to system development.
+  Here unique know-how, limited access to closed analytical modules, custom solutions, and partner preferences are accumulated. The Bonus Boutique is not a commercial marketplace, but a closed contour of value distribution for Consortium participants, where each asset is a direct equivalent of your contribution to the development of the system.
 </p>

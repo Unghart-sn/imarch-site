@@ -27,24 +27,17 @@ twitter_card: "summary_large_image"
 
 ---
 
-<div class="imarch-spec fade-in-up">
-  <div class="imarch-spec-row">
-    <div class="imarch-spec-label">Оператор</div>
-    <div class="imarch-spec-value">IMARCH LTD (Company No. 16791765, Англия и Уэльс)</div>
-  </div>
-  <div class="imarch-spec-row">
-    <div class="imarch-spec-label">Инфраструктурный контур</div>
-    <div class="imarch-spec-value">Chronicle OS 8888 · Chronicle Communication System (CCS)</div>
-  </div>
-  <div class="imarch-spec-row">
-    <div class="imarch-spec-label">Экспертиза и партнёрство</div>
-    <div class="imarch-spec-value">Институт RDIAR · Консорциум PLATAN+ · VERDICTUM</div>
-  </div>
-  <div class="imarch-spec-row">
-    <div class="imarch-spec-label">Правовой режим</div>
-    <div class="imarch-spec-value">Действующее право, режимы защиты информации и коммерческой тайны · Лицензия CC BY-NC-ND 4.0</div>
-  </div>
-</div>
+**IMARCH Githronical | Chronicle OS 8888** это система, превращающая идеи и действия в устойчивые проекты и работающие сообщества. Функциональная оболочка системы **Chronicle Communication System (CCS)**, действующая под корпоративным флагом **IMARCH LTD UK**.
+
+<section class="tags-list" style="margin-top:30px;">
+    <button onclick="location.href='#architecture'">🏛️ Архитектура</button>
+    <button onclick="location.href='#program'">📚 Программа</button>
+    <button onclick="location.href='#collegium-contact'">🤝 Коллегиум</button>
+    <button onclick="location.href='#verified-base'">📊 Доказательная база</button>
+    <button onclick="location.href='#contacts'">✍️ Контакты</button>
+</section> 
+
+---
 
 <div class="imarch-devis fade-in-up">Девиз: «Идеи и действия — в устойчивые проекты и работающие сообщества»</div>
 
@@ -62,20 +55,10 @@ twitter_card: "summary_large_image"
 {{< navigator-widget
   api_url="https://imarch-navigator.chronosolexandr.workers.dev"
   exp_url="/ru/verdictum/vr-0028/"
+  sci_url="/ru/profile/chronicle-os-journal/cos-0003-dsa-zerotrast-chronical-os-2026/"
 >}}
 
----
-
-**IMARCH Githronical | Chronicle OS 8888** — система, превращающая идеи и действия в устойчивые проекты и работающие сообщества. Функциональная оболочка — **Chronicle Communication System (CCS)**, действующая под корпоративным флагом **IMARCH LTD UK**. CCS — среда, в которой проекты обретают законченную форму и способность последовательно воплощать своё предназначение.
-
-<section class="tags-list" style="margin-top:30px;">
-    <button onclick="location.href='#presentation'">📰 Презентация</button>
-    <button onclick="location.href='#architecture'">🏛️ Архитектура</button>
-    <button onclick="location.href='#program'">📚 Программа</button>
-    <button onclick="location.href='#collegium-contact'">🤝 Коллегиум</button>
-    <button onclick="location.href='#verified-base'">📊 Проверяемая база</button>
-    <button onclick="location.href='#contacts'">✍️ Контакты</button>
-</section>
+CCS это операционная среда реализации проектов, объединяющая цифровой инструментарий, управленческие практики и механизмы сопровождения решений в единый контур исполнения. Здесь проекты обретают законченную форму и способность последовательно воплощать своё предназначение.
 
 <div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up">
   <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #8b7355, transparent);" />
@@ -96,12 +79,24 @@ twitter_card: "summary_large_image"
 
 {{% details "Каркас системы" %}}
 
-{{< square-image 
-     src="/images/verdictum/0003.webp" 
-     alt="Verdictum International Jornal"
-     class="fade-in-up" >}}
-
-Функциональная оболочка системы **Chronicle Communication System (CCS)**, действующая под корпоративным флагом **IMARCH LTD UK**. CCS — среда, в которой проекты обретают законченную форму и способность последовательно воплощать своё предназначение.
+<div class="imarch-spec fade-in-up">
+  <div class="imarch-spec-row">
+    <div class="imarch-spec-label">Оператор</div>
+    <div class="imarch-spec-value">IMARCH LTD (Company No. 16791765, Англия и Уэльс)</div>
+  </div>
+  <div class="imarch-spec-row">
+    <div class="imarch-spec-label">Инфраструктурный контур</div>
+    <div class="imarch-spec-value">Chronicle OS 8888 · Chronicle Communication System (CCS)</div>
+  </div>
+  <div class="imarch-spec-row">
+    <div class="imarch-spec-label">Экспертиза и партнёрство</div>
+    <div class="imarch-spec-value">Институт RDIAR · Консорциум PLATAN+ · VERDICTUM</div>
+  </div>
+  <div class="imarch-spec-row">
+    <div class="imarch-spec-label">Правовой режим</div>
+    <div class="imarch-spec-value">Действующее право, режимы защиты информации и коммерческой тайны · Лицензия CC BY-NC-ND 4.0</div>
+  </div>
+</div>
 
 <div class="imarch-grid imarch-grid--cols-2">
 
@@ -133,6 +128,37 @@ twitter_card: "summary_large_image"
 
 &nbsp;
 
+#### Зачем это разным типам участников { .fade-in-up }
+
+Сочетание разных векторов реализации и финансирования превращает разрозненные инициативы в единый рабочий контур.
+
+<div class="imarch-spec fade-in-up" style="margin-top: 1.5rem;">
+  <div class="imarch-spec-row">
+    <div class="imarch-spec-label">Грантодателям и фондам</div>
+    <div class="imarch-spec-value">Британская корпоративная оболочка, утверждённые сметы пилотов, верифицируемая отчётность и консорциумная модель через RDIAR / PLATAN+.</div>
+  </div>
+  <div class="imarch-spec-row">
+    <div class="imarch-spec-label">Инвесторам и бизнес-ангелам</div>
+    <div class="imarch-spec-value">Модульный инфраструктурный каркас (Chronicle OS / CCS, издательский и верификационный контуры) с защитой IP и разграничением ролей.</div>
+  </div>
+  <div class="imarch-spec-row">
+    <div class="imarch-spec-label">Командам и институциям</div>
+    <div class="imarch-spec-value">Готовый юридический, редакционный и цифровой бэк-офис с сохранением автономии участников.</div>
+  </div>
+  <div class="imarch-spec-row">
+    <div class="imarch-spec-label">Сооснователям и сторонникам</div>
+    <div class="imarch-spec-value">Прозрачное участие по зафиксированным регламентам и реестровым статусам.</div>
+  </div>
+</div>
+
+Гранты, инвестиции, партнёрства и адресная поддержка усиливают друг друга и дают всем участникам проекта комплексное решение с понятной логикой входа и верификации.
+
+<div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up">
+  <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #8b7355, transparent);" />
+</div>
+
+&nbsp;
+
 {{< square-image 
      src="/images/verdictum/0003-program.jpeg" 
      alt="Программа экосистемы — этапы восхождения"
@@ -146,7 +172,7 @@ twitter_card: "summary_large_image"
 
 Программа **«Безусловное Право»** и консорциум **PLATAN+** обеспечивают архитектурную экспертизу, фиксацию состояний и координацию участников, формируя контур институциональной устойчивости в условиях растущей сложности цифровой среды.
 
-{{< steel_button link="/ru/verdictum/" text="Подробнее →" >}}
+{{< steel_button link="/ru/profile/chronicle-os-journal/scientometrics/" text="Подробнее →" >}}
 
 
 {{% /details %}}
@@ -165,28 +191,32 @@ twitter_card: "summary_large_image"
 
   <div class="imarch-card">
     <div class="imarch-card-title">Направление 1 — Два рецензируемых журнала</div>
-    <div class="imarch-card-text">Регулярная научная и экспертная публикация, рецензирование, идентификация и долгосрочная фиксация результатов. Включая контур VERDICTUM.</div>
+    <div class="imarch-card-text">Регулярная научная и экспертная публикация, рецензирование, идентификация и долгосрочная фиксация результатов. Включая контур VERDICTUM.<br><small><em>Контур развития: научные и издательские гранты, институциональные подписки, публикационные пакеты.</em></small></div>
     <a class="imarch-card-link" href="/ru/verdictum/">Перейти к журналам →</a>
   </div>
 
   <div class="imarch-card">
     <div class="imarch-card-title">Направление 2 — Центр реновации и социальной адаптации</div>
-    <div class="imarch-card-text">Прикладной контур восстановления, адаптации и социо-экспертной практики, связанный с единой логикой фиксации и развития.</div>
+    <div class="imarch-card-text">Прикладной контур восстановления, адаптации и социо-экспертной практики, связанный с единой логикой фиксации и развития.<br><small><em>Контур развития: социальные и реабилитационные гранты, пилотные программы, адресная поддержка и микродонаты.</em></small></div>
     <a class="imarch-card-link" href="/ru/docs/ludus/">Открыть направление →</a>
   </div>
 
   <div class="imarch-card">
     <div class="imarch-card-title">Направление 3 — Мультимедийная упаковка и продакшен</div>
-    <div class="imarch-card-text">Вёрстка и печать, визуал и презентации, медиаформаты, звуковое и музыкальное сопровождение экспертного контура.</div>
+    <div class="imarch-card-text">Вёрстка и печать, визуал и презентации, медиаформаты, звуковое и музыкальное сопровождение экспертного контура.<br><small><em>Контур развития: прикладные заказы, грантовая упаковка проектов, партнёрский продакшен.</em></small></div>
     <a class="imarch-card-link" href="/ru/profile/purpurov-studio/">Посмотреть форматы →</a>
   </div>
 
   <div class="imarch-card">
     <div class="imarch-card-title">Направление 4 — Бонус-бутик</div>
-    <div class="imarch-card-text">Лимитированные, коллекционные и реестровые форматы, артефакты и паспорта в едином стандарте верификации.</div>
-    <a class="imarch-card-link" href="/ru/boutique/">Перейти в бутик →</a>
+    <div class="imarch-card-text">Лимитированные, коллекционные и реестровые форматы, артефакты и паспорта в едином стандарте верификации.<br><small><em>Контур развития: реестровые форматы участия, лимитированные выпуски и прямая поддержка экосистемы.</em></small></div>
+    <a class="imarch-card-link" href="/ru/docs/consilium/">Перейти в бутик →</a>
   </div>
 
+</div>
+
+<div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up">
+  <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #8b7355, transparent);" />
 </div>
 
 <div id="collegium-contact"></div>
@@ -213,18 +243,18 @@ twitter_card: "summary_large_image"
   </div>
 
   <div class="imarch-card imarch-card--plain">
-    <div class="imarch-card-text">Участие в консорциумных, пилотных и партнёрских программах</div>
+    <div class="imarch-card-text">Участие в консорциумных, грантовых, пилотных и партнёрских программах</div>
   </div>
 
 </div>
 
-{{< steel_button link="#contacts" text="Перейти →" >}}
+{{< steel_button link="/ru/docs/collegium/" text="Перейти →" >}}
 
 {{% /details %}}
 
-<div id="verified-base"></div>
-
 {{% details "Доказательная база" %}}
+
+<div id="verified-base"></div>
 
 {{< square-image 
      src="/images/verdictum/0006-evidence.jpeg" 
@@ -238,7 +268,7 @@ twitter_card: "summary_large_image"
   <div class="imarch-card">
     <div class="imarch-card-title">Презентация экосистемы</div>
     <div class="imarch-card-text">10 слайдов (7 минут), озвучка, публикация.</div>
-    <a class="imarch-card-link" href="https://youtu.be/j0_QksHtN3Q" target="_blank" rel="noopener">Смотреть презентацию →</a>
+    <a class="imarch-card-link" href="#presentation">Смотреть презентацию →</a>
   </div>
 
   <div class="imarch-card">
@@ -340,6 +370,21 @@ function smartToggle(container) {
 
 Включение и определение ранга сооснователя производится на основании экспертного и/или финансового вклада в развитие проекта, под гарантиями IMARCH LTD (UK).
 
+<div class="imarch-spec fade-in-up" style="margin: 1.5rem 0;">
+  <div class="imarch-spec-row">
+    <div class="imarch-spec-label">Грантовые и пилотные программы</div>
+    <div class="imarch-spec-value">Утверждённая сметная структура пилота и консорциумная подача по направлениям реабилитации, науки и цифровой инфраструктуры.</div>
+  </div>
+  <div class="imarch-spec-row">
+    <div class="imarch-spec-label">Инвестиции и ангельский вход</div>
+    <div class="imarch-spec-value">Участие в масштабировании технологического ядра Chronicle OS, издательского контура и сервисных модулей.</div>
+  </div>
+  <div class="imarch-spec-row">
+    <div class="imarch-spec-label">Микродонаты и адресный вклад</div>
+    <div class="imarch-spec-value">Точечная поддержка этапов запуска и пилотных задач с фиксацией в реестре участников.</div>
+  </div>
+</div>
+
 Регистрационный номер компании: 16791765
 Институциональная инфраструктура: Chronicle OS Documentation System
 Проектный статус: формирование базового ядра и реестра участников
@@ -360,6 +405,8 @@ function smartToggle(container) {
     <img class="imarch-icon" src="/images/ikons/silver/email.png" alt="Email">
   </a>
 </div>
+
+<div id="registr"></div>
 
 {{% /details %}}
 

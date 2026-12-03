@@ -12,7 +12,7 @@ twitter_card: "summary_large_image"
 ---
 
 {{< square-image 
-     src="/images/verdictum/0000-1.webp" 
+     src="/images/verdictum/0002.webp" 
      alt="Verdictum International Jornal"
      class="fade-in-up" >}}
 
@@ -22,7 +22,7 @@ twitter_card: "summary_large_image"
 
 ---
 
-{{< steel_button link="/ru/verdictum/registry/" text="Каталог реестра публикаций" >}}
+{{< steel_button link="#presentation" text="Презентация" >}}
 
 ---
 
@@ -31,44 +31,72 @@ twitter_card: "summary_large_image"
 **Периодичность:** Continuous Publication / Квартальное формирование томов  
 **Языки публикаций:** English
 
----
+Журнал является научно‑публицистическим органом Института RDIAR (Risk Deconstruction & Institutional Action Recording), учреждённого на основании Декларации RN‑0028 IMARCH LTD (London, UK).
 
-Девиз: “Ex actu ad fidem, per ideam ad capital” (От публикации к верификации: Идея строит Капитал)
-
----
-
-{{< verdictum/navigator >}}
-
----
 
 <section class="tags-list" style="margin-top:30px;">
-    <button onclick="location.href='/ru/verdictum/vr-0000/'">📊 Редколлегия</button>
-    <button onclick="location.href='/ru/verdictum/for-reviewers/'">🧑‍⚖️ Рецензентам</button>
-    <button onclick="location.href='/ru/verdictum/for-authors/'">✍️ Авторам</button>
-    <button onclick="location.href='/ru/verdictum/for-associations/'">🏛️ Ассоциациям</button>
-    <button onclick="location.href='/ru/verdictum/vr-0023/'">📰 Прессе</button>
-<button onclick="location.href='/ru/profile/chronicle-os-journal/monograph-public/'">📰 Вёрстка</button>
-<button onclick="location.href='/ru/profile/chronicle-os-journal/cos-umss-pres/'">📰 Презентация Node</button>
-</section>
+    <button onclick="location.href='#architecture'">🏛️ Архитектура</button>
+    <button onclick="location.href='#publication'">📚 Публикации</button>
+    <button onclick="location.href='#recension'">🤝 Рецензирование</button>
+    <button onclick="location.href='#verified-base'">📊 Этика</button>
+    <button onclick="location.href='#soderjanie'">✍️ Содержание</button>
+</section> 
+
+---
+
+Девиз: «От публикации к верификации: Идея строит Капитал.»
+
+---
+
+&nbsp;
+
+<div id="presentation"></div>
+
+{{< r2video
+  src="https://pub-8199817aef874bd5bbc783fefd2f38c7.r2.dev/present-1.webm"
+  poster="/images/26-08-31-umss-pres-10.jpg"
+>}}
+
+{{< navigator-widget
+  api_url="https://imarch-navigator.chronosolexandr.workers.dev"
+  exp_url="/ru/verdictum/vr-0028/"
+  sci_url="/ru/profile/chronicle-os-journal/cos-0003-dsa-zerotrast-chronical-os-2026/"
+>}}
+
+---
 
 <div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up"> <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #8b7355, transparent);" /> </div>
 
-Журнал является научно‑публицистическим органом Института RDIAR (Risk Deconstruction & Institutional Action Recording), учреждённого на основании Декларации RN‑0028 IMARCH LTD (London, UK).
-
 &nbsp; 
+
+<div id="architecture"></div>
 
 {{< square-image 
      src="/images/verdictum/0000-2.webp" 
      alt="Verdictum International Jornal"
      class="fade-in-up" >}}
 
-#### Актуальный этап развертывания Системы { .fade-in-up }
+#### Архитектура Экосистемы { .fade-in-up }
 
 Развертывание экосистемы и верификация данных осуществляются международной платформой Chronicle OS на базе концепции многомерной институциональной устойчивости (DSA) и открытого рецензирования.
 
 {{% details "Публикации и онбординг" %}}
 
+<div id="publication"></div>
+
 Платформа издания переводит фиксацию организационных, правовых и управленческих прецедентов из уровня субъективных обращений в плоскость структурированных цифровых протоколов, обеспечивая сохранность институциональной памяти.
+
+На платформе фокус смещён на:
+
+- Деконструкцию скрытых институциональных рисков
+
+- Разбор трансграничных правовых коллизий
+
+- Кодовый аудит систем управления
+
+- Фиксацию правовых прецедентов, с которыми сталкивается субъект в эпоху коллизионного правоприменения
+
+  Каждая публикация VERDICTUM™ это доктринальный инструмент защиты формы и интеллектуального капитала экосистемы IMARCH LTD в условиях глобальной неопределенности.
 
 В настоящее время издание проходит процедуру регистрации ISSN и будет внесено в международный каталог периодических журналов.
 
@@ -169,26 +197,12 @@ VERDICTUM действует как профессиональная ассоц�
 
 &nbsp;
 
-### СТРУКТУРА ПЛАТФОРМЫ И ДОМЕНЫ ИНТЕГРАЦИИ
-
-Архитектура системы переводит сложные академические стандарты в плоскость понятных и защищенных прикладных сервисов. Направления публикаций распределены по ключевым доменам экосистемы:
-
-#### 🌐 Домен Инфраструктуры & Vis Realitis
-Анализ суверенной фиксации данных, Chronical OS и базовых технологических контуров.  
-[Перейти к разделу](/ru/profile/verdictum/vis-realitis/)
-
-#### 💼 Домен Бизнеса & Корпоративный Аудит (B2B)
-Деконструкция скрытых корпоративных рисков, защита интеллектуального капитала и разбор трансграничных коллизий.  
-[Перейти к разделу](/ru/profile/verdictum/b2b/)
-
-#### 🏛️ Домен Гражданского Общества & Экспертные Сервисы
-Партнерские публикации, онбординг продуктов сторонних авторов и динамические сервисы защиты субъекта.  
-[Перейти к разделу](/ru/profile/verdictum/boutique/)
-
 {{% /details %}}
 
 <details>
   <summary>Правила рецензирования🔻</summary>
+
+<div id="recension"></div>
 
 Журнал *VERDICTUM* применяет прозрачную систему **двустороннего слепого рецензирования**.
 
@@ -234,6 +248,8 @@ VERDICTUM действует как профессиональная ассоц�
 
 <details>
   <summary>Публикационная этика🔻</summary>
+
+<div id="etica"></div>
 
 Международный журнал **VERDICTUM** руководствуется принципами Комитета по публикационной этике (COPE).
 
@@ -531,7 +547,11 @@ function smartToggle(container) {
 
 </details>
 
+{{< account-gate >}}
+
 &nbsp;
+
+<div id="soderjanie"></div>
 
 <div class="emoji-teaser">
     <div class="teaser-emoji">🏛️</div>
@@ -754,22 +774,31 @@ details[open] summary {
 }
 </style>
 
-{{< persona-socials >}} 
+{{< square-image 
+     src="/images/verdictum/0024.webp" 
+     alt="Verdictum International Jornal"
+     class="fade-in-up" >}}
+
+<!-- ===== БАННЕРНАЯ КАРТОЧКА: BASE ISSUE VERDICTUM ===== -->
+<div class="custom-card-banner verdictum-banner">
+  <span class="banner-emoji">📚</span>
+  <div class="banner-title">БАЗОВЫЙ ВЫПУСК ЖУРНАЛА VERDICTUM</div>
+  <div class="banner-sub">Полный корпус институциональных документов: манифесты, доктрины, протоколы, тома Documentation System, монографии и стандарты — 23 публикации в едином контуре верификации</div>
+  <a href="/ru/verdictum/vr-0024/" class="banner-btn">ОТКРЫТЬ СОДЕРЖАНИЕ →</a>
+</div>
+
+<section class="tags-list" style="margin-top:30px;">
+    <button onclick="location.href='/ru/verdictum/vr-0000/'">📊 Редколлегия</button>
+    <button onclick="location.href='/ru/verdictum/for-reviewers/'">🧑‍⚖️ Рецензентам</button>
+    <button onclick="location.href='/ru/verdictum/for-authors/'">✍️ Авторам</button>
+    <button onclick="location.href='/ru/verdictum/for-associations/'">🏛️ Ассоциациям</button>
+    <button onclick="location.href='/ru/verdictum/vr-0023/'">📰 Прессе</button>
+<button onclick="location.href='/ru/profile/chronicle-os-journal/monograph-public/'">📰 Вёрстка</button>
+<button onclick="location.href='/ru/profile/chronicle-os-journal/cos-umss-pres/'">📰 Презентация Node</button>
+</section>  
 
 <div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up">
   <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #4b2e2e, transparent);" />
 </div>
 
-<p style="margin-top: 2rem; font-style: italic; color: #666;">
-
-На платформе фокус смещён на:
-
-- Деконструкцию скрытых институциональных рисков
-
-- Разбор трансграничных правовых коллизий
-
-- Кодовый аудит систем управления
-
-- Фиксацию правовых прецедентов, с которыми сталкивается субъект в эпоху коллизионного правоприменения
-  Каждая публикация VERDICTUM™ это доктринальный инструмент защиты формы и интеллектуального капитала экосистемы IMARCH LTD в условиях глобальной неопределенности.
-</p>
+{{< persona-socials >}}
