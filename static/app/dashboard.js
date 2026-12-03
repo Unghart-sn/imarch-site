@@ -20,14 +20,14 @@
   function fmtMu(mu) { return (Number(mu) || 0).toLocaleString('en-US') + ' µ'; }
 
   var L = {
-    memo:      '/ru/docs/collegium/investment-memorandum/',
-    memoFull:  '/ru/docs/collegium/investment-memorandum-2/',
+    memo:      '/en/docs/collegium/investment-memorandum/',
+    memoFull:  '/en/docs/collegium/investment-memorandum-2/',
     certForm:  '/en/certify/',
     assets:    '#/assets',
     audit:     '/audit.html',
     consilium: '/en/docs/consilium/',
     collegium: '/en/docs/collegium/',
-    check:     '/check.html'
+    check:     '/en/verdictum/hash-tool/'
   };
 
   function renderLoginForm(container) {
@@ -45,7 +45,7 @@
         links: [ { href: L.certForm, label: 'Issue a certificate' }, { href: L.check, label: 'Public verification' } ] },
       { tag: 'Investment', title: 'Participation &amp; assets',
         text: 'Participation units secured by the product and expert infrastructure of the 10 contours.',
-        links: [ { href: L.memo, label: 'Investment memorandum (RU)' }, { href: L.assets, label: 'Asset registry' } ] }
+        links: [ { href: L.memo, label: 'Investment memorandum (EN)' }, { href: L.assets, label: 'Asset registry' } ] }
     ];
 
     var h = '<div class="dash-card nav-widget">'
@@ -67,7 +67,7 @@
     h += '</div>'
       + '<div class="nav-widget-cta">'
       + '<a class="btn-primary" href="' + esc(L.memo) + '">Investment memorandum &rarr;</a>'
-      + '<a class="btn-secondary" href="' + esc(L.memoFull) + '">Full text (RU) &rarr;</a>'
+      + '<a class="btn-secondary" href="' + esc(L.memoFull) + '">Full text (EN) &rarr;</a>'
       + '</div>'
       + '<p class="nav-widget-note">Units are not a promise of income. They are secured by access to products, publications, consulting and chronological priority of the Founding Circle.</p>'
       + '</div>';
