@@ -44,6 +44,27 @@
     return null;
   }
 
+  async function getUserIdentity() {
+    var out = { email: '', id: '' };
+    try {
+      if (window.imarchAuth && window.imarchAuth.getSession) {
+        var sess = await window.imarchAuth.getSession();
+        if (sess && sess.user) {
+          out.email = sess.user.email || '';
+          out.id = sess.user.id || '';
+        }
+      }
+    } catch (e) { /* fallthrough */ }
+    if (!out.email) {
+      var rawSess = getSession();
+      if (rawSess && rawSess.user) {
+        out.email = rawSess.user.email || '';
+        if (!out.id) out.id = rawSess.user.id || '';
+      }
+    }
+    return out;
+  }
+
   function postJson(url, payload) {
     var headers = { 'Content-Type': 'application/json' };
     var token = getAccessToken();
@@ -86,7 +107,14 @@
       '#topupSafeModal .ts-btn-primary:disabled { opacity:0.6; cursor:not-allowed; }',
       '#topupSafeModal .ts-btn-whydonate { display:block; text-align:center; width:100%; padding:12px; background:#059669; color:#fff; text-decoration:none; border-radius:8px; font-weight:700; font-size:14px; margin-top:12px; box-sizing:border-box; }',
       '#topupSafeModal .ts-box { background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:12px; margin-top:12px; font-size:13px; line-height:1.45; }',
-      '#topupSafeModal .ts-ref { font-family:monospace; font-size:16px; font-weight:700; background:#e2e8f0; padding:4px 8px; border-radius:4px; letter-spacing:1px; }'
+      '#topupSafeModal .ts-ref { font-family:monospace; font-size:16px; font-weight:700; background:#e2e8f0; padding:4px 8px; border-radius:4px; letter-spacing:1px; }',
+      '#topupSafeModal .ts-legal { margin-top:16px; padding-top:14px; border-top:1px solid #e2e8f0; }',
+      '#topupSafeModal .ts-legal-txt { font-size:12px; line-height:1.5; color:#475569; }',
+      '#topupSafeModal .ts-legal-actions { display:flex; gap:8px; margin-top:10px; }',
+      '#topupSafeModal .ts-legal-btn { flex:1; padding:9px 10px; border:1px solid #cbd5e1; background:#f8fafc; border-radius:8px; font:inherit; font-size:12px; font-weight:600; color:#334155; cursor:pointer; box-sizing:border-box; }',
+      '#topupSafeModal .ts-legal-btn:hover { background:#eef2f7; }',
+      '#topupSafeModal .ts-legal-btn:focus-visible { outline:2px solid #0f172a; outline-offset:2px; }',
+      '#topupSafeModal .ts-legal-msg { margin-top:8px; font-size:12px; color:#475569; min-height:14px; }'
     ].join('\n');
     document.head.appendChild(style);
 
@@ -139,6 +167,14 @@
       '    <button type="button" id="tsActivateSafeBtn" class="ts-btn-primary">Activate / Extend 30 Days (10 &micro;)</button>',
       '    <button type="button" id="tsSafeTopupFallbackBtn" class="ts-btn-whydonate" style="display:none; border:none; cursor:pointer;">Insufficient &micro; &mdash; Top-Up &pound;10 via WhyDonate</button>',
       '    <div id="tsSafeMsg" style="margin-top:10px;font-size:13px;"></div>',
+      '  </div>',
+      '  <div class="ts-legal">',
+      '    <div class="ts-legal-txt">For individual agreements, direct bank settlements, or participation inquiries: <strong>legal@imarch.ltd</strong></div>',
+      '    <div class="ts-legal-actions">',
+      '      <button type="button" id="tsLegalMailBtn" class="ts-legal-btn">Contact Legal</button>',
+      '      <button type="button" id="tsLegalCopyBtn" class="ts-legal-btn">Copy email</button>',
+      '    </div>',
+      '    <div id="tsLegalMsg" class="ts-legal-msg"></div>',
       '  </div>',
       '</div>'
     ].join('\n');
@@ -333,6 +369,52 @@
     document.getElementById('tsSafeTopupFallbackBtn').onclick = function () {
       document.getElementById('tsCustomAmount').value = '10';
       switchTsTab('topup');
+    };
+    var legalMsg = function (text, ok) {
+      var el = document.getElementById('tsLegalMsg');
+      if (!el) return;
+      el.textContent = text || '';
+      el.style.color = ok ? '#059669' : '#475569';
+    };
+
+    document.getElementById('tsLegalMailBtn').onclick = async function () {
+      var ident = await getUserIdentity();
+      var amtEl = document.getElementById('tsCustomAmount');
+      var amt = (amtEl && amtEl.value) ? String(amtEl.value).trim() : '';
+      var subject = 'IMARCH LTD — Individual Participation Request' + (ident.email ? ' (' + ident.email + ')' : '');
+      var body = [];
+      if (ident.email) body.push('Account Email: ' + ident.email);
+      if (ident.id) body.push('User ID: ' + ident.id);
+      body.push('Requested Amount: ' + (amt ? 'GBP ' + amt : 'Not specified'));
+      body.push('');
+      body.push('Inquiry:');
+      window.location.href = 'mailto:legal@imarch.ltd'
+        + '?subject=' + encodeURIComponent(subject)
+        + '&body=' + encodeURIComponent(body.join('\n'));
+      legalMsg('Opening your mail client...', false);
+    };
+
+    document.getElementById('tsLegalCopyBtn').onclick = async function () {
+      var btn = document.getElementById('tsLegalCopyBtn');
+      try {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          await navigator.clipboard.writeText('legal@imarch.ltd');
+        } else {
+          var ta = document.createElement('textarea');
+          ta.value = 'legal@imarch.ltd';
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          document.body.removeChild(ta);
+        }
+        btn.textContent = 'Copied';
+        legalMsg('legal@imarch.ltd copied to clipboard.', true);
+        setTimeout(function () { btn.textContent = 'Copy email'; }, 1800);
+      } catch (e) {
+        legalMsg('Copy failed: ' + e.message, false);
+      }
     };
   }
 
