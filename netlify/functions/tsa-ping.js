@@ -17,14 +17,22 @@ const USER_AGENT = process.env.TSA_USER_AGENT || 'IMARCH-Passport/1.0 (+https://
 const PER_TRY_MS = Number(process.env.TSA_TIMEOUT_MS || 4000);
 const TOTAL_BUDGET_MS = Number(process.env.TSA_BUDGET_MS || 8000);
 
+// env endpoints first, but known-good public TSAs always stay in the list
+// so a stale TSA_URL/TSA_URLS value cannot silently disable failover
 function endpoints() {
+  const list = [];
+  const push = function (u) {
+    const v = String(u || '').trim();
+    if (v && list.indexOf(v) < 0) list.push(v);
+  };
   const multi = process.env.TSA_URLS;
   if (multi && String(multi).trim()) {
-    return String(multi).split(',').map(function (s) { return s.trim(); }).filter(Boolean);
+    String(multi).split(',').forEach(push);
+  } else {
+    push(process.env.TSA_URL);
   }
-  const one = process.env.TSA_URL;
-  if (one && String(one).trim()) return [String(one).trim()];
-  return DEFAULT_ENDPOINTS.slice();
+  DEFAULT_ENDPOINTS.forEach(push);
+  return list;
 }
 
 function derLength(n) {
