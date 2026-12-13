@@ -14,6 +14,7 @@ const PDFDocument = require('pdfkit');
 const QRCode = require('qrcode');
 
 const { stampHash } = require('zeitstempel');
+const tsaLib = require('./lib/tsa');
 const CORS = {
   'Access-Control-Allow-Origin': '*',
   'Access-Control-Allow-Headers': 'Content-Type, X-Admin-Token',
@@ -24,7 +25,7 @@ const JSON_CT = { 'Content-Type': 'application/json' };
 const RFC3161_ENABLED = process.env.RFC3161_ENABLED !== 'false';
 const ANCHOR_ENABLED = process.env.ANCHOR_ENABLED === 'true';
 const VT_ENABLED = process.env.VT_ENABLED === 'true';
-const TSA_URL = process.env.TSA_URL || 'https://timestamp.sectigo.com';
+// TSA endpoints, failover and reply validation live in ./lib/tsa (TSA_URLS / TSA_URL env).
 const RESEND_FROM = process.env.RESEND_FROM || 'info@imarch.ltd';
 
 let s3 = null;
@@ -239,7 +240,7 @@ function makePassportPDF(data) {
       y += 24;
 
       if (data.tsa_status === 'ok') {
-        row('RFC 3161 TSA', 'DigiCert - status ' + data.tsa_status_code);
+        row('RFC 3161 TSA', (data.tsa_host || 'TSA') + ' - PKIStatus ' + data.tsa_status_code);
         doc.fillColor(MUTED).font('Helvetica').fontSize(8).text('TSA token (base64, truncated)', KX, y);
         y += 12;
         const tsaStr = String(data.tsa_token_b64).slice(0, 400);
@@ -375,27 +376,41 @@ try {
     const vtStatus = VT_ENABLED ? 'pending' : 'skipped';
     trace.push('vt_' + vtStatus);
 
-    // RFC3161
-    let tsa = { status: 'skipped', token: null, raw: null, statusCode: null };
-    if (RFC3161_ENABLED) {
-      try {
-        const t = await requestTimestamp(shaActual);
-        tsa = { status: 'ok', token: t.token, raw: t.raw, statusCode: t.status };
-        const b64 = t.raw.toString('base64');
-        const tsrKey = 'certs/' + orderId + '/timestamp.tsr';
-        await getS3().send(new PutObjectCommand({
-          Bucket: process.env.R2_BUCKET, Key: tsrKey, Body: t.raw, ContentType: 'application/timestamp-reply',
-        }));
-        await sbPatchOrder(orderId, { tsa_token: b64, tsa_status: 'ok' });
-        trace.push('tsa_ok size=' + t.raw.length);
-      } catch (e) {
-        console.error('[TSA FAIL] url=' + TSA_URL + ' msg=' + String(e && e.message || e) + ' stack=' + (e && e.stack ? e.stack.slice(0, 500) : ''));
-        tsa = { status: 'error', token: null, raw: null, statusCode: null, error: String(e && e.message || e) };
-        await sbPatchOrder(orderId, { tsa_status: 'error' });
-        trace.push('tsa_error ' + (e && e.message));
-      }
-    } else {
-      await sbPatchOrder(orderId, { tsa_status: 'skipped' });
+    // RFC3161: failover across TSA endpoints, hard stop when none returns a valid token.
+    let tsa = { status: 'error', token: null, raw: null, statusCode: null, endpoint: null };
+    if (!RFC3161_ENABLED) {
+      trace.push('tsa_disabled');
+      console.error('[TSA BLOCKED] RFC3161_ENABLED=false: refusing to issue an unstapled passport');
+      try { await sbPatchOrder(orderId, { status: 'payment_pending', tsa_status: 'disabled' }); } catch (_) {}
+      return reply(503, { ok: false, error: 'tsa_disabled', detail: 'RFC3161 must stay enabled: a passport without a timestamp is not issued', trace: trace });
+    }
+    let tsaResult;
+    try {
+      tsaResult = await tsaLib.obtain(shaActual);
+    } catch (e) {
+      const details = (e && e.details) || [];
+      console.error('[TSA FAIL] ' + String(e && e.message || e) + ' details=' + JSON.stringify(details));
+      trace.push('tsa_error ' + (e && e.message));
+      try { await sbPatchOrder(orderId, { status: 'payment_pending', tsa_status: 'error' }); } catch (_) {}
+      return reply(502, { ok: false, error: 'tsa_unavailable', detail: String(e && e.message || e), attempts: details, trace: trace });
+    }
+    tsa = { status: 'ok', token: tsaResult.token, raw: tsaResult.raw, statusCode: tsaResult.statusCode, endpoint: tsaResult.endpoint };
+    trace.push('tsa_ok endpoint=' + tsaResult.endpoint + ' pki=' + tsaResult.pkiStatus + ' size=' + tsaResult.raw.length);
+
+    // Persist the .tsr. Storage failure must not be reported as a TSA failure.
+    try {
+      const b64 = tsaResult.raw.toString('base64');
+      const tsrKey = 'certs/' + orderId + '/timestamp.tsr';
+      await getS3().send(new PutObjectCommand({
+        Bucket: process.env.R2_BUCKET, Key: tsrKey, Body: tsaResult.raw, ContentType: 'application/timestamp-reply',
+      }));
+      await sbPatchOrder(orderId, { tsa_token: b64, tsa_status: 'ok' });
+      trace.push('tsr_stored size=' + tsaResult.raw.length);
+    } catch (e) {
+      console.error('[TSR STORE FAIL]', e);
+      trace.push('tsr_store_error ' + (e && e.message));
+      try { await sbPatchOrder(orderId, { status: 'payment_pending', tsa_status: 'error' }); } catch (_) {}
+      return reply(502, { ok: false, error: 'tsr_storage_failed', detail: String(e && e.message || e), trace: trace });
     }
 
     // ---- OpenTimestamps anchor ----
@@ -433,6 +448,7 @@ try {
       sha256: shaActual,
       tsa_status: tsa.status,
       tsa_status_code: tsa.statusCode,
+      tsa_host: tsa.endpoint ? String(tsa.endpoint).replace('https://', '').replace('http://', '') : null,
       tsa_token_b64: tsa.raw ? tsa.raw.toString('base64') : '',
       is_trial: order.is_trial === true,
       payment_method: order.payment_method || null,

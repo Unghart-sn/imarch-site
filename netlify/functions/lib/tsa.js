@@ -1,0 +1,137 @@
+'use strict';
+// RFC 3161 timestamp acquisition: multi-TSA failover + strict reply validation.
+// No external ASN.1 dependency: TimeStampReq has a fixed shape for SHA-256.
+
+const DEFAULT_ENDPOINTS = [
+  'https://timestamp.sectigo.com',
+  'http://timestamp.digicert.com',
+  'https://freetsa.org/tsr',
+];
+
+const USER_AGENT = process.env.TSA_USER_AGENT || 'IMARCH-Passport/1.0 (+https://imarch.ltd)';
+const TIMEOUT_MS = Number(process.env.TSA_TIMEOUT_MS || 15000);
+
+function endpoints() {
+  const multi = process.env.TSA_URLS;
+  if (multi && String(multi).trim()) {
+    return String(multi).split(',').map(function (s) { return s.trim(); }).filter(Boolean);
+  }
+  const one = process.env.TSA_URL;
+  if (one && String(one).trim()) return [String(one).trim()];
+  return DEFAULT_ENDPOINTS.slice();
+}
+
+function derLength(n) {
+  if (n < 0x80) return Buffer.from([n]);
+  const bytes = [];
+  let v = n;
+  while (v > 0) { bytes.unshift(v & 0xff); v = Math.floor(v / 256); }
+  return Buffer.from([0x80 | bytes.length].concat(bytes));
+}
+
+function tlv(tag, value) {
+  return Buffer.concat([Buffer.from([tag]), derLength(value.length), value]);
+}
+
+function seq(body) { return tlv(0x30, body); }
+
+// SHA-256 AlgorithmIdentifier: OID 2.16.840.1.101.3.4.2.1 with NULL params.
+const SHA256_ALG_ID = Buffer.from('300d06096086480165030402010500', 'hex');
+
+function buildRequest(sha256Hex) {
+  const hex = String(sha256Hex || '').trim();
+  if (!/^[0-9a-fA-F]{64}$/.test(hex)) throw new Error('tsa_bad_hash: expected 64 hex chars');
+  const hash = Buffer.from(hex, 'hex');
+  const messageImprint = seq(Buffer.concat([SHA256_ALG_ID, tlv(0x04, hash)]));
+  const version = tlv(0x02, Buffer.from([0x01]));
+  const reqPolicy = Buffer.from([0x01, 0x01, 0xff]);
+  return seq(Buffer.concat([version, messageImprint, reqPolicy]));
+}
+
+function readTlv(buf, off) {
+  if (off >= buf.length) throw new Error('tsr_truncated');
+  const tag = buf[off];
+  let p = off + 1;
+  let len = buf[p++];
+  if (len === 0x80) throw new Error('tsr_indefinite_length');
+  if (len > 0x80) {
+    const n = len & 0x7f;
+    len = 0;
+    for (let i = 0; i < n; i++) len = len * 256 + buf[p++];
+  }
+  if (p + len > buf.length) throw new Error('tsr_truncated');
+  return { tag: tag, length: len, contentStart: p, contentEnd: p + len };
+}
+
+// PKIStatus: 0 granted, 1 grantedWithMods. Anything else is a rejection.
+function parseResponse(buf) {
+  if (!Buffer.isBuffer(buf) || buf.length < 16) throw new Error('tsr_empty');
+  const resp = readTlv(buf, 0);
+  if (resp.tag !== 0x30) throw new Error('tsr_bad_toplevel');
+  const info = readTlv(buf, resp.contentStart);
+  if (info.tag !== 0x30) throw new Error('tsr_bad_status_info');
+  const statusInt = readTlv(buf, info.contentStart);
+  if (statusInt.tag !== 0x02) throw new Error('tsr_bad_pki_status');
+  if (statusInt.length > 4) throw new Error('tsr_pki_status_too_long');
+  const pkiStatus = buf.readUIntBE(statusInt.contentStart, statusInt.length);
+  const token = buf.slice(info.contentEnd, resp.contentEnd);
+  if (pkiStatus !== 0 && pkiStatus !== 1) {
+    throw new Error('tsr_rejected_pki_status_' + pkiStatus);
+  }
+  if (token.length < 32) throw new Error('tsr_no_token');
+  if (token[0] !== 0x30) throw new Error('tsr_bad_token');
+  return { pkiStatus: pkiStatus, token: token, raw: buf };
+}
+
+async function postOne(endpoint, body) {
+  const started = Date.now();
+  let res;
+  try {
+    res = await fetch(endpoint, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/timestamp-query',
+        'Accept': 'application/timestamp-reply',
+        'User-Agent': USER_AGENT,
+      },
+      body: body,
+      signal: AbortSignal.timeout(TIMEOUT_MS),
+    });
+  } catch (e) {
+    const code = (e && (e.code || (e.cause && e.cause.code))) || 'unknown';
+    return { ok: false, endpoint: endpoint, reason: 'network_' + code + ': ' + String(e && e.message || e), ms: Date.now() - started };
+  }
+
+  const ab = await res.arrayBuffer();
+  const raw = Buffer.from(ab);
+  const ms = Date.now() - started;
+  if (!res.ok) {
+    const preview = raw.toString('utf8').replace(/\s+/g, ' ').slice(0, 160);
+    return { ok: false, endpoint: endpoint, status: res.status, reason: 'http_' + res.status + ': ' + preview, ms: ms };
+  }
+  try {
+    const parsed = parseResponse(raw);
+    return { ok: true, endpoint: endpoint, status: res.status, pkiStatus: parsed.pkiStatus, token: parsed.token, raw: parsed.raw, ms: ms };
+  } catch (e) {
+    return { ok: false, endpoint: endpoint, status: res.status, reason: String(e && e.message || e), contentType: res.headers.get('content-type') || null, bytes: raw.length, ms: ms };
+  }
+}
+
+async function obtain(sha256Hex) {
+  const body = buildRequest(sha256Hex);
+  const list = endpoints();
+  if (!list.length) throw new Error('tsa_no_endpoints_configured');
+  const attempts = [];
+  for (const endpoint of list) {
+    const attempt = await postOne(endpoint, body);
+    attempts.push(attempt);
+    if (attempt.ok) {
+      return { raw: attempt.raw, token: attempt.token, pkiStatus: attempt.pkiStatus, statusCode: attempt.pkiStatus, endpoint: attempt.endpoint, attempts: attempts };
+    }
+  }
+  const err = new Error('tsa_all_failed: ' + attempts.map(function (a) { return a.endpoint + ' -> ' + a.reason; }).join(' | '));
+  err.details = attempts;
+  throw err;
+}
+
+module.exports = { obtain: obtain, buildRequest: buildRequest, parseResponse: parseResponse, endpoints: endpoints };
