@@ -14,10 +14,10 @@ const PDFDocument = require('pdfkit');
 const QRCode = require('qrcode');
 
 const { stampHash } = require('zeitstempel');
-// --- inline RFC 3161 client (no cross-file require: Netlify does not bundle ./lib) ---
+// --- inline RFC 3161 client (Netlify does not bundle cross-file requires) ---
 const tsaLib = (function () {
 // RFC 3161 timestamp acquisition: multi-TSA failover + strict reply validation.
-// No external ASN.1 dependency: TimeStampReq has a fixed shape for SHA-256.
+// Hard time budget: Netlify kills a function at ~10s, so total work must stay under it.
 
 const DEFAULT_ENDPOINTS = [
   'https://timestamp.sectigo.com',
@@ -26,7 +26,8 @@ const DEFAULT_ENDPOINTS = [
 ];
 
 const USER_AGENT = process.env.TSA_USER_AGENT || 'IMARCH-Passport/1.0 (+https://imarch.ltd)';
-const TIMEOUT_MS = Number(process.env.TSA_TIMEOUT_MS || 15000);
+const PER_TRY_MS = Number(process.env.TSA_TIMEOUT_MS || 4000);
+const TOTAL_BUDGET_MS = Number(process.env.TSA_BUDGET_MS || 8000);
 
 function endpoints() {
   const multi = process.env.TSA_URLS;
@@ -52,7 +53,6 @@ function tlv(tag, value) {
 
 function seq(body) { return tlv(0x30, body); }
 
-// SHA-256 AlgorithmIdentifier: OID 2.16.840.1.101.3.4.2.1 with NULL params.
 const SHA256_ALG_ID = Buffer.from('300d06096086480165030402010500', 'hex');
 
 function buildRequest(sha256Hex) {
@@ -80,7 +80,6 @@ function readTlv(buf, off) {
   return { tag: tag, length: len, contentStart: p, contentEnd: p + len };
 }
 
-// PKIStatus: 0 granted, 1 grantedWithMods. Anything else is a rejection.
 function parseResponse(buf) {
   if (!Buffer.isBuffer(buf) || buf.length < 16) throw new Error('tsr_empty');
   const resp = readTlv(buf, 0);
@@ -92,16 +91,15 @@ function parseResponse(buf) {
   if (statusInt.length > 4) throw new Error('tsr_pki_status_too_long');
   const pkiStatus = buf.readUIntBE(statusInt.contentStart, statusInt.length);
   const token = buf.slice(info.contentEnd, resp.contentEnd);
-  if (pkiStatus !== 0 && pkiStatus !== 1) {
-    throw new Error('tsr_rejected_pki_status_' + pkiStatus);
-  }
+  if (pkiStatus !== 0 && pkiStatus !== 1) throw new Error('tsr_rejected_pki_status_' + pkiStatus);
   if (token.length < 32) throw new Error('tsr_no_token');
   if (token[0] !== 0x30) throw new Error('tsr_bad_token');
   return { pkiStatus: pkiStatus, token: token, raw: buf };
 }
 
-async function postOne(endpoint, body) {
+async function postOne(endpoint, body, budgetMs) {
   const started = Date.now();
+  const wait = Math.max(800, Math.min(PER_TRY_MS, budgetMs));
   let res;
   try {
     res = await fetch(endpoint, {
@@ -112,15 +110,14 @@ async function postOne(endpoint, body) {
         'User-Agent': USER_AGENT,
       },
       body: body,
-      signal: AbortSignal.timeout(TIMEOUT_MS),
+      signal: AbortSignal.timeout(wait),
     });
   } catch (e) {
     const code = (e && (e.code || (e.cause && e.cause.code))) || 'unknown';
     return { ok: false, endpoint: endpoint, reason: 'network_' + code + ': ' + String(e && e.message || e), ms: Date.now() - started };
   }
 
-  const ab = await res.arrayBuffer();
-  const raw = Buffer.from(ab);
+  const raw = Buffer.from(await res.arrayBuffer());
   const ms = Date.now() - started;
   if (!res.ok) {
     const preview = raw.toString('utf8').replace(/\s+/g, ' ').slice(0, 160);
@@ -138,9 +135,15 @@ async function obtain(sha256Hex) {
   const body = buildRequest(sha256Hex);
   const list = endpoints();
   if (!list.length) throw new Error('tsa_no_endpoints_configured');
+  const deadline = Date.now() + TOTAL_BUDGET_MS;
   const attempts = [];
   for (const endpoint of list) {
-    const attempt = await postOne(endpoint, body);
+    const left = deadline - Date.now();
+    if (left < 800) {
+      attempts.push({ ok: false, endpoint: endpoint, reason: 'skipped_time_budget_exhausted', ms: 0 });
+      continue;
+    }
+    const attempt = await postOne(endpoint, body, left - 300);
     attempts.push(attempt);
     if (attempt.ok) {
       return { raw: attempt.raw, token: attempt.token, pkiStatus: attempt.pkiStatus, statusCode: attempt.pkiStatus, endpoint: attempt.endpoint, attempts: attempts };
@@ -150,7 +153,6 @@ async function obtain(sha256Hex) {
   err.details = attempts;
   throw err;
 }
-
 
   return { obtain: obtain, buildRequest: buildRequest, parseResponse: parseResponse, endpoints: endpoints };
 })();
