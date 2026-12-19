@@ -14,7 +14,7 @@
       title: 'Chronicle Capital',
       subtitle: 'Architecture of sovereign value',
       image: '/images/butick/0001-1-1.webp',
-      url: '/ru/docs/consilium/rn-8888-2026-12-04-22-46-cbb-card/',
+      url: '/en/docs/consilium/rn-8888-2026-12-04-22-46-cbb-card/',
       price: 'Individual terms',
       priceNote: 'Institutional memorandum, terms fixed per participation contour',
       teaser: 'Corporate memorandum of IMARCH LTD: ten contours of value generation, contribution accounting via Participation Units and a scenario valuation of the ecosystem.',
