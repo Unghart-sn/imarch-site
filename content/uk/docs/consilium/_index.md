@@ -43,13 +43,13 @@ class="fade-in-up" >}}
 <div id="presentation"></div>
 
 {{< r2video
-  src="https://pub-8199817aef874bd5bbc783fefd2f38c7.r2.dev/present-1.webm"
+  src="https://pub-8199817aef874bd5bbc783fefd2f38c7.r2.dev/present_0001-uk.webm"
   poster="/images/26-08-31-umss-pres-10.jpg"
 >}}
 
 {{< navigator-widget
   api_url="https://imarch-navigator.chronosolexandr.workers.dev"
-  exp_url="/uk/verdictum/vr-0028/"
+  exp_url="/uk/verdictum/vr-0028---/"
 >}}
 
 ---
@@ -123,11 +123,11 @@ Hic stilus est standardum visualis sui iuris IMARCH LTD UK.</div>
 <div class="imarch-grid imarch-grid--cols-2">
 
   <div class="imarch-card">
-    <div class="imarch-card-num">01</div>
+    <div class="imarch-card-num">RN-8888-2026-12-04-22-46-CBB</div>
     <div class="imarch-card-title">Токени та інвестиційний контур</div>
     <div class="imarch-card-text">Інвестиційний меморандум IMARCH LTD, структура участі та умови придбання токенів екосистеми.</div>
-    <a class="imarch-card-link" href="/uk/docs/collegium/investment-memorandum/">Відкрити меморандум →</a>
-  </div>
+    <a class="imarch-card-link" href="/uk/docs/consilium/RN-8888-2026-12-04-22-46-CBB-CARD/">Відкрити меморандум →</a>
+  </div> 
 
   <div class="imarch-card">
     <div class="imarch-card-num">02</div>
@@ -257,6 +257,15 @@ function smartToggle(container) {
 {{< steel_button link="/uk/profile/vis-realitatis/donor/" text="СТАТИ СПІВЗАСНОВНИКОМ" >}}
 
 </details>
+
+{{< square-image 
+     src="/images/banners/0040.png" 
+     alt="Chronicle Capital — Инвестиционный меморандум IMARCH LTD"
+     class="fade-in-up" >}}
+
+#### Ваша участь у проєкті
+
+Зареєструйте персональний акаунт, щоб отримати доступ до робочого контуру, ознайомитися з розділом **Top App** та увійти в архітектуру участі **IMARCH LTD** за прозорими правилами.
 
 {{< account-gate >}}
 

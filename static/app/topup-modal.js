@@ -89,7 +89,11 @@
   /* ---------------- modal injection ---------------- */
 
   function injectTopupSafeModal() {
-    if (document.getElementById('topupSafeModal')) return;
+    if (document.getElementById('topupSafeModal')) return true;
+    /* Guard: this module is loaded synchronously from <head>, so document.body
+       can still be null while the head is parsed. Never throw here - a throw
+       would abort the rest of the cabinet bootstrap. */
+    if (!document.body) return false;
 
     var style = document.createElement('style');
     style.textContent = [
@@ -179,8 +183,14 @@
       '</div>'
     ].join('\n');
 
-    document.body.appendChild(modal);
-    bindModal();
+    try {
+      document.body.appendChild(modal);
+      bindModal();
+    } catch (e) {
+      if (window.console && console.warn) console.warn('[topup-modal] inject skipped:', e && e.message);
+      return false;
+    }
+    return true;
   }
 
   /* ---------------- modal behaviour ---------------- */
@@ -240,8 +250,15 @@
   }
 
   async function openTopupSafeModal(defaultTab) {
-    injectTopupSafeModal();
-    document.getElementById('topupSafeModal').style.display = 'flex';
+    if (!injectTopupSafeModal()) {
+      document.addEventListener('DOMContentLoaded', function () {
+        openTopupSafeModal(defaultTab);
+      }, { once: true });
+      return;
+    }
+    var modalEl = document.getElementById('topupSafeModal');
+    if (!modalEl) return;
+    modalEl.style.display = 'flex';
     switchTsTab(defaultTab || 'topup');
     await refreshSafeTabState();
   }
@@ -434,5 +451,18 @@
     if (e.key === 'Escape') hideModal();
   });
 
-  injectTopupSafeModal();
+  function safeInitTopupModal() {
+    try {
+      if (injectTopupSafeModal()) return;
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', safeInitTopupModal, { once: true });
+      } else {
+        setTimeout(safeInitTopupModal, 150);
+      }
+    } catch (e) {
+      if (window.console && console.warn) console.warn('[topup-modal] init skipped:', e && e.message);
+    }
+  }
+
+  safeInitTopupModal();
 })();

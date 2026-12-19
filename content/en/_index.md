@@ -264,8 +264,6 @@ Documents, presentations, publications and registers that form the evidence base
 
 </div>
 
-{{< vis-concept-paper-link >}}
-
 <div id="contacts"></div>
 
 <div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up">
@@ -369,11 +367,46 @@ For matters of connecting to the Chronicle OS infrastructure, publication, parti
 
 {{% /details %}}
 
+<div style="background: linear-gradient(145deg, #f8f3ec, #eee8df); border: 1.5px solid #c0b09a; border-radius: 20px; padding: clamp(1rem, 4vw, 2rem); margin: 2rem auto; text-align: center; box-shadow: 0 4px 15px rgba(0,0,0,0.04); max-width: 100%; box-sizing: border-box;">
+
+{{< square-image 
+     src="/images/banners/0040.png" 
+     alt="Chronicle Capital — Инвестиционный меморандум IMARCH LTD"
+     class="fade-in-up" >}}
+
+#### Your Participation in the Project
+
+Register a personal account to access the working perimeter, explore the **Top App** section, and enter the **IMARCH LTD** participation architecture under transparent rules.
+
 {{< account-gate >}}
 
-&nbsp; 
+<div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up">
+  <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #4b2e2e, transparent);" />
+</div>
+
+<div class="pitchdeck-section" style="background: #fdfaf5; border-radius: 20px; padding: 2rem; text-align: center; border: 1px solid #e0d6c8;">
+
+  <h3 class="pitchdeck-section-title" style="border-left: none; text-align: center;">True Value Is Created Through Construction</h3>
+  <p style="font-size: 1.1rem; color: #4a3a2a; max-width: 700px; margin: 0 auto 1.5rem;">
+    This presentation memorandum lays out how the system works without speculative hype or "magic buttons"—how verifiable contribution is tracked, how contours connect, and what participation realistically requires under clear rules.
+  </p>
+  <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+    {{< steel_button link="https://github.com/Imperium-Silentii/imarch-registry/blob/main/RN-8888-2026-12-15-20-20/RN-8888-2026-12-15-20-20-DOC-PDF.pdf" text="Read Memorandum" margin="0.5rem" >}}
+  </div>
+</div>
+
+</div> 
 
 {{< persona-socials >}}
+
+
+<p style="text-align: center;">Post</p>
+
+<div align="center"> <a href="mailto:info@imarch.ltd"> <img class="imarch-icon" src="/images/ikons/silver/email.png" alt="Email"> </a> </div>
+
+&nbsp;
+
+<p style="text-align: center; margin-top: 2rem;"><a href="#top">⬆ Top</a></p>
 
 <script>
 (function () {

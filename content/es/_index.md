@@ -264,8 +264,6 @@ Documentos, presentaciones, publicaciones y registros que conforman la base prob
 
 </div>
 
-{{< vis-concept-paper-link >}}
-
 <div id="contacts"></div>
 
 <div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up">

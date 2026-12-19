@@ -1,0 +1,22 @@
+{
+  "version": "1.0.0",
+  "port": 8889,
+  "origins": [
+    "https://imarch.ltd",
+    "http://localhost:1313",
+    "http://127.0.0.1:1313"
+  ],
+  "allowNoOrigin": true,
+  "logLevel": "info",
+  "vaultDir": "C:\\Users\\user\\vis-realitis\\imarch-p2p-bridge\\vault",
+  "rooms": [
+    {
+      "roomKey": "e8de533eeab285a4d27c29a8c04aef192328e51ae347ffb520e79bae5c79ac0b",
+      "topicSeed": "imarch:collegium:lobby:v1",
+      "title": "",
+      "baseKey": "069f2fc6bcf797e38a46ae1d190e0a0493b77d80eec08e7508e8486dcfaaaa4a",
+      "joined": true,
+      "createdAt": "2026-12-18T15:26:33.772Z"
+    }
+  ]
+}

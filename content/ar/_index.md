@@ -264,8 +264,6 @@ CCS هي بيئة تشغيلية لتنفيذ المشاريع، تجمع بين
 
 </div>
 
-{{< vis-concept-paper-link >}}
-
 <div id="contacts"></div>
 
 <div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up">

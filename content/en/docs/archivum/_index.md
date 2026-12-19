@@ -868,6 +868,15 @@ function smartToggle(container) {
 
 &nbsp;
 
+{{< square-image 
+     src="/images/banners/0040.png" 
+     alt="Chronicle Capital — Инвестиционный меморандум IMARCH LTD"
+     class="fade-in-up" >}}
+
+#### Your Participation in the Project
+
+Register a personal account to access the working perimeter, explore the **Top App** section, and enter the **IMARCH LTD** participation architecture under transparent rules.
+
 {{< account-gate >}}
 
 &nbsp;

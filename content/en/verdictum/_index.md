@@ -59,7 +59,7 @@ Motto: “From publication to verification: An Idea builds Capital.”
 
 {{< navigator-widget
   api_url="https://imarch-navigator.chronosolexandr.workers.dev"
-  exp_url="/en/verdictum/vr-0028/"
+  exp_url="/en/verdictum/vr-0028---/"
   sci_url="/en/profile/chronicle-os-journal/cos-0003-dsa-zerotrast-chronical-os-2026/"
 >}}
 
@@ -546,6 +546,15 @@ Project status: formation of the base core and the register of participants
 {{< steel_button link="/en/profile/vis-realitatis/donor/" text="BECOME A CO-FOUNDER" >}}
 
 </details>
+
+{{< square-image 
+     src="/images/banners/0040.png" 
+     alt="Chronicle Capital — Инвестиционный меморандум IMARCH LTD"
+     class="fade-in-up" >}}
+
+#### Your Participation in the Project
+
+Register a personal account to access the working perimeter, explore the **Top App** section, and enter the **IMARCH LTD** participation architecture under transparent rules.
 
 {{< account-gate >}}
 

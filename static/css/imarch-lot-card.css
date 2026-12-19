@@ -1,0 +1,255 @@
+/* ==========================================================================
+   IMARCH — lot card styles (palette: #f8f3ec / #fdfaf5 / #2c2416 / #4a3a2a /
+   #b18b56 / #8b7355, radii 16-20px)
+   Scoped under .imarch-lot* so it never leaks into the rest of the site.
+   ========================================================================== */
+
+.imarch-lots {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 1.5rem;
+  margin: 2rem 0;
+}
+
+.imarch-lot {
+  background: #fdfaf5;
+  border: 1px solid #e0d6c8;
+  border-radius: 20px;
+  padding: 1.5rem;
+  color: #2c2416;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.imarch-lot:hover {
+  transform: translateY(-3px);
+  border-color: #c0a070;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+}
+
+.imarch-lot--empty {
+  text-align: center;
+}
+
+.imarch-lot__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.imarch-lot__kind {
+  font-size: 0.65rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #8b7355;
+  background: rgba(139, 115, 85, 0.1);
+  padding: 0.25rem 0.75rem;
+  border-radius: 30px;
+}
+
+.imarch-lot__status {
+  font-size: 0.65rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 0.25rem 0.75rem;
+  border-radius: 30px;
+  border: 1px solid #b18b56;
+  color: #8b7355;
+}
+
+.imarch-lot__status--published {
+  color: #1f6b3a;
+  border-color: #4f9a6a;
+  background: rgba(79, 154, 106, 0.12);
+}
+
+.imarch-lot__status--draft {
+  color: #8b7355;
+  border-color: #c0b09a;
+  background: rgba(192, 176, 154, 0.15);
+}
+
+.imarch-lot__title {
+  font-size: 1.1rem;
+  font-weight: 800;
+  line-height: 1.3;
+  color: #2c2416;
+  margin: 0 0 0.5rem 0;
+  border-left: 3px solid #8b7355;
+  padding-left: 0.75rem;
+}
+
+.imarch-lot__teaser {
+  font-size: 0.9rem;
+  line-height: 1.45;
+  color: #4a3a2a;
+  margin: 0 0 1rem 0;
+}
+
+.imarch-lot__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  margin: 0 0 1rem 0;
+  font-size: 0.75rem;
+}
+
+.imarch-lot__meta div {
+  display: flex;
+  gap: 0.4rem;
+  align-items: baseline;
+}
+
+.imarch-lot__meta dt {
+  color: #8b7355;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-weight: 600;
+}
+
+.imarch-lot__meta dd {
+  margin: 0;
+  color: #2c2416;
+}
+
+.imarch-lot__meta code,
+.imarch-lot__artifact code,
+.imarch-lot__note code {
+  font-size: 0.72rem;
+  background: rgba(177, 139, 86, 0.12);
+  border-radius: 6px;
+  padding: 0.1rem 0.35rem;
+  color: #4a3a2a;
+}
+
+.imarch-lot__artifacts {
+  list-style: none;
+  margin: 0 0 1rem 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.imarch-lot__artifact {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.75rem;
+  background: #f8f3ec;
+  border: 1px solid #e0d6c8;
+  border-radius: 16px;
+  padding: 0.6rem 0.85rem;
+}
+
+.imarch-lot__artifact-name {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #2c2416;
+  word-break: break-all;
+  flex: 1 1 100%;
+}
+
+.imarch-lot__artifact-meta {
+  font-size: 0.72rem;
+  color: #4a3a2a;
+  flex: 1 1 auto;
+}
+
+.imarch-lot__receipt {
+  color: #8b7355;
+  font-weight: 700;
+  text-decoration: underline dotted;
+  cursor: help;
+}
+
+.imarch-lot__basket {
+  font: inherit;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #fdfaf5;
+  background: #8b7355;
+  border: 1px solid #8b7355;
+  border-radius: 16px;
+  padding: 0.4rem 0.85rem;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.imarch-lot__basket:hover {
+  background: #b18b56;
+  border-color: #b18b56;
+}
+
+.imarch-lot__basket[data-in-basket="1"] {
+  background: #fdfaf5;
+  color: #8b7355;
+}
+
+.imarch-lot__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.imarch-lot__btn {
+  display: inline-block;
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-decoration: none;
+  color: #4a3a2a;
+  background: #f8f3ec;
+  border: 1px solid #c0b09a;
+  border-radius: 16px;
+  padding: 0.6rem 1.1rem;
+  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.imarch-lot__btn:hover {
+  background: #eee8df;
+  border-color: #b18b56;
+  color: #2c2416;
+}
+
+.imarch-lot__btn--primary {
+  color: #fdfaf5;
+  background: #b18b56;
+  border-color: #b18b56;
+}
+
+.imarch-lot__btn--primary:hover {
+  background: #8b7355;
+  border-color: #8b7355;
+  color: #fdfaf5;
+}
+
+.imarch-lot__note {
+  font-size: 0.7rem;
+  line-height: 1.45;
+  color: #8b7355;
+  margin: 0;
+}
+
+@media (max-width: 640px) {
+  .imarch-lots {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    margin: 1.5rem 0;
+  }
+
+  .imarch-lot {
+    padding: 1rem;
+    border-radius: 16px;
+  }
+
+  .imarch-lot__title {
+    font-size: 1rem;
+  }
+}

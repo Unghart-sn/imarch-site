@@ -264,8 +264,6 @@ Documents, présentations, publications et registres constituant la base probant
 
 </div>
 
-{{< vis-concept-paper-link >}}
-
 <div id="contacts"></div>
 
 <div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up">

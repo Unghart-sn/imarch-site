@@ -6,7 +6,8 @@
     dashboard: { title: 'My Certificates', fragment: '/fragments/dashboard.html' },
     safe:      { title: 'Digital Safe',    fragment: '/fragments/safe.html' },
       settings:  { title: 'Settings',       fragment: '/fragments/settings.html' },
-  assets:    { title: 'Asset Registry', fragment: '/fragments/assets.html' }
+  assets:    { title: 'Asset Registry', fragment: '/fragments/assets.html' },
+    boutique:  { title: 'Bonus Boutique',  fragment: '/fragments/boutique.html' }
   };
   var DEFAULT_ROUTE = 'dashboard';
 
@@ -16,6 +17,7 @@
 
   function getRoute() {
     var hash = (location.hash || '').replace(/^#\/?/, '');
+    if (hash === 'boutique' || hash.indexOf('boutique/') === 0) return 'boutique';
     return ROUTES[hash] ? hash : DEFAULT_ROUTE;
   }
 
@@ -52,6 +54,8 @@
           window.imarchSettings.init();
         } else if (route === 'assets' && window.imarchAssets) {
           window.imarchAssets.init();
+        } else if (route === 'boutique' && window.imarchBoutique) {
+          window.imarchBoutique.init();
         }
       })
       .catch(function (err) {

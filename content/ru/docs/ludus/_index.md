@@ -711,6 +711,15 @@ function smartToggle(container) {
 
 <div id="regystry"></div>
 
+{{< square-image 
+     src="/images/banners/0040.png" 
+     alt="Chronicle Capital — Инвестиционный меморандум IMARCH LTD"
+     class="fade-in-up" >}}
+
+#### Ваше участие в проекте
+
+Зарегистрируйте персональный аккаунт, чтобы получить доступ к рабочему контуру, ознакомиться с разделом **Top App** и войти в архитектуру участия **IMARCH LTD** по прозрачным правилам.
+
 {{< account-gate >}}
 
 &nbsp;

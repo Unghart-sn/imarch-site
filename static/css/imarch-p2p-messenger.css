@@ -1,0 +1,458 @@
+/* ==========================================================================
+   IMARCH — P2P messenger / work-passport UI
+   Palette: #f8f3ec / #fdfaf5, text #2c2416 / #4a3a2a,
+            accents #b18b56 / #8b7355, radii 16-20px.
+   Vanilla CSS only; scoped under .imarch-p2p*.
+   ========================================================================== */
+
+.imarch-p2p {
+  --p2p-bg: #f8f3ec;
+  --p2p-bg-card: #fdfaf5;
+  --p2p-ink: #2c2416;
+  --p2p-ink-soft: #4a3a2a;
+  --p2p-accent: #b18b56;
+  --p2p-accent-deep: #8b7355;
+  --p2p-border: #e0d6c8;
+  --p2p-border-strong: #c0b09a;
+  --p2p-radius: 20px;
+  --p2p-radius-sm: 16px;
+
+  margin: 2.5rem 0;
+  padding: clamp(1rem, 3vw, 2rem);
+  background: linear-gradient(145deg, #f8f3ec, #eee8df);
+  border: 1.5px solid var(--p2p-border-strong);
+  border-radius: var(--p2p-radius);
+  color: var(--p2p-ink);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+  box-sizing: border-box;
+}
+
+.imarch-p2p *,
+.imarch-p2p *::before,
+.imarch-p2p *::after { box-sizing: border-box; }
+
+.imarch-p2p__head {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.imarch-p2p__title {
+  font-size: clamp(1.15rem, 3vw, 1.5rem);
+  font-weight: 800;
+  color: var(--p2p-ink);
+  margin: 0 0 0.35rem 0;
+  border-left: 3px solid var(--p2p-accent-deep);
+  padding-left: 0.75rem;
+}
+
+.imarch-p2p__sub {
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: var(--p2p-ink-soft);
+  margin: 0 0 0.75rem 0;
+  max-width: 62ch;
+}
+
+.imarch-p2p__hint {
+  font-size: 0.82rem;
+  line-height: 1.5;
+  color: var(--p2p-ink-soft);
+  background: #fdfaf5;
+  border: 1px dashed var(--p2p-accent);
+  border-radius: var(--p2p-radius-sm);
+  padding: 0.75rem 1rem;
+  margin: 0 0 1rem 0;
+}
+
+.imarch-p2p code {
+  font-size: 0.78rem;
+  background: rgba(177, 139, 86, 0.14);
+  border-radius: 6px;
+  padding: 0.1rem 0.35rem;
+  color: var(--p2p-ink-soft);
+  word-break: break-all;
+}
+
+.imarch-p2p__status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--p2p-accent-deep);
+  background: #fdfaf5;
+  border: 1px solid var(--p2p-border-strong);
+  border-radius: 30px;
+  padding: 0.4rem 0.9rem;
+  white-space: nowrap;
+}
+
+.imarch-p2p__dot {
+  width: 0.6rem;
+  height: 0.6rem;
+  border-radius: 50%;
+  background: var(--p2p-border-strong);
+  display: inline-block;
+}
+
+.imarch-p2p__dot[data-state="online"] { background: #4f9a6a; }
+.imarch-p2p__dot[data-state="connecting"] { background: var(--p2p-accent); }
+.imarch-p2p__dot[data-state="offline"] { background: #b4553f; }
+
+.imarch-p2p__grid {
+  display: grid;
+  grid-template-columns: minmax(260px, 340px) minmax(0, 1fr);
+  gap: 1.25rem;
+  align-items: start;
+}
+
+.imarch-p2p__side,
+.imarch-p2p__main {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  min-width: 0;
+}
+
+.imarch-p2p__card {
+  background: var(--p2p-bg-card);
+  border: 1px solid var(--p2p-border);
+  border-radius: var(--p2p-radius);
+  padding: 1.1rem 1.25rem;
+  min-width: 0;
+}
+
+.imarch-p2p__card-head {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.imarch-p2p__card-title {
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--p2p-accent-deep);
+  margin: 0 0 0.75rem 0;
+}
+
+.imarch-p2p__card-head .imarch-p2p__card-title { margin-bottom: 0; }
+
+.imarch-p2p__kv {
+  display: grid;
+  gap: 0.4rem;
+  margin: 0;
+  font-size: 0.78rem;
+}
+
+.imarch-p2p__kv div {
+  display: flex;
+  gap: 0.5rem;
+  align-items: baseline;
+  justify-content: space-between;
+  min-width: 0;
+}
+
+.imarch-p2p__kv dt {
+  color: var(--p2p-accent-deep);
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  font-weight: 700;
+  font-size: 0.68rem;
+  flex: 0 0 auto;
+}
+
+.imarch-p2p__kv dd {
+  margin: 0;
+  color: var(--p2p-ink);
+  text-align: right;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.imarch-p2p__field {
+  display: block;
+  margin-bottom: 0.75rem;
+}
+
+.imarch-p2p__field > span {
+  display: block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: var(--p2p-accent-deep);
+  margin-bottom: 0.25rem;
+}
+
+.imarch-p2p__field input[type="text"],
+.imarch-p2p__field input[type="file"],
+.imarch-p2p__form textarea {
+  width: 100%;
+  font: inherit;
+  font-size: 0.85rem;
+  color: var(--p2p-ink);
+  background: #f8f3ec;
+  border: 1px solid var(--p2p-border-strong);
+  border-radius: var(--p2p-radius-sm);
+  padding: 0.6rem 0.85rem;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.imarch-p2p__field input:focus,
+.imarch-p2p__form textarea:focus {
+  border-color: var(--p2p-accent);
+  box-shadow: 0 0 0 3px rgba(177, 139, 86, 0.18);
+}
+
+.imarch-p2p__form textarea {
+  resize: vertical;
+  min-height: 3.2rem;
+}
+
+.imarch-p2p__form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 0 0.75rem;
+}
+
+.imarch-p2p__row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.imarch-p2p__row--tight { gap: 0.35rem; }
+
+.imarch-p2p__btn {
+  font: inherit;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--p2p-ink-soft);
+  background: #f8f3ec;
+  border: 1px solid var(--p2p-border-strong);
+  border-radius: var(--p2p-radius-sm);
+  padding: 0.55rem 1rem;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.imarch-p2p__btn:hover:not(:disabled) {
+  background: #eee8df;
+  border-color: var(--p2p-accent);
+  color: var(--p2p-ink);
+}
+
+.imarch-p2p__btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.imarch-p2p__btn--primary {
+  color: #fdfaf5;
+  background: var(--p2p-accent);
+  border-color: var(--p2p-accent);
+}
+
+.imarch-p2p__btn--primary:hover:not(:disabled) {
+  color: #fdfaf5;
+  background: var(--p2p-accent-deep);
+  border-color: var(--p2p-accent-deep);
+}
+
+.imarch-p2p__btn--small {
+  font-size: 0.7rem;
+  padding: 0.4rem 0.75rem;
+  border-radius: 12px;
+}
+
+.imarch-p2p__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  font-size: 0.78rem;
+}
+
+.imarch-p2p__empty {
+  color: var(--p2p-accent-deep);
+  font-style: italic;
+  font-size: 0.78rem;
+}
+
+.imarch-p2p__room-btn {
+  font: inherit;
+  font-size: 0.78rem;
+  width: 100%;
+  text-align: left;
+  color: var(--p2p-ink);
+  background: #f8f3ec;
+  border: 1px solid var(--p2p-border);
+  border-radius: var(--p2p-radius-sm);
+  padding: 0.55rem 0.75rem;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.imarch-p2p__room-btn:hover { border-color: var(--p2p-accent); background: #f2ebe1; }
+
+.imarch-p2p__room-btn[data-active="1"] {
+  border-color: var(--p2p-accent-deep);
+  box-shadow: inset 3px 0 0 var(--p2p-accent-deep);
+}
+
+.imarch-p2p__room-btn small {
+  display: block;
+  color: var(--p2p-accent-deep);
+  font-size: 0.68rem;
+  margin-top: 0.2rem;
+  overflow-wrap: anywhere;
+}
+
+.imarch-p2p__list--events { max-height: 11rem; overflow-y: auto; }
+
+.imarch-p2p__events-item {
+  color: var(--p2p-ink-soft);
+  border-left: 2px solid var(--p2p-border-strong);
+  padding-left: 0.5rem;
+  font-size: 0.72rem;
+  overflow-wrap: anywhere;
+}
+
+.imarch-p2p__feed {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  max-height: 26rem;
+  overflow-y: auto;
+}
+
+.imarch-p2p__entry {
+  background: #f8f3ec;
+  border: 1px solid var(--p2p-border);
+  border-radius: var(--p2p-radius-sm);
+  padding: 0.7rem 0.9rem;
+  font-size: 0.82rem;
+  color: var(--p2p-ink-soft);
+  overflow-wrap: anywhere;
+}
+
+.imarch-p2p__entry--own {
+  border-color: var(--p2p-accent);
+  background: #f5ecdd;
+}
+
+.imarch-p2p__entry--passport {
+  border-color: var(--p2p-accent-deep);
+  background: #fdfaf5;
+  box-shadow: inset 3px 0 0 var(--p2p-accent-deep);
+}
+
+.imarch-p2p__entry-head {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  justify-content: space-between;
+  font-size: 0.68rem;
+  color: var(--p2p-accent-deep);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-weight: 700;
+  margin-bottom: 0.35rem;
+}
+
+.imarch-p2p__entry-body { white-space: pre-wrap; }
+
+.imarch-p2p__entry-files {
+  list-style: none;
+  margin: 0.5rem 0 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-size: 0.74rem;
+}
+
+.imarch-p2p__badge {
+  display: inline-block;
+  font-size: 0.64rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  border-radius: 30px;
+  padding: 0.2rem 0.6rem;
+  border: 1px solid var(--p2p-accent);
+  color: var(--p2p-accent-deep);
+  background: rgba(177, 139, 86, 0.12);
+}
+
+.imarch-p2p__badge--ok {
+  border-color: #4f9a6a;
+  color: #1f6b3a;
+  background: rgba(79, 154, 106, 0.14);
+}
+
+.imarch-p2p__badge--bad {
+  border-color: #b4553f;
+  color: #8d3c2b;
+  background: rgba(180, 85, 63, 0.14);
+}
+
+.imarch-p2p__msg {
+  font-size: 0.76rem;
+  color: var(--p2p-accent-deep);
+  margin: 0.5rem 0 0 0;
+  min-height: 1rem;
+  overflow-wrap: anywhere;
+}
+
+.imarch-p2p__msg[data-kind="error"] { color: #8d3c2b; }
+.imarch-p2p__msg[data-kind="ok"] { color: #1f6b3a; }
+
+.imarch-p2p__export {
+  font-size: 0.74rem;
+  color: var(--p2p-ink-soft);
+  background: #f8f3ec;
+  border: 1px dashed var(--p2p-accent);
+  border-radius: var(--p2p-radius-sm);
+  padding: 0.55rem 0.8rem;
+  margin: 0.75rem 0 0 0;
+  overflow-wrap: anywhere;
+}
+
+.imarch-p2p__basket {
+  background: #f8f3ec;
+  border: 1px solid var(--p2p-border);
+  border-radius: var(--p2p-radius-sm);
+  padding: 0.75rem 0.9rem;
+  margin-bottom: 0.75rem;
+}
+
+.imarch-p2p__basket .imarch-p2p__card-title { margin-bottom: 0.5rem; }
+
+@media (max-width: 900px) {
+  .imarch-p2p__grid { grid-template-columns: 1fr; }
+  .imarch-p2p__feed { max-height: 22rem; }
+}
+
+@media (max-width: 560px) {
+  .imarch-p2p { padding: 1rem; border-radius: var(--p2p-radius-sm); }
+  .imarch-p2p__card { padding: 0.9rem; border-radius: var(--p2p-radius-sm); }
+  .imarch-p2p__title { font-size: 1.1rem; }
+}

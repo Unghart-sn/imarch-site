@@ -38,6 +38,8 @@ class="fade-in-up" >}}
 
 ---
 
+<div style="width: 100%; text-align: center; margin: 3rem 0;"> <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #4b2e2e, transparent);" /> </div>
+
 &nbsp;
 
 <div id="presentation"></div>
@@ -49,14 +51,14 @@ class="fade-in-up" >}}
 
 {{< navigator-widget
   api_url="https://imarch-navigator.chronosolexandr.workers.dev"
-  exp_url="/ru/verdictum/vr-0028/"
+  exp_url="/ru/verdictum/vr-0028---/"
 >}}
 
----
-
-<div id="deconstruktion"></div>
+<div style="width: 100%; text-align: center; margin: 3rem 0;"> <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #4b2e2e, transparent);" /> </div>
 
 &nbsp;
+
+<div id="deconstruktion"></div>
 
 {{< square-image
 src="/images/banners/Bonus-2.webp" 
@@ -106,7 +108,14 @@ class="fade-in-up" >}}
 
 <!-- ===== БАННЕРНАЯ КАРТОЧКА: BASE ISSUE VERDICTUM ===== -->
 <div class="custom-card-banner verdictum-banner">
-  <span class="banner-emoji">📚</span>
+
+{{< square-image 
+     src="/images/boutique/D-annex-2.4.webp" 
+     alt="Chronicle Capital — Инвестиционный меморандум IMARCH LTD"
+     class="fade-in-up" >}}
+
+&nbsp;
+
   <div class="banner-title">КОЛЛЕКЦИЯ ВИЗУАЛЬНЫХ СТАНДАРТОВ</div>
   <div class="banner-sub">Genesis Vault — суверенный архив визуального стандарта IMARCH.
 
@@ -120,48 +129,83 @@ Hic stilus est standardum visualis sui iuris IMARCH LTD UK.</div>
 
 <div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up"> <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #8b7355, transparent);" /> </div>
 
+{{< square-image 
+     src="/images/butick/0007.webp" 
+     alt="IMARCH LTD — Инвестиционный меморандум IMARCH LTD" 
+     class="fade-in-up" >}}
+
+#### Лоты бонус-артефактов для инвесторов и доноров проекта { .fade-in-up }
+
+Инвесторам и донорам проекта доступны бонусные лоты цифровых артефактов — от наших практических решений для бизнеса и повседневной жизни до произведений искусства, обучающих курсов, методических пособий и специальной литературы.
+
+<div style="background: linear-gradient(145deg, #f8f3ec, #eee8df); border: 1.5px solid #c0b09a; border-radius: 20px; padding: clamp(1rem, 4vw, 2rem); margin: 2rem auto; text-align: center; box-shadow: 0 4px 15px rgba(0,0,0,0.04); max-width: 100%; box-sizing: border-box;">
+
 <div class="imarch-grid imarch-grid--cols-2">
 
 <div class="imarch-card">
-    <div class="imarch-card-num">01</div>
+{{< square-image 
+     src="/images/butick/0001.webp" 
+     alt="IMARCH LTD — Инвестиционный меморандум IMARCH LTD" 
+     class="fade-in-up" >}}
+    <div class="imarch-card-num">RN-8888-2026-12-04-22-46-CBB</div>
     <div class="imarch-card-title">Токены и инвестиционный контур</div>
     <div class="imarch-card-text">Инвестиционный меморандум IMARCH LTD, структура участия и условия приобретения токенов экосистемы.</div>
-    <a class="imarch-card-link" href="/ru/docs/consilium/cbb-0005/">Открыть меморандум →</a>
+    <a class="imarch-card-link" href="/ru/docs/consilium/RN-8888-2026-12-04-22-46-CBB-CARD/">Открыть меморандум →</a>
   </div>
 
 <div class="imarch-card">
-    <div class="imarch-card-num">02</div>
+{{< square-image 
+     src="/images/butick/0002.webp" 
+     alt="IMARCH LTD — Сертификат отметки времени" 
+     class="fade-in-up" >}}
+    <div class="imarch-card-num">RN-8888-2026-12-18-43-26-CBB</div>
     <div class="imarch-card-title">Сертификат метки времени</div>
     <div class="imarch-card-text">Криптографическая фиксация авторского приоритета и провенанса документов по стандарту RFC 3161.</div>
-    <a class="imarch-card-link" href="/ru/docs/consilium/cbb-0002/">Оформить сертификат →</a>
+    <a class="imarch-card-link" href="/ru/docs/consilium/RN-8888-2026-12-18-43-26-CBB-CARD">Оформить сертификат →</a>
   </div>
 
 <div class="imarch-card">
+{{< square-image 
+     src="/images/butick/0003.webp" 
+     alt="IMARCH Bonus Boutique"
+     class="fade-in-up" >}}
     <div class="imarch-card-num">03</div>
     <div class="imarch-card-title">Цифровой сейф · Digital Vault</div>
     <div class="imarch-card-text">Защищённое облачное хранилище эталонных файлов с привязкой к реестру верификации (база 100 МБ + расширение).</div>
-    <a class="imarch-card-link" href="/ru/docs/consilium/cbb-0006/">Открыть сейф →</a>
+    <a class="imarch-card-link" href="/ru/docs/consilium/cbb-0003/">Открыть сейф →</a>
   </div>
 
 <div class="imarch-card">
+{{< square-image 
+     src="/images/butick/0004.webp" 
+     alt="IMARCH Bonus Boutique"
+     class="fade-in-up" >}}
     <div class="imarch-card-num">04</div>
     <div class="imarch-card-title">CHRONICLE OS NAVIGATOR™ · Инфраструктурный шлюз</div>
     <div class="imarch-card-text">Помогает быстро находить нужную информацию о товарах, услугах и разделах сайта, сокращая время поиска и снижая рутину при навигации по базе знаний.</div>
-    <a class="imarch-card-link" href="/ru/docs/consilium/cbb-0001/">Открыть лот →</a>
+    <a class="imarch-card-link" href="/ru/docs/consilium/cbb-0004/">Открыть лот →</a>
   </div>
 
  <div class="imarch-card">
+{{< square-image 
+     src="/images/butick/0005.webp" 
+     alt="IMARCH Bonus Boutique"
+     class="fade-in-up" >}}
     <div class="imarch-card-num">05</div>
     <div class="imarch-card-title">PASSPORT-PACK</div>
     <div class="imarch-card-text">Инженерно-институциональная сборка выступлений, грантовых питчей, video abstracts и B2B-презентаций</div>
-    <a class="imarch-card-link" href="/ru/docs/consilium/cbb-0003/">Оформить PASSPORT-PACK →</a>
+    <a class="imarch-card-link" href="/ru/docs/consilium/cbb-0005/">Оформить PASSPORT-PACK →</a>
   </div>
 
 <div class="imarch-card">
+{{< square-image 
+     src="/images/butick/0006.webp" 
+     alt="IMARCH Bonus Boutique"
+     class="fade-in-up" >}}
     <div class="imarch-card-num">06</div>
     <div class="imarch-card-title">ПРЕМИАЛЬНАЯ ВЁРСТКА ВАШЕЙ МОНОГРАФИИ</div>
     <div class="imarch-card-text">Профессиональная издательская сборка и типографская подготовка монографии в едином институциональном стандарте.</div>
-    <a class="imarch-card-link" href="/ru/docs/consilium/cbb-0004/">Подробнее о лоте →</a>
+    <a class="imarch-card-link" href="/ru/docs/consilium/cbb-0006/">Подробнее о лоте →</a>
   </div>
 
 </div> 
@@ -172,9 +216,10 @@ Hic stilus est standardum visualis sui iuris IMARCH LTD UK.</div>
 
 <div id="scenarii"></div>
 
-Для приобретения лицензий, токенов или бронирования туров перезагрузки, зарегистриуйте личный аккаунт, внутри которого вам открывается доступ к лотам бонус-бутика "Консилиум".
+<!-- ==================== ПЕРЕХОД В АККАУНТ ====================== -->
+<!-- ============================================================ -->
 
-<div align="center"> <a href="mailto:info@imarch.ltd"> <img class="imarch-icon" src="/images/ikons/silver/email.png" alt="Email"> </a> </div>
+<div class="pitchdeck-section" style="background: #fdfaf5; border-radius: 20px; padding: 2rem; border: 1px solid #e0d6c8; text-align: left;">
 
 <div class="pixel-perfect-square" onclick="smartToggle(this)" style="
     position: relative; 
@@ -240,6 +285,22 @@ function smartToggle(container) {
 }
 </script>
 
+  <h3 class="pitchdeck-section-title" style="text-align: left;">Участие через личный кабинет</h3>
+  <div class="pitch-summary" style="background: transparent; border: none; padding: 0; text-align: left;">
+    <p style="text-align: left;">Оформление участия и работа с контуром учётных единиц / токенов выполняются в соответствии с внутренними регламентами (включая Резолюцию <code>RN-0002</code>) внутри аккаунта IMARCH. Порядок действий единый:</p>
+    <ol style="margin: 0.75rem 0 1.25rem 0; padding-left: 1.4rem; line-height: 1.6; text-align: left; list-style-position: outside;">
+      <li style="text-align: left;">Войдите в свой аккаунт (или создайте учётную запись) через раздел входа.</li>
+      <li style="text-align: left;">В меню аккаунта откройте раздел <strong>Top App</strong>.</li>
+      <li style="text-align: left;">Ознакомьтесь с действующими правилами и следуйте инструкциям внутри раздела.</li>
+    </ol>
+    <p style="margin-bottom: 1.5rem; color: #4a3a2a; text-align: left;">Если вы ещё не вошли в систему, сначала откроется экран авторизации — после входа перейдите в <strong>Top App</strong> в меню аккаунта.</p>
+  </div>
+  <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+    {{< steel_button link="/app/" text="🔐 Войти в аккаунт" margin="0.5rem" >}}
+  </div>
+</div>
+
+
 #### Статус проекта VIS REALITATIS™ { .fade-in-up }
 
 Проект центра реновации и социальной адаптации ветеранов VIS REALITATIS™ является базовым производственным проектом IMARCH LTD (Великобритания), реализуемым в рамках широкой институциональной инфраструктуры Chronicle OS Documentation System.
@@ -258,7 +319,20 @@ function smartToggle(container) {
 
 </details>
 
+<div style="background: linear-gradient(145deg, #f8f3ec, #eee8df); border: 1.5px solid #c0b09a; border-radius: 20px; padding: clamp(1rem, 4vw, 2rem); margin: 2rem auto; text-align: center; box-shadow: 0 4px 15px rgba(0,0,0,0.04); max-width: 100%; box-sizing: border-box;">
+
+{{< square-image 
+     src="/images/banners/0040.png" 
+     alt="Chronicle Capital — Инвестиционный меморандум IMARCH LTD"
+     class="fade-in-up" >}}
+
+#### Ваше участие в проекте
+
+Зарегистрируйте персональный аккаунт, чтобы получить доступ к рабочему контуру, ознакомиться с разделом **Top App** и войти в архитектуру участия **IMARCH LTD** по прозрачным правилам.
+
 {{< account-gate >}}
+
+</div>
 
 <div style="width: 100%; text-align: center; margin: 3rem 0;"> <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #4b2e2e, transparent);" /> </div>
 

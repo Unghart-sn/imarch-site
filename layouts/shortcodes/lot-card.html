@@ -1,0 +1,84 @@
+{{- /*
+  IMARCH — lot card (data-driven from data/lots.yaml)
+  Usage:
+    {{< lot-card >}}                                    — every lot in the registry
+    {{< lot-card id="RN-8888-2026-12-04-22-46" >}}      — a single lot by lot_id
+  Lot fields: lot_id, title, kind, status, date, node_marker, teaser,
+              landing_url, tags, artifacts[name,type,role,size,sha256,path,receipt].
+  receipt (.tsr) — LOCAL NODE RECEIPT (Ed25519 signature + SHA-256 digest of the
+              artifact). It is NOT an RFC 3161 trusted timestamp and NOT OpenTimestamps.
+*/ -}}
+{{- $id := lower (string (.Get "id" | default "")) -}}
+{{- $all := .Site.Data.lots | default slice -}}
+{{- $lots := slice -}}
+{{- if $id -}}
+  {{- range $all -}}
+    {{- if eq (lower (string .lot_id)) $id -}}{{- $lots = $lots | append . -}}{{- end -}}
+  {{- end -}}
+{{- else -}}
+  {{- $lots = $all -}}
+{{- end -}}
+<link rel="stylesheet" href="{{ "css/imarch-lot-card.css" | relURL }}">
+<script src="{{ "js/imarch-vault-basket.js" | relURL }}" defer></script>
+{{- if eq (len $lots) 0 -}}
+<div class="imarch-lot imarch-lot--empty">
+  <p class="imarch-lot__teaser">Lot not found in the registry <code>data/lots.yaml</code>{{ with $id }}: <code>{{ . }}</code>{{ end }}.</p>
+</div>
+{{- else -}}
+<div class="imarch-lots">
+{{- range $lots -}}
+{{- $lot := . -}}
+  <article class="imarch-lot" data-lot-id="{{ $lot.lot_id }}">
+    <header class="imarch-lot__head">
+      <span class="imarch-lot__kind">{{ $lot.kind }}</span>
+      <span class="imarch-lot__status imarch-lot__status--{{ $lot.status | default "draft" }}">{{ $lot.status | default "draft" }}</span>
+    </header>
+
+    <h3 class="imarch-lot__title">{{ $lot.title }}</h3>
+    <p class="imarch-lot__teaser">{{ $lot.teaser }}</p>
+
+    <dl class="imarch-lot__meta">
+      <div><dt>lot_id</dt><dd><code>{{ $lot.lot_id }}</code></dd></div>
+      {{- with $lot.date }}<div><dt>date</dt><dd>{{ . }}</dd></div>{{ end -}}
+      {{- with $lot.node_marker }}<div><dt>node_marker</dt><dd><code>{{ . }}</code></dd></div>{{ end -}}
+    </dl>
+
+    {{- with $lot.artifacts }}
+    <ul class="imarch-lot__artifacts">
+      {{- range . }}
+      <li class="imarch-lot__artifact">
+        <span class="imarch-lot__artifact-name">{{ .name }}</span>
+        <span class="imarch-lot__artifact-meta">
+          {{ .type }} · {{ .size }} B · sha256
+          <code title="{{ .sha256 }}">{{ substr .sha256 0 12 }}…</code>
+          {{- if .receipt }} · <span class="imarch-lot__receipt" title="Local node receipt (.tsr): Ed25519 signature + SHA-256 digest. Not an RFC 3161 timestamp.">.tsr</span>{{ end -}}
+        </span>
+        <button type="button" class="imarch-lot__basket"
+                data-basket-add
+                data-lot-id="{{ $lot.lot_id }}"
+                data-artifact="{{ .name }}"
+                data-type="{{ .type }}"
+                data-size="{{ .size }}"
+                data-sha256="{{ .sha256 }}"
+                data-role="{{ .role }}"
+                data-landing="{{ $lot.landing_url }}">Add to basket</button>
+      </li>
+      {{- end }}
+    </ul>
+    {{- end }}
+
+    <footer class="imarch-lot__actions">
+      {{- with $lot.landing_url }}
+      <a class="imarch-lot__btn imarch-lot__btn--primary" href="{{ . }}" rel="noopener">Open lot landing →</a>
+      {{- end }}
+      <a class="imarch-lot__btn" href="#imarch-p2p-messenger">Send work-passport</a>
+    </footer>
+
+    <p class="imarch-lot__note">
+      <code>.tsr</code> is a local node receipt — Ed25519 signature of the sending node over the SHA-256 of the artifact.
+      It is not an RFC 3161 trusted timestamp and not an OpenTimestamps proof.
+    </p>
+  </article>
+{{- end -}}
+</div>
+{{- end -}}

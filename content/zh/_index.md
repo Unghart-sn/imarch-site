@@ -264,8 +264,6 @@ CCS 是项目实施的运营环境，将数字化工具、管理实践与决策�
 
 </div>
 
-{{< vis-concept-paper-link >}}
-
 <div id="contacts"></div>
 
 <div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up">

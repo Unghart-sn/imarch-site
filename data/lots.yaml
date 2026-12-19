@@ -1,0 +1,67 @@
+# ============================================================================
+# IMARCH — реестр лотов (data-driven, Hugo data/lots.yaml)
+# ----------------------------------------------------------------------------
+# Один элемент списка = один лот.
+# Поля:
+#   lot_id      — идентификатор лота (RN-YYYY-...), уникален
+#   title       — заголовок для карточки
+#   kind        — тип лота (investment-memorandum, ...)
+#   status      — published | draft
+#   date        — дата лота (YYYY-MM-DD)
+#   node_marker — маркер узла, отправившего work-passport (папка в vault)
+#   landing_url — постоянная ссылка на лендинг/страницу лота
+#   teaser      — короткий тизер для карточки
+#   artifacts   — список артефактов (name/size/sha256/path/receipt)
+#                 receipt — локальная УЗЛОВАЯ КВИТАНЦИЯ (.tsr): Ed25519 + SHA-256,
+#                 НЕ внешний штамп времени RFC 3161 (см. README моста)
+#
+# Лоты добавляются вручную или скриптом add-lot.ps1 (см. корень репозитория).
+# ============================================================================
+
+- lot_id: "RN-8888-2026-12-04-22-46"
+  slug: "rn-8888-2026-12-04-22-46"
+  title: "Chronicle Capital — Investment Memorandum"
+  kind: "investment-memorandum"
+  status: "published"
+  date: "2026-12-04"
+  issuer: "IMARCH LTD, Company No. 16791765 (England and Wales)"
+  node_marker: "chronicle-capital-01"
+  landing_url: "https://imarch.ltd/en/docs/archivum/rn-8888-2026-12-04-22-46-cbb-card/"
+  teaser: >-
+    Chronicle Capital — корпоративный меморандум IMARCH LTD для CEO,
+    институциональных партнёров и family offices: архитектура суверенной
+    стоимости, десять контуров генерации ценности, учёт вклада через
+    Participation Units и сценарная аналитическая оценка экосистемы.
+  tags:
+    - investment
+    - memorandum
+    - chronicle-capital
+  artifacts:
+    - name: "RN-8888-2026-12-04-22-46-COL-DOC-ST.md"
+      type: "md"
+      role: "collegium"
+      size: 61465
+      sha256: "057f33ac43057524f3f9fa8213d18f596595dc1447fd4bdb1cd17d92f347c98f"
+      path: "content/en/docs/collegium/RN-8888-2026-12-04-22-46-COL-DOC-ST.md"
+      receipt: ""
+    - name: "RN-8888-2026-12-04-22-46-LN.md"
+      type: "md"
+      role: "collegium-note"
+      size: 35471
+      sha256: "5fc9574d84601810e5ea2f12fcb3ca8d32a11bfed6caff527aaeb34a515a54a9"
+      path: "content/en/docs/collegium/RN-8888-2026-12-04-22-46-LN.md"
+      receipt: ""
+    - name: "RN-8888-2026-12-04-22-46-CBB-CARD.md"
+      type: "md"
+      role: "landing-card"
+      size: 9793
+      sha256: "ce1fc3bf8fb9c3b3bd53983aed2bbec2d5f2ce57d4fdc8932d0ef02864fe1fe2"
+      path: "content/en/docs/archivum/RN-8888-2026-12-04-22-46-CBB-CARD.md"
+      receipt: ""
+    - name: "RN-8888-2026-12-04-22-46-VD-ST.md"
+      type: "md"
+      role: "verdictum"
+      size: 10503
+      sha256: "5d0016404e40771468ef10e810eda6c46c153dcc62e4b3fdaf067854493de8a5"
+      path: "content/en/docs/archivum/RN-8888-2026-12-04-22-46-VD-ST.md"
+      receipt: ""

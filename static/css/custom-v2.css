@@ -4926,3 +4926,27 @@ footer {
     padding: 0.8rem 1.2rem !important;
   }
 }
+@media (max-width: 768px) {
+  body {
+    padding-top: 52px !important;
+  }
+
+  main,
+  .section-content {
+    padding: 0.25rem 6px 1.25rem 6px !important;
+    margin-top: 0 !important;
+  }
+
+  .section-content > h1:first-child {
+    margin-top: 0.25rem !important;
+    margin-bottom: 0.5rem !important;
+  }
+
+  .pitch-summary,
+  .custom-card,
+  .highlight-box,
+  .docs-simple-block {
+    padding: 0.85rem 0.75rem !important;
+    border-radius: 14px !important;
+  }
+}

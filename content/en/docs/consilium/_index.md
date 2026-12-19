@@ -123,10 +123,10 @@ Hic stilus est standardum visualis sui iuris IMARCH LTD UK.</div>
 <div class="imarch-grid imarch-grid--cols-2">
 
   <div class="imarch-card">
-    <div class="imarch-card-num">01</div>
+    <div class="imarch-card-num">RN-8888-2026-12-04-22-46-CBB</div>
     <div class="imarch-card-title">Tokens and investment contour</div>
     <div class="imarch-card-text">IMARCH LTD investment memorandum, participation structure, and conditions for acquiring ecosystem tokens.</div>
-    <a class="imarch-card-link" href="/en/docs/collegium/investment-memorandum/">Open memorandum →</a>
+    <a class="imarch-card-link" href="/en/docs/archivum/RN-8888-2026-12-04-22-46-CBB-CARD/">Open memorandum →</a>
   </div>
 
   <div class="imarch-card">
@@ -257,6 +257,15 @@ Project status: formation of the base core and the register of participants
 {{< steel_button link="/en/profile/vis-realitatis/donor/" text="BECOME A CO-FOUNDER" >}}
 
 </details>
+
+{{< square-image 
+     src="/images/banners/0040.png" 
+     alt="Chronicle Capital — Инвестиционный меморандум IMARCH LTD"
+     class="fade-in-up" >}}
+
+#### Your Participation in the Project
+
+Register a personal account to access the working perimeter, explore the **Top App** section, and enter the **IMARCH LTD** participation architecture under transparent rules.
 
 {{< account-gate >}}
 

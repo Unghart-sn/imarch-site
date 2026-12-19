@@ -1255,3 +1255,290 @@ if (-not $okMarker -or $mojibake) {
 Рабочее дерево: `be31d18` в `main`, оба пуша подтверждены через GitHub API. Чужие незакоммиченные изменения не тронуты. Локальный сервер на 8099 остановлен, временные файлы удалены.
 
 Ничего не висит. Если понадобится взяться за B1/B2 — начинать с них: без `admin_service_revoke` любая будущая ошибка начисления снова упрётся в ту же стену, что и сегодня.
+
+Нужно снова поднять канал чтения файлов (после закрытия служебного cmd). Запишу компактный HTTP-мост из TC без AX-обзвона.
+
+Мост не поднялся — команда длиннее лимита командной строки TC. Пишу скрипт чанками base64.
+
+Мост чтения всё это время был жив — просто таб был на error-странице. Читаю файлы с его origin.
+
+Собираю данные. Теперь финальная уборка и остановка служебного моста.
+
+Данные собраны, уборка выполнена. Ниже — готовый отчёт.
+
+---
+
+# Техпаспорт IMARCH: P2P-ядро, витрина Bonus Boutique, релизный состав
+
+**Репозиторий:** `C:\Users\user\vis-realitis` · ветка `main` · HEAD `b1920a9` · remote `Unghart-sn/imarch-site`
+**Окружение:** Windows, Node `v24.22.0`, Hugo `0.148.2+extended`, Autobase — только линия v7.x (API v7)
+**Прогон приёмки:** `=== IMARCH P2P ACCEPTANCE 2026-12-18T22:58:27 ===` (probe → two-nodes → hugo), итог: **OK**
+
+---
+
+## Секция 1 — P2P-ядро
+
+### 1.1 Версии пакетов (imarch-p2p-bridge)
+
+| Пакет | Версия |
+|---|---|
+| autobase | 7.28.2 |
+| corestore | 7.16.1 |
+| hypercore | 11.42.3 |
+| hyperswarm | 4.17.2 |
+
+### 1.2 `scripts/probe-autobase.js`
+
+```text
+base.key       = local.key = 30df51f304458cf573f71bacbb4a8d388c9eba7607a530a1980497f3651b16b3
+writable: true | isIndexer: true
+view.length: 1 | base.length: 3 | indexedLength: 3
+view[0] = {"v":1,"type":"message","body":{"text":"probe"}}
+heads() : 1
+PROBE OK
+```
+
+Один локальный bootstrap-ключ, индексер активен, view читается, append/индексация прошли.
+
+### 1.3 `scripts/test-two-nodes.ps1` (порты 8889 / 8890)
+
+**Идентичности узлов**
+
+| Поле | Узел A | Узел B |
+|---|---|---|
+| Порт | 8889 | 8890 |
+| PID | 19788 | 9584 |
+| version / host | 1.0.0 / 127.0.0.1 | 1.0.0 / 127.0.0.1 |
+| publicKey | `0972aeb3054e14ac9417ff8aa2eadde0bf6b604bd8fcffac80b71054f9ad3ac0` | `e28ce49dbc367b7d53862a8b640e000beccd40f70ec2e734f0dd990ec8102e1d` |
+| fingerprint | `CF2A-3E4B-9968-82AF-D461-4112-D40B-AFCB` | `1ECC-C81F-A0CD-EF4A-C7D5-E867-8EF8-ABE7` |
+| signalSwarmKey | `92c3d7cc33521267cc801db99659d3bdf4ba818d7da59aee72a76de6cfb43811` | `88f0d1da6c4361165ef60c83c7745c22f5d404555249db7c9cb94509e3a7cafb` |
+| localWriter | `366f1878dd3734487d796c43771aba2960558ec5b7cd75c85aff2d55677b1eb9` | `fdd6741b482685feb08e7bd25203d338353d43c4f159c9515300f18bbdb4608c` |
+| Статус при старте | `writable:true, isIndexer:true, createdLocally:true` | `writable:false, isIndexer:false, createdLocally:false` → далее событие `room_writable` |
+
+**Комната (общая для A и B)**
+
+| Поле | Значение |
+|---|---|
+| topicKey / roomKey | `6a528d17b84ccc53db304e3de4f04e7f9c29738bbd0139f4145fd205f6b5d866` |
+| title | `IMARCH test` |
+| baseKey | `366f1878dd3734487d796c43771aba2960558ec5b7cd75c85aff2d55677b1eb9` |
+| discoveryKey | `d1c1992b4e50b465e667db8ea4467b5bac2bfe745bf19f9dfe9751f076c7eb02` |
+
+**Сценарий и результаты**
+
+1. Узел A создаёт комнату (`createdLocally:true`), пишет сообщение → события: `status, room_indexer, new_message, sync_complete` (records 1, baseLength 3); лог A: `count=1 sha256=3e1326a90664d8019e8eb67e42cd67ec780e35f56df8e0d4b91cd7e5965d8d1d`.
+2. Узел B входит в ту же комнату по `baseKey` → события: `sync_complete (records 0, baseLength 0)`, `peer_joined {peer:"c5924590568e4d495380ab1fae69a6e47d06734942fe6d725fbfec446ab89ddd", plane:"data", peers:1}`, `room_writable` ×2, два `new_message`, `room_indexer`.
+3. Лог B: `count=2 sha256=e1225b2e94b7408337b919f4cb84eee9a31b45b2d9a349823ae3c2b2c1cd7450`, записи: `[{"t":"message","a":"0972aeb3","text":"hello from A"},{"t":"message","a":"e28ce49d","text":"hello from B"}]`.
+4. View на A после B: `baseLength:20, indexedLength:18, records:2, members:2, peers:1, signalPeers:0`; лог A: `count=2 sha256=246302965a4b878fcff4cfb041864086444ffdbf77174c33509c6eaf8d5d40cd`.
+5. Origin allowlist, отданный узлом: `["https://imarch.ltd","http://localhost:1313","http://127.0.0.1:1313"]`.
+
+**Передача артефакта (work-passport), узел B → узел A**
+
+```json
+{"queued":true,"timestamp":1797627533900,"files":[{"name":"RN-8888-2026-12-04-22-46-COL-DOC-ST.md","sha256":"057f33ac43057524f3f9fa8213d18f596595dc1447fd4bdb1cd17d92f347c98f","size":61465,"blob_ref":"inline:sha256:057f33ac...c98f"}]}
+```
+`lot_id = RN-8888-2026-12-04-22-46`, `node_marker = chronicle-capital-01`, `title = Chronicle Capital - investment memorandum`. Событие приёмки: `lot_artifact_received` с `verified:true`.
+
+### 1.4 Модуль LOTS: vault-путь и SHA-256
+
+Раскладка (тестовый корень `.\tmp\vault-a`):
+
+```text
+.\tmp\vault-a\lots\RN-8888-2026-12-04-22-46\2026-12-18_chronicle-capital-01\
+    manifest.json
+    RN-8888-2026-12-04-22-46-COL-DOC-ST.md
+    RN-8888-2026-12-04-22-46-COL-DOC-ST.md.tsr
+```
+
+Соглашение: `./vault/lots/<lot_id>/<YYYY-MM-DD_node_marker>/` = манифест + артефакт + локальная узловая квитанция `.tsr` (Ed25519 + SHA-256; **не** внешний штамп времени RFC 3161).
+
+- SHA-256 файла в vault совпадает с исходным и с указанным в work-passport: `057f33ac43057524f3f9fa8213d18f596595dc1447fd4bdb1cd17d92f347c98f` (61465 байт).
+- После прогона временный каталог убран: `imarch-p2p-bridge\tmp` существует = **False**.
+
+---
+
+## Секция 2 — Витрина Bonus Boutique и кабинет
+
+### 2.1 Маршрутизация (hash-router, `static/app/app.js?v=6`)
+
+| Маршрут | Заголовок | Фрагмент | Инициализация |
+|---|---|---|---|
+| `#/dashboard` (default) | My Certificates | `/fragments/dashboard.html` | `window.imarchDashboard.init()` |
+| `#/safe` | Digital Safe | `/fragments/safe.html` | `window.imarchSafeApp.init()` |
+| `#/settings` | Settings | `/fragments/settings.html` | `window.imarchSettings.init()` |
+| `#/assets` | Asset Registry | `/fragments/assets.html` | `window.imarchAssets.init()` |
+| `#/boutique` | Bonus Boutique | `/fragments/boutique.html` | `window.imarchBoutique.init()` |
+| `#/boutique/<key>` | Bonus Boutique | тот же фрагмент | детальный вид лота (ключи `cbb-01…cbb-06`) |
+
+Механика: `getRoute()` нормализует `#/boutique` и `#/boutique/*` к маршруту `boutique`; контент грузится в `#app-content`, заголовок — в `#app-page-title`, активный пункт навигации — по `data-route`. Любой неизвестный hash схлопывается в `dashboard`; hash с `access_token=` / `type=magiclink` санитизируется в `#/dashboard`.
+
+### 2.2 Шесть лотов витрины (`static/app/boutique.js`, массив `LOTS`)
+
+| № | key | ref (Lot ID) | Название | Цена | Карточка лота |
+|---|---|---|---|---|---|
+| 01 | `cbb-01` | RN-8888-2026-12-04-22-46-CBB | Chronicle Capital | Individual terms | `/ru/docs/consilium/rn-8888-2026-12-04-22-46-cbb-card/` |
+| 02 | `cbb-02` | RN-8888-2026-12-18-43-26-CBB | Timestamp Certificate | £20 | `/ru/docs/consilium/rn-8888-2026-12-18-43-26-cbb-card/` |
+| 03 | `cbb-03` | RN-8888-2026-12-18-43-37-CBB | Digital Vault | 100 MB included | `/ru/docs/consilium/cbb-0003/` |
+| 04 | `cbb-04` | RN-8888-2026-12-18-43-48-CBB | CHRONICLE OS NAVIGATOR | Deployment $0 | `/ru/docs/consilium/cbb-0004/` |
+| 05 | `cbb-05` | RN-8888-2026-12-18-43-59-CBB | PASSPORT-PACK | Quoted per project | `/ru/docs/consilium/cbb-0005/` |
+| 06 | `cbb-06` | RN-8888-2026-12-18-43-10-CBB | Monograph Typesetting | from £25 | `/ru/docs/consilium/cbb-0006/` |
+
+### 2.3 Порядок блоков
+
+**Список (`#/boutique`)** — строго:
+1. `div.bt-wrap`
+2. `header.bt-head` → `h2 "Bonus Boutique"` + `p.bt-lead` (описание шести лотов; отдельно указано, что P2P-контур опционален и не требуется)
+3. `div.bt-grid` — 6 карточек `article.bt-card[data-bt-lot]`: превью → `bt-card-top` (LOT nn + цена) → `h4.bt-card-title` → `p.bt-card-teaser` → `bt-card-actions` (`Open lot` → `#/boutique/<key>`, `Lot card` → внешняя страница лота)
+4. `p.bt-foot` — e-mail для заказов + «цены и условия фиксируются письменно до оплаты»
+
+**Детальная (`#/boutique/<key>`)** — четыре блока по нумерации:
+1. `data-bt-block="details"` — Details & deliverables (`What it is` / `What you receive`, Lot ID, ссылка на полную карточку)
+2. `data-bt-block="payment"` — Payment (сумма, `priceNote`, Method / Terms / Note)
+3. `data-bt-block="order"` — Order by e-mail (mailto с готовым текстом заказа, `Copy order text`, «написать без шаблона»)
+4. свёрнутый P2P-drawer (опциональный контур)
++ ссылка возврата `← Bonus Boutique`.
+
+### 2.4 Исправления и актуальные `?v=`
+
+Диф `layouts/app/baseof.html`:
+
+```diff
++  <link rel="stylesheet" href="/app/boutique.css?v=1">
+-  <script src="/app/topup-modal.js?v=4"></script>
++  <script src="/app/topup-modal.js?v=5"></script>
+-  <script src="/app/app.js?v=5" defer></script>
++  <script src="/app/boutique.js?v=2" defer></script>
++  <script src="/app/app.js?v=6" defer></script>
+```
+
+- **Фикс `topup-modal.js?v=5`** выполнен: `static/app/topup-modal.js` — `+42 / −6` (модуль остаётся standalone, без зависимостей кроме опционального `window.imarchAuth`; точки входа `data-action="topup"` / `window.openTopupSafeModal('topup'|'safe')`), версия в разметке поднята `v=4 → v=5`, чтобы сбросить кэш.
+- **Актуальная версия app.js: `app.js?v=6`** (в `static/app/app.js` — `+6 / −1`, добавлен маршрут `boutique` и ветка инициализации `window.imarchBoutique.init()`).
+- Дополнительно подключены `boutique.css?v=1` и `boutique.js?v=2`.
+
+### 2.5 Сборка `hugo --gc`
+
+```text
+Hugo Static Site Generator v0.148.2-40c3d8233d4b123eff74725e5766fc6272f0a84d+extended windows/amd64
+Pages:  LA 274 | AR 209 | ZH 213 | EN 706 | FR 211 | RU 821 | ES 211 | UK 474
+Static files: 803 per language
+Total in 26326 ms
+hugo exit code = 0
+WARN  deprecated: The "_build" front matter key was deprecated in Hugo 0.145.0 … Use "build" instead
+```
+
+Ошибок нет, единственное предупреждение — неблокирующее (см. Секцию 4).
+
+---
+
+## Секция 3 — точный список файлов под чистый коммит/релиз
+
+Отфильтровано из `git status --porcelain` (всего 492 строки, из них ~89 не относящихся к работе untracked-файлов — это старые хвосты, **в коммит не идут**).
+
+### 3.1 Изменённые (M)
+
+| Файл | Суть |
+|---|---|
+| `layouts/app/baseof.html` | подключены `boutique.css?v=1`, `boutique.js?v=2`; `topup-modal.js` v4→v5; `app.js` v5→v6 |
+| `layouts/shortcodes/document-card.html` | только переформатирование CSS (свёртка пробелов/однострочные правила), логика не менялась |
+| `static/app/app.js` | маршрут `boutique` + вызов `window.imarchBoutique.init()` (`+6 / −1`) |
+| `static/app/topup-modal.js` | фикс модалки (`+42 / −6`) |
+
+### 3.2 Новые (??) — включить
+
+**Витрина / кабинет**
+```text
+static/app/boutique.js
+static/app/boutique.css
+static/fragments/boutique.html
+```
+
+**P2P-ядро (исходники моста)**
+```text
+imarch-p2p-bridge/package.json
+imarch-p2p-bridge/package-lock.json
+imarch-p2p-bridge/README.md
+imarch-p2p-bridge/REPORT-tehpasport-v1.0.md
+imarch-p2p-bridge/node/config.js
+imarch-p2p-bridge/node/index.js
+imarch-p2p-bridge/node/core/room.js
+imarch-p2p-bridge/node/net/replicate.js
+imarch-p2p-bridge/node/net/signal.js
+imarch-p2p-bridge/node/util/crypto.js
+imarch-p2p-bridge/node/util/logger.js
+imarch-p2p-bridge/node/vault/lots.js
+imarch-p2p-bridge/node/ws/server.js
+imarch-p2p-bridge/scripts/launch.js
+imarch-p2p-bridge/scripts/lot-client.js
+imarch-p2p-bridge/scripts/probe-autobase.js
+imarch-p2p-bridge/scripts/probe-two-writers.js
+imarch-p2p-bridge/scripts/smoke-client.js
+imarch-p2p-bridge/scripts/start-node.ps1
+imarch-p2p-bridge/scripts/test-two-nodes.ps1
+imarch-p2p-bridge/profiles/default/config.json
+```
+
+**Интеграция в сайт (шорткоды/CSS/JS)**
+```text
+layouts/shortcodes/lot-card.html
+layouts/shortcodes/p2p-messenger.html
+static/css/imarch-lot-card.css
+static/css/imarch-p2p-messenger.css
+static/js/imarch-p2p-messenger.js
+static/js/imarch-vault-basket.js
+```
+
+**Артефакты лотов (референсятся из data/lots.yaml)**
+```text
+content/en/docs/collegium/RN-8888-2026-12-04-22-46-COL-DOC-ST.md
+content/ru/docs/collegium/RN-8888-2026-12-04-22-46-COL-DOC-ST.md
+content/uk/docs/collegium/RN-8888-2026-12-04-22-46-COL-DOC-ST.md
+content/en/docs/collegium/RN-8888-2026-12-18-43-26-COL-DOC-ST.md
+content/ru/docs/collegium/RN-8888-2026-12-18-43-25-… → RN-8888-2026-12-18-43-26-COL-DOC-ST.md
+content/uk/docs/collegium/RN-8888-2026-12-18-43-26-COL-DOC-ST.md
+```
+
+**Реестр лотов и скрипт добавления — как есть, без изменений в этой итерации**
+```text
+data/lots.yaml
+add-lot.ps1
+```
+> `data/lots.yaml` (1 лот: `RN-8888-2026-12-04-22-46`, 4 артефакта) и `add-lot.ps1` в этой итерации **не редактировались** — идут в коммит в текущем виде.
+
+### 3.3 Исключить из коммита (обязательно)
+
+```text
+imarch-p2p-bridge/profiles/default/identity.json          # приватный ключ узла
+imarch-p2p-bridge/profiles/default/store/**               # leveldb/Corestore рантайм
+imarch-p2p-bridge/node_modules/**                         # зависимости
+imarch-p2p-bridge/tmp/**                                  # временный vault тестов (уже удалён)
+static/app/topup-modal.js.orig                            # бэкап-копия (удалена при уборке)
+```
+Рекомендуется добавить в `.gitignore`: `imarch-p2p-bridge/node_modules/`, `imarch-p2p-bridge/tmp/`, `imarch-p2p-bridge/profiles/*/store/`, `imarch-p2p-bridge/profiles/*/identity.json`.
+
+### 3.4 Вне релиза (старые хвосты, не трогаем)
+
+Удаления под `content/en/docs/archivum|collegium|profile` и ~89 посторонних untracked-файлов — из предыдущих итераций, к этой задаче не относятся.
+
+---
+
+## Секция 4 — известные неблокирующие нюансы и регрессия
+
+1. **Хэш export-лога различается у разных писателей и последовательностей — это норма, не ошибка.**
+   Содержимое лога зависит от того, кто и в каком порядке писал: у A `count=1 sha256=3e1326a9…8d1d`, у B `count=2 sha256=e1225b2e…7450`, у A после синка `count=2 sha256=24630296…40cd`. Сравнивать хэши между узлами нельзя — сверять надо состав записей (`{"t":"message","a":"…","text":"…"}`) и `verified:true` на квитанции. Хэш корректен только как отпечаток конкретного лога конкретного узла.
+2. **Hugo: `deprecated: The "_build" front matter key was deprecated in Hugo 0.145.0 … Use "build" instead`.**
+   Единственное WARN сборки `hugo --gc`; сборка завершается с `exit code = 0`. Лечится заменой `_build:` на `build:` во front matter затронутых страниц — косметика, на релиз не влияет.
+3. **`?v=`-кэш.** После правок `app.js` (v6) и `topup-modal.js` (v5) повышение версии обязательно: иначе браузер отдаёт старый файл из кэша и фикс не виден.
+
+**Команды регрессии (из корня репозитория):**
+
+```powershell
+node imarch-p2p-bridge\scripts\probe-autobase.js
+powershell -NoProfile -ExecutionPolicy Bypass -File imarch-p2p-bridge\scripts\test-two-nodes.ps1
+hugo --gc
+```
+
+Ожидаемый результат: `PROBE OK`; в two-nodes — оба узла поднимаются на 8889/8890, A `writable:true/isIndexer:true`, B получает `room_writable`, лог B содержит оба сообщения, work-passport принят с `verified:true`, SHA-256 в vault = `057f33ac…c98f`, `imarch-p2p-bridge\tmp` после прогона отсутствует; `hugo --gc` — `exit code = 0`.
+
+---
+
+*Служебное: временные файлы-скретчи в корне репозитория (`_*.txt`, `_*.ps1`) и `static/app/topup-modal.js.orig` удалены; вспомогательный локальный HTTP-мост на `127.0.0.1:8792` остановлен.*

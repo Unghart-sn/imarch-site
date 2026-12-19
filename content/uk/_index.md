@@ -43,7 +43,6 @@ twitter_card: "summary_large_image"
 
 ---
 
-
 &nbsp;
 
 <div id="presentation"></div>
@@ -264,8 +263,6 @@ CCS — це операційне середовище реалізації пр
 
 </div>
 
-{{< vis-concept-paper-link >}}
-
 <div id="contacts"></div>
 
 <div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up">
@@ -369,11 +366,47 @@ function smartToggle(container) {
 
 {{% /details %}}
 
+<div style="background: linear-gradient(145deg, #f8f3ec, #eee8df); border: 1.5px solid #c0b09a; border-radius: 20px; padding: clamp(1rem, 4vw, 2rem); margin: 2rem auto; text-align: center; box-shadow: 0 4px 15px rgba(0,0,0,0.04); max-width: 100%; box-sizing: border-box;">
+
+{{< square-image 
+     src="/images/banners/0040.png" 
+     alt="Chronicle Capital — Инвестиционный меморандум IMARCH LTD"
+     class="fade-in-up" >}}
+
+#### Ваша участь у проєкті
+
+Зареєструйте персональний акаунт, щоб отримати доступ до робочого контуру, ознайомитися з розділом **Top App** та увійти в архітектуру участі **IMARCH LTD** за прозорими правилами.
+
 {{< account-gate >}}
+
+<div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up">
+  <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #8b7355, transparent);" />
+</div>
+
+<div class="pitchdeck-section" style="background: #fdfaf5; border-radius: 20px; padding: 2rem; text-align: center; border: 1px solid #e0d6c8;">
+
+  <h3 class="pitchdeck-section-title" style="border-left: none; text-align: center;">Справжня цінність створюється у процесі творення</h3>
+  <p style="font-size: 1.1rem; color: #4a3a2a; max-width: 700px; margin: 0 auto 1.5rem;">
+    Презентаційний меморандум потрібен, щоб ще до ухвалення рішень зрозуміти логіку системи без спекуляцій і «чарівних кнопок»: як працює верифікований внесок, як пов’язані контури та якою є реальна ціна входу й участі за правилами.
+  </p>
+  <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+    {{< steel_button link="https://github.com/Imperium-Silentii/imarch-registry/blob/main/RN-8888-2026-12-15-20-20/RN-8888-2026-12-15-20-20-DOC-PDF.pdf" text="Читати меморандум" margin="0.5rem" >}}
+  </div>
+</div>
+
+</div>
 
 &nbsp; 
 
 {{< persona-socials >}}
+
+<p style="text-align: center;">Post</p>
+
+<div align="center"> <a href="mailto:info@imarch.ltd"> <img class="imarch-icon" src="/images/ikons/silver/email.png" alt="Email"> </a> </div>
+
+&nbsp;
+
+<p style="text-align: center; margin-top: 2rem;"><a href="#top">⬆ Top</a></p>
 
 <script>
 (function () {

@@ -43,6 +43,12 @@ twitter_card: "summary_large_image"
 
 ---
 
+</div>
+
+<div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up">
+  <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #8b7355, transparent);" />
+</div>
+
 &nbsp;
 
 <div id="presentation"></div>
@@ -60,6 +66,7 @@ twitter_card: "summary_large_image"
 
 CCS это операционная среда реализации проектов, объединяющая цифровой инструментарий, управленческие практики и механизмы сопровождения решений в единый контур исполнения. Здесь проекты обретают законченную форму и способность последовательно воплощать своё предназначение.
 
+
 <div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up">
   <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #8b7355, transparent);" />
 </div>
@@ -76,6 +83,8 @@ CCS это операционная среда реализации проект
 #### Архитектура Проекта { .fade-in-up }
 
 Настоящая архитектура предусматривает разграничение юридического, экспертного, консорциумного и прикладного контуров деятельности, что обеспечивает прозрачность взаимодействия с партнёрами, грантодателями, инвесторами и заказчиками.
+
+</div>
 
 {{% details "Каркас системы" %}}
 
@@ -125,8 +134,6 @@ CCS это операционная среда реализации проект
   </div>
 
 </div>
-
-&nbsp;
 
 #### Зачем это разным типам участников { .fade-in-up }
 
@@ -410,11 +417,54 @@ function smartToggle(container) {
 
 {{% /details %}}
 
+<div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up">
+  <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #8b7355, transparent);" />
+</div>
+
+&nbsp;
+
+<div style="background: linear-gradient(145deg, #f8f3ec, #eee8df); border: 1.5px solid #c0b09a; border-radius: 20px; padding: clamp(1rem, 4vw, 2rem); margin: 2rem auto; text-align: center; box-shadow: 0 4px 15px rgba(0,0,0,0.04); max-width: 100%; box-sizing: border-box;">
+
+{{< square-image 
+     src="/images/banners/0040.png" 
+     alt="Chronicle Capital — Инвестиционный меморандум IMARCH LTD"
+     class="fade-in-up" >}}
+
+#### Ваше участие в проекте
+
+Зарегистрируйте персональный аккаунт, чтобы получить доступ к рабочему контуру, ознакомиться с разделом **Top App** и войти в архитектуру участия **IMARCH LTD** по прозрачным правилам.
+
 {{< account-gate >}}
+
+<div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up">
+  <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #8b7355, transparent);" />
+</div>
+
+<div class="pitchdeck-section" style="background: #fdfaf5; border-radius: 20px; padding: 2rem; text-align: center; border: 1px solid #e0d6c8;">
+
+  <h3 class="pitchdeck-section-title" style="border-left: none; text-align: center;">Настоящая ценность создаётся в процессе созидания</h3>
+  <p style="font-size: 1.1rem; color: #4a3a2a; max-width: 700px; margin: 0 auto 1.5rem;">
+    Презентационный меморандум нужен, чтобы ещё до любых решений понять логику системы без спекуляций и «магических кнопок»: как работает проверяемый вклад, как связаны контуры и какова реальная цена входа и участия по правилам.
+  </p>
+  <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+    {{< steel_button link="https://github.com/Imperium-Silentii/imarch-registry/blob/main/RN-8888-2026-12-15-20-20/RN-8888-2026-12-15-20-20-DOC-PDF.pdf" text="Читать меморандум" margin="0.5rem" >}}
+  </div>
+</div>
+
+</div>
 
 &nbsp; 
 
 {{< persona-socials >}}
+
+
+<p style="text-align: center;">Post</p>
+
+<div align="center"> <a href="mailto:info@imarch.ltd"> <img class="imarch-icon" src="/images/ikons/silver/email.png" alt="Email"> </a> </div>
+
+&nbsp;
+
+<p style="text-align: center; margin-top: 2rem;"><a href="#top">⬆ Top</a></p>
 
 <script>
 (function () {

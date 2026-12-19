@@ -103,26 +103,20 @@
 
     /* Специальные правила для мобильных внутри аккордеона */
     @media (max-width: 640px) {
-      .dc-button { 
-        width: 100%; 
-        text-align: center; 
-        margin: 0.3rem 0; 
+      .dc-button {
+        width: 100%;
+        text-align: center;
+        margin: 0.3rem 0;
         white-space: normal;
       }
-      .dc-links { 
-        display: flex; 
-        flex-direction: column; 
+      .dc-links {
+        display: flex;
+        flex-direction: column;
         width: 100%;
       }
-      .dc-card {
-        padding: 1rem;
-      }
-      .dc-title {
-        font-size: 1rem;
-      }
-      .dc-desc {
-        font-size: 0.85rem;
-      }
+      .dc-card { padding: 1rem; }
+      .dc-title { font-size: 1rem; }
+      .dc-desc { font-size: 0.85rem; }
       .dc-hash {
         display: block;
         margin-bottom: 0.3rem;
@@ -140,11 +134,17 @@
   <div class="dc-emoji">{{ .Get "emoji" | default "📄" }}</div>
   <div class="dc-title">{{ .Get "title" | default "Document" }}</div>
   <div class="dc-desc">{{ .Get "description" }}</div>
-  
+
   <!-- ЖЁСТКИЙ КОНТЕЙНЕР ДЛЯ КНОПОК -->
   <div class="dc-links" style="display:flex; flex-direction:column; width:100%; gap:0.5rem; margin:0.5rem 0;">
     {{ with .Get "discussion" }}
       <a href="{{ . }}" class="dc-button" style="width:100%; white-space:normal; text-align:center; margin:0; padding:0.5rem 0.8rem; box-sizing:border-box;" target="_blank">💬 ORIGINAL (GitHub Archive)</a>
+    {{ end }}
+    {{ with .Get "passport" }}
+      <a href="{{ . }}" class="dc-button" style="width:100%; white-space:normal; text-align:center; margin:0; padding:0.5rem 0.8rem; box-sizing:border-box;" target="_blank">🗂️ NODE-MARKER PASSPORT</a>
+    {{ end }}
+    {{ with .Get "certificate" }}
+      <a href="{{ . }}" class="dc-button" style="width:100%; white-space:normal; text-align:center; margin:0; padding:0.5rem 0.8rem; box-sizing:border-box;" target="_blank">⏱️ TIMESTAMP CERTIFICATE</a>
     {{ end }}
     {{ with .Get "attachment" }}
       <a href="{{ . }}" class="dc-button" style="width:100%; white-space:normal; text-align:center; margin:0; padding:0.5rem 0.8rem; box-sizing:border-box;">📎 Attachment</a>
@@ -153,14 +153,22 @@
 
   <div class="dc-hash-block">
     {{ with .Get "hash" }}
-      <code class="dc-hash">SHA-256: {{ . }}</code>
+      <code class="dc-hash">1. SHA-256: {{ . }}</code>
       <button class="dc-hash-copy" onclick="navigator.clipboard.writeText('{{ . }}')">📋 Copy</button>
     {{ end }}
+
     {{ with .Get "hash2" }}
       <br>
-      <code class="dc-hash">SHA-256 (attachment): {{ . }}</code>
+      <code class="dc-hash">2. SHA-256: {{ . }}</code>
+      <button class="dc-hash-copy" onclick="navigator.clipboard.writeText('{{ . }}')">📋 Copy</button>
+    {{ end }}
+
+    {{ with .Get "hash3" }}
+      <br>
+      <code class="dc-hash">3. SHA-256: {{ . }}</code>
       <button class="dc-hash-copy" onclick="navigator.clipboard.writeText('{{ . }}')">📋 Copy</button>
     {{ end }}
   </div>
+
   <div class="dc-tag">{{ .Get "tag" }}</div>
 </div>

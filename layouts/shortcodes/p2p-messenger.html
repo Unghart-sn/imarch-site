@@ -1,0 +1,184 @@
+{{- /*
+  IMARCH — P2P messenger (local node bridge)
+  Usage:
+    {{< p2p-messenger >}}
+    {{< p2p-messenger node="ws://127.0.0.1:8889" room="imarch:lobby:v1" >}}
+
+  Talks to the local bridge node over WebSocket (default ws://127.0.0.1:8889).
+  Node API (imarch-p2p-bridge): ping, get_status, get_identity, join_room,
+  leave_room, send_message, send_work_passport, get_log.
+  Events: status, new_message, peer_joined, peer_left, sync_complete,
+  lot_artifact_received, room_writable, room_unwritable, room_indexer.
+
+  All UI strings are English (the site is served as /en/; readers use
+  the browser translator if needed).
+*/ -}}
+{{- $node := .Get "node" | default "ws://127.0.0.1:8889" -}}
+{{- $room := .Get "room" | default "" -}}
+<link rel="stylesheet" href="{{ "css/imarch-p2p-messenger.css" | relURL }}">
+<script src="{{ "js/imarch-vault-basket.js" | relURL }}" defer></script>
+<script src="{{ "js/imarch-p2p-messenger.js" | relURL }}" defer></script>
+
+<section id="imarch-p2p-messenger"
+         class="imarch-p2p"
+         data-imarch-p2p
+         data-node="{{ $node }}"
+         data-room="{{ $room }}">
+
+  <header class="imarch-p2p__head">
+    <div>
+      <h3 class="imarch-p2p__title">P2P&nbsp;Collegium Messenger</h3>
+      <p class="imarch-p2p__sub">
+        Local node bridge — messages and work-passports are signed by your node
+        (Ed25519) and replicated peer-to-peer. Nothing leaves your machine unless
+        you invite a peer.
+      </p>
+    </div>
+    <div class="imarch-p2p__status" data-p2p-status>
+      <span class="imarch-p2p__dot" data-p2p-dot></span>
+      <span data-p2p-status-text>Connecting…</span>
+    </div>
+  </header>
+
+  <p class="imarch-p2p__hint" data-p2p-node-hint hidden>
+    Local node not reachable. Start it with
+    <code>node scripts/launch.js</code> inside <code>imarch-p2p-bridge</code>
+    (default <code>ws://127.0.0.1:8889</code>) and reload this page.
+  </p>
+
+  <div class="imarch-p2p__grid">
+
+    <!-- ── LEFT COLUMN: node + rooms + participants ───────────────────── -->
+    <aside class="imarch-p2p__side">
+
+      <div class="imarch-p2p__card">
+        <h4 class="imarch-p2p__card-title">Node</h4>
+        <dl class="imarch-p2p__kv">
+          <div><dt>endpoint</dt><dd><code data-p2p-endpoint>{{ $node }}</code></dd></div>
+          <div><dt>version</dt><dd data-p2p-version>—</dd></div>
+          <div><dt>fingerprint</dt><dd><code data-p2p-fingerprint>—</code></dd></div>
+          <div><dt>data&nbsp;peers</dt><dd data-p2p-peers>—</dd></div>
+          <div><dt>vault</dt><dd><code data-p2p-vault>—</code></dd></div>
+        </dl>
+      </div>
+
+      <div class="imarch-p2p__card">
+        <h4 class="imarch-p2p__card-title">Room</h4>
+        <label class="imarch-p2p__field">
+          <span>topic seed</span>
+          <input type="text" data-p2p-seed value="{{ $room }}" placeholder="imarch:lobby:v1" autocomplete="off">
+        </label>
+        <label class="imarch-p2p__field">
+          <span>title (optional)</span>
+          <input type="text" data-p2p-room-title placeholder="Collegium lobby" autocomplete="off">
+        </label>
+        <label class="imarch-p2p__field">
+          <span>base key (optional, to join a peer's room)</span>
+          <input type="text" data-p2p-basekey placeholder="64 hex chars" autocomplete="off">
+        </label>
+        <div class="imarch-p2p__row">
+          <button type="button" class="imarch-p2p__btn imarch-p2p__btn--primary" data-p2p-join>Join / create</button>
+          <button type="button" class="imarch-p2p__btn" data-p2p-leave>Leave</button>
+          <button type="button" class="imarch-p2p__btn" data-p2p-refresh>Refresh</button>
+        </div>
+        <p class="imarch-p2p__msg" data-p2p-room-msg></p>
+      </div>
+
+      <div class="imarch-p2p__card">
+        <h4 class="imarch-p2p__card-title">Rooms</h4>
+        <ul class="imarch-p2p__list" data-p2p-rooms>
+          <li class="imarch-p2p__empty">No rooms joined yet.</li>
+        </ul>
+      </div>
+
+      <div class="imarch-p2p__card">
+        <h4 class="imarch-p2p__card-title">Participants</h4>
+        <dl class="imarch-p2p__kv" data-p2p-room-stats>
+          <div><dt>room</dt><dd><code data-p2p-cur-room>—</code></dd></div>
+          <div><dt>base key</dt><dd><code data-p2p-cur-base>—</code></dd></div>
+          <div><dt>members</dt><dd data-p2p-cur-members>—</dd></div>
+          <div><dt>peers</dt><dd data-p2p-cur-peers>—</dd></div>
+          <div><dt>records</dt><dd data-p2p-cur-records>—</dd></div>
+          <div><dt>writable</dt><dd data-p2p-cur-writable>—</dd></div>
+          <div><dt>indexer</dt><dd data-p2p-cur-indexer>—</dd></div>
+          <div><dt>local writer</dt><dd><code data-p2p-cur-writer>—</code></dd></div>
+        </dl>
+        <ul class="imarch-p2p__list imarch-p2p__list--events" data-p2p-events>
+          <li class="imarch-p2p__empty">No peer events yet.</li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- ── RIGHT COLUMN: feed + composer + passport + export ──────────── -->
+    <div class="imarch-p2p__main">
+
+      <div class="imarch-p2p__card imarch-p2p__card--feed">
+        <div class="imarch-p2p__card-head">
+          <h4 class="imarch-p2p__card-title">Chronicle</h4>
+          <div class="imarch-p2p__row imarch-p2p__row--tight">
+            <button type="button" class="imarch-p2p__btn imarch-p2p__btn--small" data-p2p-log-json>Export JSON</button>
+            <button type="button" class="imarch-p2p__btn imarch-p2p__btn--small" data-p2p-log-md>Export Markdown</button>
+            <button type="button" class="imarch-p2p__btn imarch-p2p__btn--small" data-p2p-clear>Clear view</button>
+          </div>
+        </div>
+        <p class="imarch-p2p__export" data-p2p-export-info hidden></p>
+        <ol class="imarch-p2p__feed" data-p2p-feed reversed>
+          <li class="imarch-p2p__empty">Join a room to see its chronicle.</li>
+        </ol>
+      </div>
+
+      <div class="imarch-p2p__card">
+        <h4 class="imarch-p2p__card-title">Message</h4>
+        <form class="imarch-p2p__form" data-p2p-msg-form autocomplete="off">
+          <textarea rows="2" data-p2p-msg-text placeholder="Write to the room…" required></textarea>
+          <div class="imarch-p2p__row">
+            <button type="submit" class="imarch-p2p__btn imarch-p2p__btn--primary" data-p2p-send>Send</button>
+            <span class="imarch-p2p__msg" data-p2p-msg-msg></span>
+          </div>
+        </form>
+      </div>
+
+      <div class="imarch-p2p__card">
+        <h4 class="imarch-p2p__card-title">Work&nbsp;passport</h4>
+        <p class="imarch-p2p__sub">
+          A work-passport binds a lot to the artifacts you hand over. Your node stores
+          them under <code>vault/lots/&lt;lot_id&gt;/&lt;date&gt;_&lt;node_marker&gt;/</code> and writes a local
+          <code>.tsr</code> receipt per file: Ed25519 signature of the sending node over the
+          file's SHA-256. That receipt is <strong>not</strong> an RFC&nbsp;3161 trusted timestamp.
+        </p>
+        <form class="imarch-p2p__form" data-p2p-pp-form autocomplete="off">
+          <div class="imarch-p2p__form-grid">
+            <label class="imarch-p2p__field">
+              <span>lot_id</span>
+              <input type="text" data-p2p-pp-lot placeholder="RN-8888-2026-12-04-22-46" required>
+            </label>
+            <label class="imarch-p2p__field">
+              <span>node_marker</span>
+              <input type="text" data-p2p-pp-marker placeholder="chronicle-capital-01" required>
+            </label>
+          </div>
+          <label class="imarch-p2p__field">
+            <span>title</span>
+            <input type="text" data-p2p-pp-title placeholder="Chronicle Capital — Investment Memorandum">
+          </label>
+          <label class="imarch-p2p__field">
+            <span>files (.md / .pdf / .tsr)</span>
+            <input type="file" data-p2p-pp-files multiple>
+          </label>
+          <div class="imarch-p2p__basket" data-p2p-basket hidden>
+            <h5 class="imarch-p2p__card-title">From the vault basket</h5>
+            <ul class="imarch-p2p__list" data-p2p-basket-list></ul>
+            <p class="imarch-p2p__sub">
+              Basket entries prefill lot_id / title. Pick the matching file(s) above —
+              the browser cannot read them from the basket for security reasons.
+            </p>
+          </div>
+          <div class="imarch-p2p__row">
+            <button type="submit" class="imarch-p2p__btn imarch-p2p__btn--primary" data-p2p-pp-send>Send work-passport</button>
+            <span class="imarch-p2p__msg" data-p2p-pp-msg></span>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
