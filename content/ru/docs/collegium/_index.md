@@ -13,7 +13,9 @@ css: ["css/ungchart.css"]
 
 #### IMARCH-Архитектура корпоративного суверенитета B2B { .fade-in-up }
 
-##### IMARCH LTD · Company No. 16791765 · Англия и Уэльс
+<p style="text-align: center; font-weight: 300; font-size: 0.9rem; letter-spacing: 0.04em; color: #4a3a2a; margin: 0.5rem 0 1.25rem 0;">
+  IMARCH LTD | Company No. 16791765 | England and Wales
+</p>
 
 {{< steel_button link="#presentation" text=Презентация" >}}
 
