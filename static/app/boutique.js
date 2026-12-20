@@ -102,7 +102,7 @@
       title: 'CHRONICLE OS NAVIGATOR',
       subtitle: 'Navigation and knowledge gateway',
       image: '/images/butick/0004-1.webp',
-      url: '/en/docs/consilium/en-8888-2026-12-18-43-48-cbb-card/',
+      url: '/en/docs/consilium/rn-8888-2026-12-18-43-48-cbb-card/',
       price: 'Deployment $0',
       priceNote: 'Unlimited scaling - rollout from a few hours',
       teaser: 'Infrastructure gateway for navigation and knowledge management for business and institutional contours.',
