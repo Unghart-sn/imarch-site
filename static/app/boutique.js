@@ -160,7 +160,7 @@
       title: 'Monograph Typesetting',
       subtitle: 'Premium typesetting, Typst-Flavored Markdown',
       image: '/images/butick/0006-1.webp',
-      url: '/en/docs/consilium/rn-8888-2026-12-18-44-10-cbb-card/',
+      url: '/en/docs/consilium/rn-8888-261228-150857-card/',
       price: 'from £25',
       priceNote: 'Structuring from £25 - from £30 - typesetting grant £50 - premium from £50',
       teaser: 'Premium typesetting of your monograph for electronic publication and print, following the IMARCH TFM standard.',

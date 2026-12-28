@@ -4950,3 +4950,22 @@ footer {
     border-radius: 14px !important;
   }
 }
+@media (max-width: 640px) {
+  div[style*="margin-top: 10px"] > a[href*="/ml/RN-8888-"][href*="COL-DOC-ST"] {
+    display: block;
+    width: fit-content;
+    margin: 0 auto 8px !important;
+  }
+  div[style*="margin-top: 10px"] > a[href*="/ml/RN-8888-"][href*="COL-DOC-ST"] + a {
+    display: block;
+    width: fit-content;
+    margin: 0 auto !important;
+  }
+}
+@media (max-width: 640px) {
+  div[style*="margin-top: 10px"] > a[download] {
+    display: block;
+    width: fit-content;
+    margin: 8px auto 0 !important;
+  }
+}

@@ -138,8 +138,6 @@ Hic stilus est standardum visualis sui iuris IMARCH LTD UK.</div>
 
 Инвесторам и донорам проекта доступны бонусные лоты цифровых артефактов — от наших практических решений для бизнеса и повседневной жизни до произведений искусства, обучающих курсов, методических пособий и специальной литературы.
 
-<div style="background: linear-gradient(145deg, #f8f3ec, #eee8df); border: 1.5px solid #c0b09a; border-radius: 20px; padding: clamp(1rem, 4vw, 2rem); margin: 2rem auto; text-align: center; box-shadow: 0 4px 15px rgba(0,0,0,0.04); max-width: 100%; box-sizing: border-box;">
-
 <div class="imarch-grid imarch-grid--cols-2">
 
 <div class="imarch-card">
@@ -169,10 +167,10 @@ Hic stilus est standardum visualis sui iuris IMARCH LTD UK.</div>
      src="/images/butick/0003.webp" 
      alt="IMARCH Bonus Boutique"
      class="fade-in-up" >}}
-    <div class="imarch-card-num">03</div>
+    <div class="imarch-card-num">RN-8888-2026-12-18-43-37-CBB</div>
     <div class="imarch-card-title">Цифровой сейф · Digital Vault</div>
     <div class="imarch-card-text">Защищённое облачное хранилище эталонных файлов с привязкой к реестру верификации (база 100 МБ + расширение).</div>
-    <a class="imarch-card-link" href="/ru/docs/consilium/cbb-0003/">Открыть сейф →</a>
+    <a class="imarch-card-link" href="/ru/docs/consilium/RN-8888-2026-12-18-43-37-CBB-CARD">Открыть сейф →</a>
   </div>
 
 <div class="imarch-card">
@@ -180,10 +178,10 @@ Hic stilus est standardum visualis sui iuris IMARCH LTD UK.</div>
      src="/images/butick/0004.webp" 
      alt="IMARCH Bonus Boutique"
      class="fade-in-up" >}}
-    <div class="imarch-card-num">04</div>
+    <div class="imarch-card-num">RN-8888-2026-12-18-43-48-CBB</div>
     <div class="imarch-card-title">CHRONICLE OS NAVIGATOR™ · Инфраструктурный шлюз</div>
     <div class="imarch-card-text">Помогает быстро находить нужную информацию о товарах, услугах и разделах сайта, сокращая время поиска и снижая рутину при навигации по базе знаний.</div>
-    <a class="imarch-card-link" href="/ru/docs/consilium/cbb-0004/">Открыть лот →</a>
+    <a class="imarch-card-link" href="/ru/docs/consilium/RN-8888-2026-12-18-43-48-CBB-CARD">Открыть лот →</a>
   </div>
 
  <div class="imarch-card">
@@ -191,10 +189,10 @@ Hic stilus est standardum visualis sui iuris IMARCH LTD UK.</div>
      src="/images/butick/0005.webp" 
      alt="IMARCH Bonus Boutique"
      class="fade-in-up" >}}
-    <div class="imarch-card-num">05</div>
+    <div class="imarch-card-num">RN-8888-2026-12-18-43-59-CBB</div>
     <div class="imarch-card-title">PASSPORT-PACK</div>
     <div class="imarch-card-text">Инженерно-институциональная сборка выступлений, грантовых питчей, video abstracts и B2B-презентаций</div>
-    <a class="imarch-card-link" href="/ru/docs/consilium/cbb-0005/">Оформить PASSPORT-PACK →</a>
+    <a class="imarch-card-link" href="/ru/docs/consilium/RN-8888-2026-12-18-43-59-CBB-CARD">Оформить PASSPORT-PACK →</a>
   </div>
 
 <div class="imarch-card">
@@ -202,13 +200,11 @@ Hic stilus est standardum visualis sui iuris IMARCH LTD UK.</div>
      src="/images/butick/0006.webp" 
      alt="IMARCH Bonus Boutique"
      class="fade-in-up" >}}
-    <div class="imarch-card-num">06</div>
+    <div class="imarch-card-num">RN-8888-2026-12-18-44-10-CBB</div>
     <div class="imarch-card-title">ПРЕМИАЛЬНАЯ ВЁРСТКА ВАШЕЙ МОНОГРАФИИ</div>
     <div class="imarch-card-text">Профессиональная издательская сборка и типографская подготовка монографии в едином институциональном стандарте.</div>
-    <a class="imarch-card-link" href="/ru/docs/consilium/cbb-0006/">Подробнее о лоте →</a>
+    <a class="imarch-card-link" href="/ru/docs/consilium/RN-8888-2026-12-18-44-10-CBB-CARD">Подробнее о лоте →</a>
   </div>
-
-</div> 
 
 </div> </details>
 

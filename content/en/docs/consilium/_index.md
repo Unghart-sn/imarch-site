@@ -106,7 +106,14 @@ Any solution from the Bonus Boutique is an investment in the autonomy of your so
 
 <!-- ===== BANNER CARD: BASE ISSUE VERDICTUM ===== -->
 <div class="custom-card-banner verdictum-banner">
-  <span class="banner-emoji">📚</span>
+
+{{< square-image 
+     src="/images/boutique/D-annex-2.4.webp" 
+     alt="Chronicle Capital — Инвестиционный меморандум IMARCH LTD"
+     class="fade-in-up" >}}
+
+&nbsp;
+
   <div class="banner-title">COLLECTION OF VISUAL STANDARDS</div>
   <div class="banner-sub">Genesis Vault — the sovereign archive of the IMARCH visual standard.
 
@@ -120,51 +127,82 @@ Hic stilus est standardum visualis sui iuris IMARCH LTD UK.</div>
 
 <div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up"> <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #8b7355, transparent);" /> </div>
 
+{{< square-image 
+     src="/images/butick/0007.webp" 
+     alt="IMARCH LTD — Инвестиционный меморандум IMARCH LTD" 
+     class="fade-in-up" >}}
+
+#### Bonus Artifact Lots for Project Investors and Donors { .fade-in-up }
+
+Project investors and donors have access to bonus lots of digital artifacts — ranging from our practical solutions for business and everyday life to artworks, educational courses, methodological guides, and specialized literature.
+
 <div class="imarch-grid imarch-grid--cols-2">
 
-  <div class="imarch-card">
+<div class="imarch-card">
+{{< square-image 
+     src="/images/butick/0001.webp" 
+     alt="IMARCH LTD — IMARCH LTD Investment Memorandum" 
+     class="fade-in-up" >}}
     <div class="imarch-card-num">RN-8888-2026-12-04-22-46-CBB</div>
-    <div class="imarch-card-title">Tokens and investment contour</div>
-    <div class="imarch-card-text">IMARCH LTD investment memorandum, participation structure, and conditions for acquiring ecosystem tokens.</div>
-    <a class="imarch-card-link" href="/en/docs/archivum/RN-8888-2026-12-04-22-46-CBB-CARD/">Open memorandum →</a>
-  </div>
-
-  <div class="imarch-card">
-    <div class="imarch-card-num">02</div>
-    <div class="imarch-card-title">Timestamp certificate</div>
-    <div class="imarch-card-text">Cryptographic fixation of copyright priority and document provenance according to the RFC 3161 standard.</div>
-    <a class="imarch-card-link" href="/en/docs/consilium/cbb-0002/">Issue certificate →</a>
-  </div>
-
-  <div class="imarch-card">
-    <div class="imarch-card-num">03</div>
-    <div class="imarch-card-title">Digital Vault</div>
-    <div class="imarch-card-text">Secure cloud storage of reference files linked to the verification registry (base 100 MB + extension).</div>
-    <a class="imarch-card-link" href="/en/docs/consilium/cbb-0006/">Open vault →</a>
-  </div>
-
-  <div class="imarch-card">
-    <div class="imarch-card-num">04</div>
-    <div class="imarch-card-title">Video-audio presentation · PASSPORT-PACK</div>
-    <div class="imarch-card-text">Assembly of an institutional presentation and voiceover based on the formal technical passport of the object.</div>
-    <a class="imarch-card-link" href="/en/docs/consilium/cbb-0003/">Order presentation →</a>
+    <div class="imarch-card-title">Tokens & Investment Framework</div>
+    <div class="imarch-card-text">IMARCH LTD Investment Memorandum, participation structure, and terms for acquiring ecosystem tokens.</div>
+    <a class="imarch-card-link" href="/en/docs/consilium/RN-8888-2026-12-04-22-46-CBB-CARD/">Open Memorandum →</a>
   </div>
 
 <div class="imarch-card">
-    <div class="imarch-card-num">05</div>
-    <div class="imarch-card-title">CHRONICLE OS NAVIGATOR™ · Infrastructure gateway</div>
-    <div class="imarch-card-text">Helps quickly find the necessary information about products, services, and site sections, reducing search time and lowering routine when navigating the knowledge base.</div>
-    <a class="imarch-card-link" href="/en/docs/consilium/cbb-0001/">Open lot →</a>
+{{< square-image 
+     src="/images/butick/0002.webp" 
+     alt="IMARCH LTD — Timestamp Certificate" 
+     class="fade-in-up" >}}
+    <div class="imarch-card-num">RN-8888-2026-12-18-43-26-CBB</div>
+    <div class="imarch-card-title">Timestamp Certificate</div>
+    <div class="imarch-card-text">Cryptographic fixation of authorial priority and document provenance in compliance with RFC 3161.</div>
+    <a class="imarch-card-link" href="/en/docs/consilium/RN-8888-2026-12-18-43-26-CBB-CARD">Order Certificate →</a>
   </div>
 
-  <div class="imarch-card">
-    <div class="imarch-card-num">06</div>
-    <div class="imarch-card-title">PREMIUM LAYOUT OF YOUR MONOGRAPH</div>
-    <div class="imarch-card-text">Professional publishing assembly and typographic preparation of the monograph in a unified institutional standard.</div>
-    <a class="imarch-card-link" href="/en/docs/consilium/cbb-0004/">More about the lot →</a>
+<div class="imarch-card">
+{{< square-image 
+     src="/images/butick/0003.webp" 
+     alt="IMARCH Bonus Boutique"
+     class="fade-in-up" >}}
+    <div class="imarch-card-num">RN-8888-2026-12-18-43-37-CBB</div>
+    <div class="imarch-card-title">Digital Vault</div>
+    <div class="imarch-card-text">Secure cloud storage for reference files linked to the verification registry (100 MB base + expansion).</div>
+    <a class="imarch-card-link" href="/en/docs/consilium/RN-8888-2026-12-18-43-37-CBB-CARD">Open Vault →</a>
   </div>
 
-</div> 
+<div class="imarch-card">
+{{< square-image 
+     src="/images/butick/0004.webp" 
+     alt="IMARCH Bonus Boutique"
+     class="fade-in-up" >}}
+    <div class="imarch-card-num">RN-8888-2026-12-18-43-48-CBB</div>
+    <div class="imarch-card-title">CHRONICLE OS NAVIGATOR™ · Infrastructure Gateway</div>
+    <div class="imarch-card-text">Helps quickly locate essential information about products, services, and site sections, cutting search time and reducing routine when navigating the knowledge base.</div>
+    <a class="imarch-card-link" href="/en/docs/consilium/RN-8888-2026-12-18-43-48-CBB-CARD">Open Lot →</a>
+  </div>
+
+ <div class="imarch-card">
+{{< square-image 
+     src="/images/butick/0005.webp" 
+     alt="IMARCH Bonus Boutique"
+     class="fade-in-up" >}}
+    <div class="imarch-card-num">RN-8888-2026-12-18-43-59-CBB</div>
+    <div class="imarch-card-title">PASSPORT-PACK</div>
+    <div class="imarch-card-text">Engineering and institutional assembly of talks, grant pitches, video abstracts, and B2B presentations.</div>
+    <a class="imarch-card-link" href="/en/docs/consilium/RN-8888-2026-12-18-43-59-CBB-CARD">Order PASSPORT-PACK →</a>
+  </div>
+
+<div class="imarch-card">
+{{< square-image 
+     src="/images/butick/0006.webp" 
+     alt="IMARCH Bonus Boutique"
+     class="fade-in-up" >}}
+    <div class="imarch-card-num">RN-8888-2026-12-18-44-10-CBB</div>
+    <div class="imarch-card-title">PREMIUM TYPESETTING FOR YOUR MONOGRAPH</div>
+    <div class="imarch-card-text">Professional editorial assembly and typographic preparation of your monograph in a unified institutional standard.</div>
+    <a class="imarch-card-link" href="/en/docs/consilium/RN-8888-2026-12-18-44-10-CBB-CARD">Lot Details →</a>
+  </div>
 
 </div> </details>
 

@@ -1,0 +1,45 @@
+{{/* layouts/shortcodes/carousel.html */}}
+{{ $id := .Get "id" | default (printf "carousel-%d" .Ordinal) }}
+{{ $maxw := .Get "maxw" | default "460px" }}
+
+<div class="imarch-carousel" id="{{ $id }}" style="max-width: {{ $maxw }};">
+  <div class="imarch-carousel-track">
+    {{ .Inner }}
+  </div>
+  <div class="imarch-carousel-hint">← Swipe / Next →</div>
+</div>
+
+<style>
+  .imarch-carousel {
+    margin: 2rem auto;
+    position: relative;
+  }
+  .imarch-carousel-track {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    gap: 12px;
+    padding-bottom: 10px;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: thin;
+  }
+  .imarch-carousel-track img {
+    flex: 0 0 100%;
+    width: 100%;
+    height: auto;
+    scroll-snap-align: center;
+    border-radius: 6px;
+    display: block;
+    /* если нужно, чтобы на них НЕ действовал глобальный монохром */
+    filter: none !important;
+    transition: none !important;
+  }
+  .imarch-carousel-hint {
+    text-align: center;
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    opacity: 0.6;
+    margin-top: 4px;
+  }
+</style>

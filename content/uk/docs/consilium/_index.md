@@ -106,7 +106,14 @@ class="fade-in-up" >}}
 
 <!-- ===== БАНЕРНА КАРТКА: BASE ISSUE VERDICTUM ===== -->
 <div class="custom-card-banner verdictum-banner">
-  <span class="banner-emoji">📚</span>
+
+{{< square-image 
+     src="/images/boutique/D-annex-2.4.webp" 
+     alt="Chronicle Capital — Инвестиционный меморандум IMARCH LTD"
+     class="fade-in-up" >}}
+
+&nbsp;
+
   <div class="banner-title">КОЛЕКЦІЯ ВІЗУАЛЬНИХ СТАНДАРТІВ</div>
   <div class="banner-sub">Genesis Vault — суверенний архів візуального стандарту IMARCH.
 
@@ -120,51 +127,82 @@ Hic stilus est standardum visualis sui iuris IMARCH LTD UK.</div>
 
 <div style="width: 100%; text-align: center; margin: 3rem 0;" class="fade-in-up"> <hr style="border: none; height: 1px; background: linear-gradient(to right, transparent, #8b7355, transparent);" /> </div>
 
+{{< square-image 
+     src="/images/butick/0007.webp" 
+     alt="IMARCH LTD — Инвестиционный меморандум IMARCH LTD" 
+     class="fade-in-up" >}}
+
+#### Лоти бонус-артефактів для інвесторів і донорів проєкту { .fade-in-up }
+
+Інвесторам і донорам проєкту доступні бонусні лоти цифрових артефактів — від наших практичних рішень для бізнесу та повсякденного життя до творів мистецтва, навчальних курсів, методичних посібників і спеціальної літератури.
+
 <div class="imarch-grid imarch-grid--cols-2">
 
-  <div class="imarch-card">
+<div class="imarch-card">
+{{< square-image 
+     src="/images/butick/0001.webp" 
+     alt="IMARCH LTD — Інвестиційний меморандум IMARCH LTD" 
+     class="fade-in-up" >}}
     <div class="imarch-card-num">RN-8888-2026-12-04-22-46-CBB</div>
     <div class="imarch-card-title">Токени та інвестиційний контур</div>
     <div class="imarch-card-text">Інвестиційний меморандум IMARCH LTD, структура участі та умови придбання токенів екосистеми.</div>
     <a class="imarch-card-link" href="/uk/docs/consilium/RN-8888-2026-12-04-22-46-CBB-CARD/">Відкрити меморандум →</a>
-  </div> 
-
-  <div class="imarch-card">
-    <div class="imarch-card-num">02</div>
-    <div class="imarch-card-title">Сертифікат мітки часу</div>
-    <div class="imarch-card-text">Криптографічна фіксація авторського пріоритету та провенансу документів за стандартом RFC 3161.</div>
-    <a class="imarch-card-link" href="/uk/docs/consilium/cbb-0002/">Оформити сертифікат →</a>
-  </div>
-
-  <div class="imarch-card">
-    <div class="imarch-card-num">03</div>
-    <div class="imarch-card-title">Цифровий сейф · Digital Vault</div>
-    <div class="imarch-card-text">Захищене хмарне сховище еталонних файлів із прив'язкою до реєстру верифікації (база 100 МБ + розширення).</div>
-    <a class="imarch-card-link" href="/uk/docs/consilium/cbb-0006/">Відкрити сейф →</a>
-  </div>
-
-  <div class="imarch-card">
-    <div class="imarch-card-num">04</div>
-    <div class="imarch-card-title">Відео-аудіопрезентація · PASSPORT-PACK</div>
-    <div class="imarch-card-text">Складання інституційної презентації та озвучення на базі формального технічного паспорта об'єкта.</div>
-    <a class="imarch-card-link" href="/uk/docs/consilium/cbb-0003/">Замовити презентацію →</a>
   </div>
 
 <div class="imarch-card">
-    <div class="imarch-card-num">05</div>
+{{< square-image 
+     src="/images/butick/0002.webp" 
+     alt="IMARCH LTD — Сертифікат мітки часу" 
+     class="fade-in-up" >}}
+    <div class="imarch-card-num">RN-8888-2026-12-18-43-26-CBB</div>
+    <div class="imarch-card-title">Сертифікат мітки часу</div>
+    <div class="imarch-card-text">Криптографічна фіксація авторського пріоритету та провенансу документів за стандартом RFC 3161.</div>
+    <a class="imarch-card-link" href="/uk/docs/consilium/RN-8888-2026-12-18-43-26-CBB-CARD">Оформити сертифікат →</a>
+  </div>
+
+<div class="imarch-card">
+{{< square-image 
+     src="/images/butick/0003.webp" 
+     alt="IMARCH Bonus Boutique"
+     class="fade-in-up" >}}
+    <div class="imarch-card-num">RN-8888-2026-12-18-43-37-CBB</div>
+    <div class="imarch-card-title">Цифровий сейф · Digital Vault</div>
+    <div class="imarch-card-text">Захищене хмарне сховище еталонних файлів із прив’язкою до реєстру верифікації (база 100 МБ + розширення).</div>
+    <a class="imarch-card-link" href="/uk/docs/consilium/RN-8888-2026-12-18-43-37-CBB-CARD">Відкрити сейф →</a>
+  </div>
+
+<div class="imarch-card">
+{{< square-image 
+     src="/images/butick/0004.webp" 
+     alt="IMARCH Bonus Boutique"
+     class="fade-in-up" >}}
+    <div class="imarch-card-num">RN-8888-2026-12-18-43-48-CBB</div>
     <div class="imarch-card-title">CHRONICLE OS NAVIGATOR™ · Інфраструктурний шлюз</div>
-    <div class="imarch-card-text">Допомагає швидко знаходити потрібну інформацію про товари, послуги та розділи сайту, скорочуючи час пошуку й знижуючи рутину під час навігації базою знань.</div>
-    <a class="imarch-card-link" href="/uk/docs/consilium/cbb-0001/">Відкрити лот →</a>
+    <div class="imarch-card-text">Допомагає швидко знаходити потрібну інформацію про товари, послуги та розділи сайту, скорочуючи час пошуку та зменшуючи рутину під час навігації базою знань.</div>
+    <a class="imarch-card-link" href="/uk/docs/consilium/RN-8888-2026-12-18-43-48-CBB-CARD">Відкрити лот →</a>
   </div>
 
-  <div class="imarch-card">
-    <div class="imarch-card-num">06</div>
+ <div class="imarch-card">
+{{< square-image 
+     src="/images/butick/0005.webp" 
+     alt="IMARCH Bonus Boutique"
+     class="fade-in-up" >}}
+    <div class="imarch-card-num">RN-8888-2026-12-18-43-59-CBB</div>
+    <div class="imarch-card-title">PASSPORT-PACK</div>
+    <div class="imarch-card-text">Інженерно-інституційна збірка виступів, грантових пітчів, video abstracts і B2B-презентацій.</div>
+    <a class="imarch-card-link" href="/uk/docs/consilium/RN-8888-2026-12-18-43-59-CBB-CARD">Оформити PASSPORT-PACK →</a>
+  </div>
+
+<div class="imarch-card">
+{{< square-image 
+     src="/images/butick/0006.webp" 
+     alt="IMARCH Bonus Boutique"
+     class="fade-in-up" >}}
+    <div class="imarch-card-num">RN-8888-2026-12-18-44-10-CBB</div>
     <div class="imarch-card-title">ПРЕМІАЛЬНА ВЕРСТКА ВАШОЇ МОНОГРАФІЇ</div>
-    <div class="imarch-card-text">Професійне видавниче складання та типографська підготовка монографії в єдиному інституційному стандарті.</div>
-    <a class="imarch-card-link" href="/uk/docs/consilium/cbb-0004/">Детальніше про лот →</a>
+    <div class="imarch-card-text">Професійна видавнича збірка та типографська підготовка монографії в єдиному інституційному стандарті.</div>
+    <a class="imarch-card-link" href="/uk/docs/consilium/RN-8888-2026-12-18-44-10-CBB-CARD">Детальніше про лот →</a>
   </div>
-
-</div> 
 
 </div> </details>
 

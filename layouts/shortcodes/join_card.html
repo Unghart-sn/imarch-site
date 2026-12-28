@@ -1,0 +1,125 @@
+{{/* layouts/shortcodes/join_card.html */}}
+<div class="imarch-join-card">
+  <div class="imarch-join-eyebrow">ФОРМАТ ПЕРВОГО КОНТАКТА</div>
+  <div class="imarch-join-rows">
+    <div class="imarch-join-row">
+      <span class="imarch-join-role">Автор</span>
+      <span class="imarch-join-sep">/</span>
+      <span class="imarch-join-desc">имя · направление исследований</span>
+    </div>
+    <div class="imarch-join-row">
+      <span class="imarch-join-role">Рецензент</span>
+      <span class="imarch-join-sep">/</span>
+      <span class="imarch-join-desc">имя · область экспертизы</span>
+    </div>
+    <div class="imarch-join-row">
+      <span class="imarch-join-role">Редакционная коллегия</span>
+      <span class="imarch-join-sep">/</span>
+      <span class="imarch-join-desc">имя · профессиональная или научная специализация</span>
+    </div>
+  </div>
+  <div class="imarch-join-footer">
+    <span class="imarch-join-note">Без созвонов — достаточно ссылки на верифицированный профиль (LinkedIn / ResearchGate / сайт).</span>
+    <button class="imarch-copy-btn" type="button" onclick="imarchCopyTpl(this)">Скопировать шаблон</button>
+  </div>
+</div>
+
+<style>
+  .imarch-join-card {
+    max-width: 760px;
+    margin: 2rem auto;
+    padding: 24px 28px;
+    background: #14171c;
+    border: 1px solid rgba(196, 164, 108, 0.45);
+    border-left: 4px solid #c4a46c;
+    border-radius: 4px;
+    color: #e8e6e1;
+    font-family: inherit;
+  }
+  .imarch-join-eyebrow {
+    font-size: 0.72rem;
+    letter-spacing: 0.14em;
+    color: #c4a46c;
+    margin-bottom: 14px;
+    font-weight: 600;
+  }
+  .imarch-join-rows {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .imarch-join-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 8px;
+    padding: 10px 12px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 3px;
+  }
+  .imarch-join-role {
+    font-weight: 700;
+    color: #ffffff;
+    min-width: 195px;
+  }
+  .imarch-join-sep {
+    color: #c4a46c;
+    opacity: 0.8;
+  }
+  .imarch-join-desc {
+    color: #c8c5be;
+  }
+  .imarch-join-footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-top: 16px;
+    padding-top: 14px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  .imarch-join-note {
+    font-size: 0.85rem;
+    color: #a9a69f;
+    flex: 1 1 320px;
+  }
+  .imarch-copy-btn {
+    background: transparent;
+    color: #c4a46c;
+    border: 1px solid #c4a46c;
+    padding: 7px 14px;
+    font-size: 0.82rem;
+    letter-spacing: 0.04em;
+    border-radius: 3px;
+    cursor: pointer;
+    transition: background 0.2s ease, color 0.2s ease;
+  }
+  .imarch-copy-btn:hover {
+    background: #c4a46c;
+    color: #14171c;
+  }
+  @media (max-width: 600px) {
+    .imarch-join-card { padding: 18px 16px; }
+    .imarch-join-role { min-width: 100%; }
+    .imarch-join-sep { display: none; }
+  }
+</style>
+
+<script>
+  if (!window.imarchCopyTpl) {
+    window.imarchCopyTpl = function(btn) {
+      const text =
+        "Автор: [имя / направление исследований]\n" +
+        "Рецензент: [имя / область экспертизы]\n" +
+        "Редакционная коллегия: [имя / профессиональная или научная специализация]\n" +
+        "Профиль: [ссылка]";
+      navigator.clipboard.writeText(text).then(() => {
+        const prev = btn.textContent;
+        btn.textContent = "Скопировано";
+        setTimeout(() => { btn.textContent = prev; }, 1800);
+      });
+    };
+  }
+</script>

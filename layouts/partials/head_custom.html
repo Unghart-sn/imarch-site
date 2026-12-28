@@ -1,4 +1,23 @@
-<!--
-If you want to include any custom html just before </head>, put it in /layouts/partials/head_custom.html
-Do not put anything in this file - it's only here so that hugo won't throw an error if /layouts/partials/head_custom.html doesn't exist.
--->
+{{ $img := "" }}
+{{ with .Params.images }}
+  {{ $img = index . 0 | absURL }}
+{{ else }}
+  {{ with .Params.image }}
+    {{ $img = . | absURL }}
+  {{ else }}
+    {{ with .Site.Params.og_image }}
+      {{ $img = . | absURL }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+
+<meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:title" content="{{ .Title }}">
+<meta property="og:description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Summary | plainify | truncate 200 }}{{ end }}">
+{{ if $img }}
+  <meta property="og:image" content="{{ $img }}">
+  <meta property="og:image:secure_url" content="{{ $img }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="{{ $img }}">
+{{ end }}
